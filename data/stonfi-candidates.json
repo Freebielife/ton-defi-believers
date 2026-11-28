@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:06:13.410Z",
+  "generatedAt": "2026-11-28T20:58:59.817Z",
   "mode": "exact-pool-endpoint",
   "opportunities": [
     {
@@ -18,20 +18,20 @@
         ],
         "poolType": null,
         "dexVersion": "v2",
-        "tvlUsd": 175100.261797641,
-        "yieldRate": 0.1813861,
+        "tvlUsd": 175148.938898853,
+        "yieldRate": 0.1808488,
         "yieldMetric": "apy",
         "yieldPeriod": "7d",
         "yieldPeriods": {
-          "apy1d": 0.1895859,
-          "apy7d": 0.1813861,
-          "apy30d": 0.1724897,
-          "underlyingApr": 2.0985148
+          "apy1d": 0.1897183,
+          "apy7d": 0.1808488,
+          "apy30d": 0.1724941,
+          "underlyingApr": 2.0985576999999997
         },
-        "volume24hUsd": 2273.416731577,
+        "volume24hUsd": 2275.632119645,
         "rawReserves": [
-          "98217452044",
-          "58289580254"
+          "98215869101",
+          "58290780470"
         ],
         "routerAddress": "EQAGV9vw11tKW2QOCYCXEmIdyufM3p5CfcgHcY9NiiBLfZGH",
         "onchain": {
