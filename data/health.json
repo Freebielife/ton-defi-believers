@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T02:09:57.276Z",
+  "generatedAt": "2026-11-29T10:31:07.985Z",
   "run": {
-    "startedAt": "2026-11-29T02:09:52.430Z",
-    "finishedAt": "2026-11-29T02:09:57.276Z",
-    "durationMs": 4846,
+    "startedAt": "2026-11-29T10:31:05.088Z",
+    "finishedAt": "2026-11-29T10:31:07.985Z",
+    "durationMs": 2897,
     "publishedFreshData": true,
-    "previousSnapshotUpdatedAt": "2026-11-28T20:59:05.014Z"
+    "previousSnapshotUpdatedAt": "2026-11-29T02:09:57.276Z"
   },
   "status": "degraded",
   "buildQuality": 56,
@@ -17,7 +17,7 @@
     "degraded": 8,
     "errors": 0,
     "disabled": 0,
-    "averageDurationMs": 484
+    "averageDurationMs": 290
   },
   "protocols": [
     {
@@ -25,7 +25,7 @@
       "protocol": "stonfi",
       "status": "ok",
       "sourceStatus": "ok",
-      "durationMs": 780,
+      "durationMs": 615,
       "items": 1,
       "updated": 1,
       "unresolved": 0,
@@ -37,7 +37,7 @@
       "protocol": "dedust",
       "status": "ok",
       "sourceStatus": "ok",
-      "durationMs": 4064,
+      "durationMs": 2281,
       "items": 1,
       "updated": 1,
       "unresolved": 0,
