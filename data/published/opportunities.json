@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "updatedAt": "2026-12-02T16:51:45.583Z",
+  "updatedAt": "2026-12-03T18:51:43.284Z",
   "snapshot": {
     "name": "expanded-market-v5",
     "verifiedAt": "2026-07-28T18:37:01Z",
@@ -100,19 +100,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -206,19 +206,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -233,8 +233,8 @@
       "product": "USDe–tsUSDe pool",
       "type": "liquidity-pool",
       "apy": {
-        "current": 0.47632589999999997,
-        "average7d": 0.47632589999999997,
+        "current": 0.46319899999999997,
+        "average7d": 0.46319899999999997,
         "base": null,
         "rewards": null,
         "direction": null,
@@ -242,13 +242,13 @@
         "isMaximum": false,
         "isApproximate": false,
         "qualifier": "official-api-7d",
-        "observedAt": "2026-12-02T16:51:39.251Z",
+        "observedAt": "2026-12-03T18:51:21.626Z",
         "note": {
           "ru": "APY за последние 7 дней",
           "en": "APY over the last 7 days"
         }
       },
-      "tvlUsd": 174966.408260269,
+      "tvlUsd": 175023.087505947,
       "utilizationRate": null,
       "links": {
         "official": "https://ston.fi/",
@@ -258,7 +258,7 @@
         "type": "api",
         "provider": "STON.fi official API",
         "url": "https://api.ston.fi/v1/pools/EQAF6mNbKhaMrfyhdNcrEnRKW1fXA3jmkS6KM7azm9PunYx5",
-        "lastChecked": "2026-12-02T16:51:39.251Z",
+        "lastChecked": "2026-12-03T18:51:21.626Z",
         "origin": "automatic collector"
       },
       "status": {
@@ -269,7 +269,7 @@
         "requiresDisambiguation": false
       },
       "verification": {
-        "verifiedAt": "2026-12-02T16:51:39.251Z",
+        "verifiedAt": "2026-12-03T18:51:21.626Z",
         "note": {
           "ru": "Доходность взята из официального API STON.fi (7d период). TVL — поле lp_total_supply_usd. Резервы: on-chain проверка временно недоступна.",
           "en": "Yield comes from the official STON.fi API (7d period). TVL uses lp_total_supply_usd. Reserves: on-chain check temporarily unavailable."
@@ -278,11 +278,11 @@
       "externalId": "EQAF6mNbKhaMrfyhdNcrEnRKW1fXA3jmkS6KM7azm9PunYx5",
       "sourceDetails": {
         "metricPeriod": "7d",
-        "apy1d": 0.1392297,
-        "apy7d": 0.47632589999999997,
-        "apy30d": 0.2526014,
-        "underlyingApr": 2.2690387999999997,
-        "volume24hUsd": 1666.886806989,
+        "apy1d": 0.6306617999999999,
+        "apy7d": 0.46319899999999997,
+        "apy30d": 0.2705381,
+        "underlyingApr": 2.0824842,
+        "volume24hUsd": 7558.771782015,
         "dexVersion": "v2",
         "assetAddresses": [
           "EQAIb6KmdfdDR7CN1GBqVJuP25iCnLKCvBlJ07Evuu2dzP5f",
@@ -296,12 +296,12 @@
       },
       "metrics": {
         "yield": {
-          "value": 0.47632589999999997,
+          "value": 0.46319899999999997,
           "metric": "apy",
           "origin": "protocol-reported-apy",
-          "apyEquivalent": 0.47632589999999997
+          "apyEquivalent": 0.46319899999999997
         },
-        "tvlUsd": 174966.408260269,
+        "tvlUsd": 175023.087505947,
         "confidence": {
           "score": 100,
           "grade": "A",
@@ -325,7 +325,7 @@
           "score": 46,
           "grade": "D",
           "components": {
-            "yield": 1.36,
+            "yield": 1.33,
             "confidence": 30,
             "tvl": 4.97,
             "risk": 9.75
@@ -334,21 +334,21 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
-            "apyChangePoints": 0.016097899999999943,
-            "tvlChangePercent": -0.04133350762785069
+            "referenceDate": "2026-12-02",
+            "apyChangePoints": -0.013126899999999997,
+            "tvlChangePercent": 0.0323943585752169
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
-            "apyChangePoints": 0.2769603,
-            "tvlChangePercent": -0.029801281304300396
+            "referenceDate": "2026-11-26",
+            "apyChangePoints": 0.16060629999999998,
+            "tvlChangePercent": -0.017409188868902407
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
-            "apyChangePoints": 0.4499702,
-            "tvlChangePercent": -0.11370881515261683
+            "referenceDate": "2026-11-03",
+            "apyChangePoints": 0.42992529999999995,
+            "tvlChangePercent": -0.20774314001416028
           }
         }
       }
@@ -368,7 +368,7 @@
         "direction": null,
         "metric": "apr",
         "qualifier": "calculated-fee-apr-7d",
-        "observedAt": "2026-12-02T16:51:40.477Z",
+        "observedAt": "2026-12-03T18:51:23.104Z",
         "note": {
           "ru": "Расчётный fee APR за 7 дней",
           "en": "Calculated 7-day fee APR"
@@ -386,7 +386,7 @@
         "type": "api",
         "provider": "DeDust official API + TON blockchain",
         "url": "https://api.dedust.io/v2/pools/EQA-X_yo3fzzbDbJ_0bzFWKqtRuZFIRa1sJsveZJ1YpViO3r/trades",
-        "lastChecked": "2026-12-02T16:51:40.477Z",
+        "lastChecked": "2026-12-03T18:51:23.104Z",
         "origin": "automatic collector"
       },
       "status": {
@@ -397,7 +397,7 @@
         "requiresDisambiguation": false
       },
       "verification": {
-        "verifiedAt": "2026-12-02T16:51:40.477Z",
+        "verifiedAt": "2026-12-03T18:51:23.104Z",
         "note": {
           "ru": "Пул TON/USDT закреплён по адресу. APR рассчитан по фактическим сделкам за 7 дней и доле LP 80%. TVL рассчитан по резервам пула (приближённо). Резервы: on-chain проверка временно недоступна.",
           "en": "The TON/USDT pool is locked by address. APR is calculated from actual 7-day trades and the 80% LP fee share. TVL is calculated from pool reserves (approximate). Reserves: on-chain check temporarily unavailable."
@@ -443,19 +443,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": 0
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": 0
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": 0
           }
@@ -473,7 +473,7 @@
         "tradesWindow": {
           "trades": [],
           "complete": true,
-          "cutoff": "2026-11-25T16:51:44.555Z",
+          "cutoff": "2026-11-26T18:51:42.047Z",
           "newestAt": null,
           "oldestAt": null
         },
@@ -579,19 +579,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -684,19 +684,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -789,19 +789,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -894,19 +894,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0.08919588569345294,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0.08919588569345294,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0.08919588569345294,
             "tvlChangePercent": null
           }
@@ -1001,19 +1001,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1106,19 +1106,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1215,19 +1215,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": null,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": null,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": null,
             "tvlChangePercent": null
           }
@@ -1323,19 +1323,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": null,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": null,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": null,
             "tvlChangePercent": null
           }
@@ -1428,19 +1428,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1533,19 +1533,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 1.7105326413145967,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 1.7105326413145967,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 1.7105326413145967,
             "tvlChangePercent": null
           }
@@ -1638,19 +1638,19 @@
         "trends": {
           "1d": {
             "available": true,
-            "referenceDate": "2026-12-01",
+            "referenceDate": "2026-12-02",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "7d": {
             "available": true,
-            "referenceDate": "2026-11-25",
+            "referenceDate": "2026-11-26",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-02",
+            "referenceDate": "2026-11-03",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1658,7 +1658,7 @@
       }
     }
   ],
-  "normalizedAt": "2026-12-02T16:51:45.734Z",
-  "insightsGeneratedAt": "2026-12-02T16:51:46.317Z",
-  "publishedAt": "2026-12-02T16:51:46.317Z"
+  "normalizedAt": "2026-12-03T18:51:43.400Z",
+  "insightsGeneratedAt": "2026-12-03T18:51:43.856Z",
+  "publishedAt": "2026-12-03T18:51:43.856Z"
 }
