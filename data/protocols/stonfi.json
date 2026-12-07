@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-07T01:55:20.009Z",
+  "generatedAt": "2026-12-07T11:40:55.745Z",
   "source": {
     "provider": "STON.fi official API",
     "mode": "exact-pool-endpoint"
@@ -22,20 +22,20 @@
         ],
         "poolType": null,
         "dexVersion": "v2",
-        "tvlUsd": 174680.661133584,
-        "yieldRate": 0.5215933,
+        "tvlUsd": 174725.078908286,
+        "yieldRate": 0.5206984,
         "yieldMetric": "apy",
         "yieldPeriod": "7d",
         "yieldPeriods": {
-          "apy1d": 1.1902614,
-          "apy7d": 0.5215933,
-          "apy30d": 0.350097,
-          "underlyingApr": 1.9017124
+          "apy1d": 0.0136968,
+          "apy7d": 0.5206984,
+          "apy30d": 0.3500707,
+          "underlyingApr": 1.9016694
         },
-        "volume24hUsd": 14239.621585762,
+        "volume24hUsd": 163.862402915,
         "rawReserves": [
-          "104858453479",
-          "52923065608"
+          "104860046272",
+          "52921860881"
         ],
         "routerAddress": "EQAGV9vw11tKW2QOCYCXEmIdyufM3p5CfcgHcY9NiiBLfZGH",
         "onchain": {
