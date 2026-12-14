@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-14T01:02:09.828Z",
+  "generatedAt": "2026-12-14T15:45:05.662Z",
   "methodology": {
     "confidence": "Score from source automation, freshness, metric availability, contract identification and error flags.",
     "risk": "Heuristic information-quality and product-structure indicator; not investment advice.",
@@ -79,12 +79,12 @@
       "protocol": "STON.fi",
       "metrics": {
         "yield": {
-          "value": 0.0924326,
+          "value": 0.0924607,
           "metric": "apy",
           "origin": "protocol-reported-apy",
-          "apyEquivalent": 0.0924326
+          "apyEquivalent": 0.0924607
         },
-        "tvlUsd": 174722.713634459,
+        "tvlUsd": 174721.315539576,
         "confidence": {
           "score": 100,
           "grade": "A",

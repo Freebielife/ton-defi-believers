@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-14T01:02:04.245Z",
+  "generatedAt": "2026-12-14T15:45:00.512Z",
   "source": {
     "provider": "STON.fi official API",
     "mode": "exact-pool-endpoint"
@@ -22,17 +22,17 @@
         ],
         "poolType": null,
         "dexVersion": "v2",
-        "tvlUsd": 174722.713634459,
-        "yieldRate": 0.0924326,
+        "tvlUsd": 174721.315539576,
+        "yieldRate": 0.0924607,
         "yieldMetric": "apy",
         "yieldPeriod": "7d",
         "yieldPeriods": {
-          "apy1d": 0.541737,
-          "apy7d": 0.0924326,
-          "apy30d": 0.048540299999999995,
+          "apy1d": 0.0842185,
+          "apy7d": 0.0924607,
+          "apy30d": 0.0484881,
           "underlyingApr": 2.0311015
         },
-        "volume24hUsd": 6482.979472489,
+        "volume24hUsd": 1007.671445354,
         "rawReserves": [
           "100056100288",
           "56486441800"
