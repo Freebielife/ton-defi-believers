@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:12:15.440Z",
+  "generatedAt": "2026-12-17T05:59:36.153Z",
   "mode": "exact-pool-endpoint",
   "opportunities": [
     {
@@ -18,17 +18,17 @@
         ],
         "poolType": null,
         "dexVersion": "v2",
-        "tvlUsd": 174645.034564676,
+        "tvlUsd": 174663.38449601,
         "yieldRate": 0.0788252,
         "yieldMetric": "apy",
         "yieldPeriod": "7d",
         "yieldPeriods": {
           "apy1d": 0.0054204,
           "apy7d": 0.0788252,
-          "apy30d": 0.027916200000000002,
+          "apy30d": 0.027864600000000003,
           "underlyingApr": 2.0326055999999997
         },
-        "volume24hUsd": 64.813804151,
+        "volume24hUsd": 64.820614129,
         "rawReserves": [
           "100000431043",
           "56528585489"
