@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "updatedAt": "2026-12-17T05:59:39.819Z",
+  "updatedAt": "2026-12-17T13:16:02.131Z",
   "snapshot": {
     "name": "expanded-market-v5",
     "verifiedAt": "2026-07-28T18:37:01Z",
@@ -112,7 +112,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -218,7 +218,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -233,8 +233,8 @@
       "product": "USDe–tsUSDe pool",
       "type": "liquidity-pool",
       "apy": {
-        "current": 0.0788252,
-        "average7d": 0.0788252,
+        "current": 0.30449790000000004,
+        "average7d": 0.30449790000000004,
         "base": null,
         "rewards": null,
         "direction": null,
@@ -242,13 +242,13 @@
         "isMaximum": false,
         "isApproximate": false,
         "qualifier": "official-api-7d",
-        "observedAt": "2026-12-17T05:59:36.153Z",
+        "observedAt": "2026-12-17T13:15:58.513Z",
         "note": {
           "ru": "APY за последние 7 дней",
           "en": "APY over the last 7 days"
         }
       },
-      "tvlUsd": 174663.38449601,
+      "tvlUsd": 174695.035285475,
       "utilizationRate": null,
       "links": {
         "official": "https://ston.fi/",
@@ -258,7 +258,7 @@
         "type": "api",
         "provider": "STON.fi official API",
         "url": "https://api.ston.fi/v1/pools/EQAF6mNbKhaMrfyhdNcrEnRKW1fXA3jmkS6KM7azm9PunYx5",
-        "lastChecked": "2026-12-17T05:59:36.153Z",
+        "lastChecked": "2026-12-17T13:15:58.513Z",
         "origin": "automatic collector"
       },
       "status": {
@@ -269,7 +269,7 @@
         "requiresDisambiguation": false
       },
       "verification": {
-        "verifiedAt": "2026-12-17T05:59:36.153Z",
+        "verifiedAt": "2026-12-17T13:15:58.513Z",
         "note": {
           "ru": "Доходность взята из официального API STON.fi (7d период). TVL — поле lp_total_supply_usd. Резервы: on-chain проверка временно недоступна.",
           "en": "Yield comes from the official STON.fi API (7d period). TVL uses lp_total_supply_usd. Reserves: on-chain check temporarily unavailable."
@@ -278,11 +278,11 @@
       "externalId": "EQAF6mNbKhaMrfyhdNcrEnRKW1fXA3jmkS6KM7azm9PunYx5",
       "sourceDetails": {
         "metricPeriod": "7d",
-        "apy1d": 0.0054204,
-        "apy7d": 0.0788252,
-        "apy30d": 0.027864600000000003,
-        "underlyingApr": 2.0326055999999997,
-        "volume24hUsd": 64.820614129,
+        "apy1d": 1.5835690999999998,
+        "apy7d": 0.30449790000000004,
+        "apy30d": 0.0844292,
+        "underlyingApr": 1.9961224999999998,
+        "volume24hUsd": 18948.030190864,
         "dexVersion": "v2",
         "assetAddresses": [
           "EQAIb6KmdfdDR7CN1GBqVJuP25iCnLKCvBlJ07Evuu2dzP5f",
@@ -296,12 +296,12 @@
       },
       "metrics": {
         "yield": {
-          "value": 0.0788252,
+          "value": 0.30449790000000004,
           "metric": "apy",
           "origin": "protocol-reported-apy",
-          "apyEquivalent": 0.0788252
+          "apyEquivalent": 0.30449790000000004
         },
-        "tvlUsd": 174663.38449601,
+        "tvlUsd": 174695.035285475,
         "confidence": {
           "score": 100,
           "grade": "A",
@@ -322,10 +322,10 @@
           ]
         },
         "yieldScore": {
-          "score": 45,
+          "score": 46,
           "grade": "D",
           "components": {
-            "yield": 0.23,
+            "yield": 0.88,
             "confidence": 30,
             "tvl": 4.97,
             "risk": 9.75
@@ -335,20 +335,20 @@
           "1d": {
             "available": true,
             "referenceDate": "2026-12-16",
-            "apyChangePoints": 0.0004902999999999991,
-            "tvlChangePercent": 0.00735908987224546
+            "apyChangePoints": 0.22616300000000006,
+            "tvlChangePercent": 0.025481444918997467
           },
           "7d": {
             "available": true,
             "referenceDate": "2026-12-10",
-            "apyChangePoints": 0.0183421,
-            "tvlChangePercent": -0.04393123961241952
+            "apyChangePoints": 0.24401480000000003,
+            "tvlChangePercent": -0.025818178897303156
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
-            "apyChangePoints": -0.14534660000000005,
-            "tvlChangePercent": -0.08514917606013522
+            "referenceDate": "2026-11-17",
+            "apyChangePoints": 0.07532170000000002,
+            "tvlChangePercent": -0.05476768960207337
           }
         }
       }
@@ -368,7 +368,7 @@
         "direction": null,
         "metric": "apr",
         "qualifier": "calculated-fee-apr-7d",
-        "observedAt": "2026-12-17T05:59:37.077Z",
+        "observedAt": "2026-12-17T13:15:59.265Z",
         "note": {
           "ru": "Расчётный fee APR за 7 дней",
           "en": "Calculated 7-day fee APR"
@@ -386,7 +386,7 @@
         "type": "api",
         "provider": "DeDust official API + TON blockchain",
         "url": "https://api.dedust.io/v2/pools/EQA-X_yo3fzzbDbJ_0bzFWKqtRuZFIRa1sJsveZJ1YpViO3r/trades",
-        "lastChecked": "2026-12-17T05:59:37.077Z",
+        "lastChecked": "2026-12-17T13:15:59.265Z",
         "origin": "automatic collector"
       },
       "status": {
@@ -397,7 +397,7 @@
         "requiresDisambiguation": false
       },
       "verification": {
-        "verifiedAt": "2026-12-17T05:59:37.077Z",
+        "verifiedAt": "2026-12-17T13:15:59.265Z",
         "note": {
           "ru": "Пул TON/USDT закреплён по адресу. APR рассчитан по фактическим сделкам за 7 дней и доле LP 80%. TVL рассчитан по резервам пула (приближённо). Резервы: on-chain проверка временно недоступна.",
           "en": "The TON/USDT pool is locked by address. APR is calculated from actual 7-day trades and the 80% LP fee share. TVL is calculated from pool reserves (approximate). Reserves: on-chain check temporarily unavailable."
@@ -455,7 +455,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": 0
           }
@@ -473,7 +473,7 @@
         "tradesWindow": {
           "trades": [],
           "complete": true,
-          "cutoff": "2026-12-10T05:59:38.895Z",
+          "cutoff": "2026-12-10T13:16:01.312Z",
           "newestAt": null,
           "oldestAt": null
         },
@@ -591,7 +591,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -696,7 +696,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -801,7 +801,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -906,7 +906,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0.08919588569345294,
             "tvlChangePercent": null
           }
@@ -1013,7 +1013,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1118,7 +1118,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1227,7 +1227,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": null,
             "tvlChangePercent": null
           }
@@ -1335,7 +1335,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": null,
             "tvlChangePercent": null
           }
@@ -1440,7 +1440,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1545,7 +1545,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 1.7105326413145967,
             "tvlChangePercent": null
           }
@@ -1650,7 +1650,7 @@
           },
           "30d": {
             "available": true,
-            "referenceDate": "2026-11-16",
+            "referenceDate": "2026-11-17",
             "apyChangePoints": 0,
             "tvlChangePercent": null
           }
@@ -1658,6 +1658,6 @@
       }
     }
   ],
-  "normalizedAt": "2026-12-17T05:59:39.963Z",
-  "insightsGeneratedAt": "2026-12-17T05:59:40.590Z"
+  "normalizedAt": "2026-12-17T13:16:02.308Z",
+  "insightsGeneratedAt": "2026-12-17T13:16:03.024Z"
 }
