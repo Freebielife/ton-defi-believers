@@ -1,28 +1,9 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T06:20:23.295Z",
+  "generatedAt": "2026-12-19T13:18:16.061Z",
   "thresholds": {
     "apyAbsolutePoints": 0.25,
     "tvlPercent": 2
   },
-  "changes": [
-    {
-      "id": "ston-fi-usde-tsusde-weighted-stable",
-      "protocol": "STON.fi",
-      "product": "USDe–tsUSDe pool",
-      "type": "updated",
-      "apy": {
-        "before": 0.36385039999999996,
-        "after": 1.2556587,
-        "absolute": 0.8918082999999999,
-        "percent": 245.10301486545018
-      },
-      "tvl": {
-        "before": 174753.068108695,
-        "after": 174780.897011403,
-        "absolute": 27.828902707988163,
-        "percent": 0.015924700498350514
-      }
-    }
-  ]
+  "changes": []
 }
