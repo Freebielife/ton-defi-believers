@@ -1,66 +1,80 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-
+import assert from "node:assert/strict";
+import { validateCatalog } from "../collector/yield-engine.mjs";
 const root = process.cwd();
-const requiredPublic = [
-  "public/index.html",
-  "public/app.js",
-  "public/styles.css",
-  "public/assets/brand/favicon.png",
-  "public/assets/brand/ton-defi-believers.png",
-  "public/data/market-catalog.json"
+const read = (p) => fs.readFile(path.join(root, p));
+const document = JSON.parse(await read("public/data/market-catalog.json"));
+validateCatalog(document);
+const required = [
+  "index.html",
+  "app.js",
+  "styles.css",
+  "assets/brand/favicon.png",
+  "assets/brand/ton-defi-believers.png",
+  "data/market-catalog.json",
+  "data/snapshot.js",
 ];
-const requiredResistance = requiredPublic.map((item) => item.replace(/^public\//, "RESISTANCE_UPLOAD/"));
-const errors = [];
-
-for (const relative of [...requiredPublic, ...requiredResistance]) {
-  try {
-    await fs.access(path.join(root, relative));
-  } catch {
-    errors.push(`Отсутствует ${relative}`);
-  }
-}
-
-const marketCatalog = JSON.parse(
-  await fs.readFile(path.join(root, "public/data/market-catalog.json"), "utf8")
+for (const file of required) await read(`public/${file}`);
+const standalone = String(await read("RESISTANCE_UPLOAD/index.html"));
+assert(
+  !/<(?:script|link|img)[^>]+(?:src|href)=["']\.\//i.test(standalone),
+  "Unbundled standalone dependency",
 );
-if (!Array.isArray(marketCatalog.opportunities) || marketCatalog.opportunities.length < 20) {
-  errors.push("Рыночный каталог содержит меньше 20 возможностей");
-}
-if (!marketCatalog.opportunities.every((item) => Number.isFinite(item.tvlUsd))) {
-  errors.push("В рыночном каталоге есть возможности без TVL");
-}
-const publicJson = JSON.stringify(marketCatalog);
-if (/startapp=ref_|[?&]ref=|[?&]referral=/i.test(publicJson)) {
-  errors.push("В публичном каталоге обнаружена реферальная ссылка");
-}
-
-async function listFiles(directory) {
-  const result = [];
-  for (const entry of await fs.readdir(directory, { withFileTypes: true })) {
-    const full = path.join(directory, entry.name);
-    if (entry.isDirectory()) result.push(...await listFiles(full));
-    else result.push(full);
+assert(
+  standalone.includes("window.__TON_ASSETS__="),
+  "Missing embedded images",
+);
+assert.deepEqual(
+  await read("public/data/market-catalog.json"),
+  await read("RESISTANCE_UPLOAD/data/market-catalog.json"),
+);
+const html = String(await read("public/index.html"));
+const js = String(await read("public/app.js"));
+assert(
+  !/<(?:script|link)[^>]+(?:src|href)=["']https?:/i.test(html),
+  "Runtime CDN dependency",
+);
+assert(
+  !/raw\.githubusercontent|freebielife\.github\.io|ton_yields_daily/.test(js),
+  "External runtime data dependency",
+);
+const embedded = String(await read("public/data/snapshot.js"));
+assert(embedded.startsWith("window.__YIELD_SNAPSHOT__="));
+assert(standalone.includes(embedded), "Standalone snapshot differs");
+assert.deepEqual(
+  JSON.parse(embedded.slice(26).trim().replace(/;$/, "")),
+  document,
+);
+const pkg = JSON.parse(await read("package.json"));
+assert(
+  !Object.values(pkg.scripts).some((s) =>
+    /market:import|import-ton-yields-daily/.test(s),
+  ),
+  "Legacy importer is still active",
+);
+const source = String(await read("collector/build-yields.mjs"));
+assert(!/t\.me\/s\//.test(source), "Telegram HTML parsing in collector");
+async function files(dir) {
+  const rows = [];
+  for (const e of await fs.readdir(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    rows.push(...(e.isDirectory() ? await files(p) : [p]));
   }
-  return result;
+  return rows;
 }
-
-const resistanceFiles = await listFiles(path.join(root, "RESISTANCE_UPLOAD"));
-if (resistanceFiles.length > 25) {
-  errors.push(`Resistance-пакет содержит ${resistanceFiles.length} файлов; лимит — 25`);
+let bytes = 0;
+const list = await files("RESISTANCE_UPLOAD");
+for (const file of list) bytes += (await fs.stat(file)).size;
+assert(list.length <= 25, "Too many Resistance files");
+assert(bytes < 2500000, `Resistance package too large: ${bytes}`);
+for (const item of document.opportunities) {
+  if (item.logo) await fs.access(`public/assets/protocols/${item.logo}.svg`);
+  if (item.flag) await fs.access(`public/assets/flags/${item.flag}.webp`);
+  assert(
+    item.yield.average7d === null || Number.isFinite(item.yield.average7d),
+  );
 }
-
-for (const relative of ["public/app.js", "public/index.html"]) {
-  const content = await fs.readFile(path.join(root, relative), "utf8");
-  if (/startapp=ref_|[?&]ref=|[?&]referral=/i.test(content)) {
-    errors.push(`Реферальная ссылка обнаружена в ${relative}`);
-  }
-}
-
-if (errors.length) {
-  console.error("Release check не пройден:");
-  errors.forEach((item) => console.error(`- ${item}`));
-  process.exit(1);
-}
-
-console.log(`Release check пройден. Возможностей: ${marketCatalog.opportunities.length}. Resistance-файлов: ${resistanceFiles.length}.`);
+console.log(
+  `Release check OK: ${document.opportunities.length} products, ${list.length} local files, ${bytes} bytes.`,
+);

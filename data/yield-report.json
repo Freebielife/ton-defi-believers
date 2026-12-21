@@ -1,0 +1,33 @@
+{
+  "startedAt": "2026-12-21T17:02:28.946Z",
+  "finishedAt": "2026-12-21T17:03:08.006Z",
+  "sources": {
+    "coffee": {
+      "status": "ok",
+      "received": 2212,
+      "eligible": 344,
+      "pages": 23,
+      "complete": true,
+      "fetchedAt": "2026-12-21T17:02:59.431Z"
+    },
+    "history": {
+      "status": "ok",
+      "received": 974
+    },
+    "palette": {
+      "status": "ok",
+      "observedAt": "2026-12-21T17:01:57.139Z",
+      "skipped": [
+        "DeDust hGRAM-GRAM LP",
+        "DeDust KINGY-tsTON LP",
+        "STON hGRAM-GRAM LP",
+        "Affluent Basic Market",
+        "Affluent USDT Multiply Vault",
+        "KINGY (Coffin)",
+        "STORM (Storm Trade)",
+        "XROCK (swap.coffee)"
+      ]
+    }
+  },
+  "count": 351
+}

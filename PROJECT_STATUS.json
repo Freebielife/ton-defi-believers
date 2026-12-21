@@ -1,24 +1,12 @@
 {
-  "release": "v0.5",
-  "stage": "awaiting-owner-deployment",
-  "completedWithoutOwnerAccess": [
-    "independent source registry for 10 core protocols",
-    "automatic STON.fi adapter",
-    "automatic DeDust catalog adapter",
-    "validation and source audit",
-    "stats, changes and 180-day history generation",
-    "static public/data export",
-    "GitHub Actions workflow",
-    "Netlify build configuration",
-    "release checker",
-    "frontend data loader",
-    "Russian owner setup guide"
+  "version": "3.0.0",
+  "status": "review-branch",
+  "pipeline": "collector/build-yields.mjs",
+  "catalog": "data/market-catalog.json",
+  "sources": [
+    "Palette Finance REST",
+    "Swap.coffee REST"
   ],
-  "ownerActionRequired": [
-    "create or select GitHub repository",
-    "upload release files",
-    "run first GitHub Action",
-    "connect repository to Netlify",
-    "provide repository or deployment URL for verification"
-  ]
+  "telegramParser": false,
+  "publication": "GitHub branch / PR; TON Storage deployment separate"
 }
