@@ -1,144 +1,37 @@
 {
-  "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T09:01:09.280Z",
-  "run": {
-    "startedAt": "2026-12-22T09:01:04.175Z",
-    "finishedAt": "2026-12-22T09:01:09.280Z",
-    "durationMs": 5105,
-    "publishedFreshData": true,
-    "previousSnapshotUpdatedAt": "2026-12-22T01:31:03.525Z"
-  },
-  "status": "degraded",
-  "buildQuality": 56,
+  "schemaVersion": "3.0",
+  "generatedAt": "2026-12-22T15:02:19.045Z",
+  "status": "ok",
   "summary": {
-    "total": 10,
-    "healthy": 2,
-    "partial": 0,
-    "degraded": 8,
-    "errors": 0,
-    "disabled": 0,
-    "averageDurationMs": 510
+    "total": 93,
+    "fresh": 93,
+    "stale": 0
   },
-  "protocols": [
-    {
-      "adapter": "stonfi",
-      "protocol": "stonfi",
+  "sources": {
+    "coffee": {
       "status": "ok",
-      "sourceStatus": "ok",
-      "durationMs": 1044,
-      "items": 1,
-      "updated": 1,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": null
+      "received": 2208,
+      "eligible": 86,
+      "pages": 23,
+      "complete": true,
+      "fetchedAt": "2026-12-22T15:02:14.004Z"
     },
-    {
-      "adapter": "dedust",
-      "protocol": "dedust",
+    "history": {
       "status": "ok",
-      "sourceStatus": "ok",
-      "durationMs": 4059,
-      "items": 1,
-      "updated": 1,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": null
+      "received": 975
     },
-    {
-      "adapter": "tonstakers",
-      "protocol": "Tonstakers",
-      "status": "degraded",
-      "sourceStatus": "integration-ready",
-      "durationMs": 1,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
-    },
-    {
-      "adapter": "evaa",
-      "protocol": "EVAA",
-      "status": "degraded",
-      "sourceStatus": "integration-ready",
-      "durationMs": 0,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
-    },
-    {
-      "adapter": "hipo",
-      "protocol": "Hipo",
-      "status": "degraded",
-      "sourceStatus": "integration-ready",
-      "durationMs": 0,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
-    },
-    {
-      "adapter": "bemo",
-      "protocol": "Bemo",
-      "status": "degraded",
-      "sourceStatus": "integration-ready",
-      "durationMs": 0,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
-    },
-    {
-      "adapter": "affluent",
-      "protocol": "Affluent",
-      "status": "degraded",
-      "sourceStatus": "integration-ready",
-      "durationMs": 0,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
-    },
-    {
-      "adapter": "storm",
-      "protocol": "Storm Trade",
-      "status": "degraded",
-      "sourceStatus": "integration-ready",
-      "durationMs": 0,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
-    },
-    {
-      "adapter": "ethena",
-      "protocol": "Ethena",
-      "status": "degraded",
-      "sourceStatus": "integration-ready",
-      "durationMs": 0,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
-    },
-    {
-      "adapter": "telegram-wallet",
-      "protocol": "Telegram Wallet",
-      "status": "degraded",
-      "sourceStatus": "manual-until-public-source",
-      "durationMs": 0,
-      "items": 1,
-      "updated": 0,
-      "unresolved": 0,
-      "retainedPreviousData": false,
-      "message": "Источник изолирован от других протоколов. Существующие данные сохранены до проверки официального endpoint или on-chain контракта."
+    "palette": {
+      "status": "ok",
+      "observedAt": "2026-12-22T15:01:56.816Z",
+      "skipped": [
+        "DeDust hGRAM-GRAM LP",
+        "STON hGRAM-GRAM LP",
+        "Affluent Basic Market",
+        "Affluent USDT Multiply Vault",
+        "KINGY (Coffin)",
+        "STORM (Storm Trade)",
+        "XROCK (swap.coffee)"
+      ]
     }
-  ]
+  }
 }
