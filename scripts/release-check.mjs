@@ -6,6 +6,8 @@ const root = process.cwd();
 const read = (p) => fs.readFile(path.join(root, p));
 const document = JSON.parse(await read("public/data/market-catalog.json"));
 validateCatalog(document);
+assert.deepEqual(await read("data/market-catalog.json"),
+  await read("public/data/market-catalog.json"), "Published catalog differs from collector output");
 const required = [
   "index.html",
   "app.js",

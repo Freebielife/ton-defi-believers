@@ -9,6 +9,11 @@ on:
       - "config/**"
       - "scripts/**"
       - "package.json"
+      - "public/app.js"
+      - "public/index.html"
+      - "public/styles.css"
+      - "public/assets/**"
+      - ".github/workflows/deploy-pages.yml"
       - ".github/workflows/update-data.yml"
   schedule:
     - cron: "17 * * * *"
@@ -44,6 +49,9 @@ jobs:
         env:
           SWAP_COFFEE_API_KEY: ${{ secrets.SWAP_COFFEE_API_KEY }}
         run: npm run build
+
+      - name: Require fresh catalog observations
+        run: node scripts/check-freshness.mjs
 
       - name: Commit changed public data
         run: |

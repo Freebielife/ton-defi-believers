@@ -379,3 +379,23 @@ export function validateCatalog(document) {
   }
   return true;
 }
+
+// Build times do not make retained or old upstream observations fresh.
+export function catalogHealth(document, now = new Date().toISOString()) {
+  const current = Date.parse(now);
+  const maxAge = settings.staleAfterHours * 3600000;
+  const rows = document.opportunities || [];
+  const fresh = rows.filter((item) => {
+    const observed = Date.parse(item.source?.observedAt || item.source?.fetchedAt);
+    return !item.sourceError && Number.isFinite(observed) &&
+      observed <= current + 60000 && current - observed <= maxAge;
+  }).length;
+  return { total: rows.length, fresh, stale: rows.length - fresh };
+}
+
+export function assertFreshCatalog(document, now = new Date().toISOString()) {
+  validateCatalog(document);
+  const health = catalogHealth(document, now);
+  if (!health.fresh) throw new Error("No fresh yield observations; publication blocked");
+  return health;
+}

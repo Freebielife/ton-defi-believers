@@ -2,7 +2,11 @@ name: Yield catalog CI
 on:
   pull_request:
   push:
-    branches: ["feat/independent-yields-v3"]
+    branches: ["main", "feat/independent-yields-v3"]
+    paths-ignore:
+      - "data/**"
+      - "public/data/**"
+      - "RESISTANCE_UPLOAD/**"
   workflow_dispatch:
 permissions:
   contents: read

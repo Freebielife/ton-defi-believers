@@ -11,6 +11,8 @@ import {
   updateHistory,
   validateCatalog,
   addressKey,
+  catalogHealth,
+  assertFreshCatalog,
 } from "../yield-engine.mjs";
 import { fetchCoffee, build } from "../build-yields.mjs";
 import { paletteMappings } from "../yield-config.mjs";
@@ -294,5 +296,36 @@ test("full collector fails when both providers fail, keeps old dates", async () 
     assert.equal(saved.opportunities[0].sourceError, true);
   } finally {
     await fs.rm(directory, { recursive: true, force: true });
+  }
+});
+
+test("new build timestamp cannot hide stale, failed or future source observations", () => {
+  const document = { schemaVersion: "3.0", generatedAt: now, opportunities: [row()] };
+  assert.equal(assertFreshCatalog(document, now).fresh, 1);
+  assert.throws(() => assertFreshCatalog(document, "2026-12-22T16:00:00Z"), /No fresh/);
+  document.opportunities[0].sourceError = true;
+  assert.throws(() => assertFreshCatalog(document, now), /No fresh/);
+  document.opportunities[0].sourceError = false;
+  assert.equal(catalogHealth(document, "2026-12-20T16:00:00Z").fresh, 0);
+});
+
+test("a healthy HTTP response with empty or stale Palette data cannot hide Coffee failure", async () => {
+  for (const populated of [false, true]) {
+    const directory = await fs.mkdtemp(path.join(os.tmpdir(), "tdb-empty-"));
+    try {
+      await fs.mkdir(path.join(directory, "data"));
+      await fs.writeFile(path.join(directory, "data/market-catalog.json"), JSON.stringify({
+        schemaVersion: "3.0", generatedAt: now, opportunities: [row()],
+      }));
+      await assert.rejects(build(directory, async (url) => {
+        if (url.includes("top-sources")) return palette(populated ? [
+          { source: "EVAA Main Pool USDT", apr: 4, tvlUsd: 12000 },
+        ] : []);
+        throw new Error("Unavailable");
+      }), /No fresh/);
+      const health = JSON.parse(await fs.readFile(path.join(directory, "data/health.json")));
+      assert.equal(health.status, "error");
+      assert.equal(health.summary.fresh, 0);
+    } finally { await fs.rm(directory, {recursive: true, force: true}); }
   }
 });

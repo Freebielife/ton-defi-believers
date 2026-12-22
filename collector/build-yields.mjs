@@ -13,6 +13,8 @@ import {
   retainMissing,
   updateHistory,
   validateCatalog,
+  catalogHealth,
+  assertFreshCatalog,
 } from "./yield-engine.mjs";
 import { writeJsonAtomic } from "./lib/utils.mjs";
 
@@ -206,6 +208,12 @@ export async function build(root = process.cwd(), request = requestJson) {
     },
     opportunities: rows,
   };
+  const summary = catalogHealth(catalog, now);
+  const status = !summary.fresh ? "error" :
+    (Object.values(reports).every((report) => report.status === "ok") && !summary.stale ? "ok" : "degraded");
+  await writeJsonAtomic(path.join(root, "data/health.json"), {
+    schemaVersion: "3.0", generatedAt: now, status, summary, sources: reports,
+  });
   validateCatalog(catalog);
   await writeJsonAtomic(path.join(root, "data/yield-history.json"), history);
   await writeJsonAtomic(path.join(root, "data/yield-report.json"), {
@@ -221,6 +229,7 @@ export async function build(root = process.cwd(), request = requestJson) {
   // Retain a usable snapshot but fail CI when neither provider is reachable.
   if (health.coffee === "error" && health.palette === "error")
     throw new Error("Both sources failed; previous dated snapshot retained");
+  assertFreshCatalog(catalog, now);
   return catalog;
 }
 
