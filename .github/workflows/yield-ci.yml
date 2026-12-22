@@ -1,0 +1,40 @@
+name: Yield catalog CI
+on:
+  pull_request:
+  push:
+    branches: ["main", "feat/independent-yields-v3"]
+    paths-ignore:
+      - "data/**"
+      - "public/data/**"
+      - "RESISTANCE_UPLOAD/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm run test:adapters
+      - name: Validate packaged snapshot without network collection
+        run: npm run sync:public && npm run sync:resistance && npm run release:check && npm run package
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Mobile, desktop and offline acceptance
+        run: python scripts/check-ui.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: TON-DeFi-Believers-v3-review
+          path: |
+            dist/TON-DeFi-Believers-v3.zip
+            dist/TON-DeFi-Believers-v3.html
+            qa-output/
+          retention-days: 7

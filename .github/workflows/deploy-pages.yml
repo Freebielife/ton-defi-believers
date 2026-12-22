@@ -1,11 +1,6 @@
 name: Deploy static site to GitHub Pages
 
 on:
-  push:
-    branches: ["main"]
-    paths:
-      - "public/**"
-      - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
   workflow_run:
     workflows: ["Update DeFi data"]
@@ -22,7 +17,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -33,6 +28,13 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: main
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Validate published catalog and freshness
+        run: npm run release:check && node scripts/check-freshness.mjs
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

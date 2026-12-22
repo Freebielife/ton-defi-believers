@@ -9,6 +9,11 @@ on:
       - "config/**"
       - "scripts/**"
       - "package.json"
+      - "public/app.js"
+      - "public/index.html"
+      - "public/styles.css"
+      - "public/assets/**"
+      - ".github/workflows/deploy-pages.yml"
       - ".github/workflows/update-data.yml"
   schedule:
     - cron: "17 * * * *"
@@ -22,6 +27,7 @@ concurrency:
 
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 12
 
@@ -41,9 +47,11 @@ jobs:
 
       - name: Build collector data
         env:
-          TONCENTER_API_KEY: ${{ secrets.TONCENTER_API_KEY }}
-          TON_RPC_URL: ${{ secrets.TON_RPC_URL }}
+          SWAP_COFFEE_API_KEY: ${{ secrets.SWAP_COFFEE_API_KEY }}
         run: npm run build
+
+      - name: Require fresh catalog observations
+        run: node scripts/check-freshness.mjs
 
       - name: Commit changed public data
         run: |
