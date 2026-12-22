@@ -41,6 +41,8 @@ assert(
   !/raw\.githubusercontent|freebielife\.github\.io|ton_yields_daily/.test(js),
   "External runtime data dependency",
 );
+assert(standalone.includes("window.__YIELD_FEED_URLS__="), "Missing TON live feed configuration");
+assert(!html.includes("window.__YIELD_FEED_URLS__="), "Branch preview opted into production feed");
 const embedded = String(await read("public/data/snapshot.js"));
 assert(embedded.startsWith("window.__YIELD_SNAPSHOT__="));
 assert(standalone.includes(embedded), "Standalone snapshot differs");

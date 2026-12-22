@@ -600,31 +600,44 @@
       Array.isArray(data.opportunities) &&
       data.opportunities.length > 0 &&
       Number.isFinite(Date.parse(data.generatedAt)) &&
+      Date.parse(data.generatedAt) <= Date.now() + 60000 &&
       data.opportunities.every(
         (i) =>
           i.id &&
           finite(i.yield?.value) &&
           i.source &&
+          Number.isFinite(Date.parse(i.source.observedAt || i.source.fetchedAt)) &&
+          Date.parse(i.source.observedAt || i.source.fetchedAt) <= Date.now() + 60000 &&
           i.links &&
           Array.isArray(i.tokens),
       )
     );
   }
   async function refresh() {
+    if ($("refreshButton").disabled) return;
     $("refreshButton").disabled = true;
     try {
-      const response = await fetch(
-        `./data/market-catalog.json?t=${Date.now()}`,
-        { cache: "no-store", signal: AbortSignal.timeout(10000) },
-      );
-      if (!response.ok) throw new Error("HTTP");
-      const data = await response.json();
-      if (!validCatalog(data)) throw new Error("Invalid catalog");
-      if (
-        !state.data ||
-        Date.parse(data.generatedAt) >= Date.parse(state.data.generatedAt)
-      )
-        state.data = data;
+      // Only the standalone TON package opts into a public live feed.
+      // Public/branch previews keep their own same-origin catalog.
+      const sources = [...(window.__YIELD_FEED_URLS__ || []), "./data/market-catalog.json"];
+      const results = await Promise.allSettled(sources.map(async (url) => {
+        const separator = url.includes("?") ? "&" : "?";
+        const response = await fetch(`${url}${separator}t=${Date.now()}`, {
+          cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer",
+          signal: AbortSignal.timeout(10000),
+        });
+        if (!response.ok) throw new Error("HTTP");
+        const data = await response.json();
+        if (!validCatalog(data)) throw new Error("Invalid catalog");
+        return data;
+      }));
+      const candidates = results.filter((r) => r.status === "fulfilled")
+        .map((r) => r.value)
+        .sort((a, b) => Date.parse(b.generatedAt) - Date.parse(a.generatedAt));
+      const data = candidates[0];
+      if (!data || (state.data && Date.parse(data.generatedAt) < Date.parse(state.data.generatedAt)))
+        throw new Error("No current catalog");
+      state.data = data;
       $("dataStatus").textContent = t("updated");
       render();
     } catch {
@@ -713,7 +726,14 @@
   if (validCatalog(window.__YIELD_SNAPSHOT__))
     state.data = window.__YIELD_SNAPSHOT__;
   translate();
-  if (location.protocol === "http:" || location.protocol === "https:")
+  if (["http:", "https:", "tonsite:"].includes(location.protocol)) {
     refresh();
-  else if (!state.data) $("dataStatus").textContent = t("errorCatalog");
+    setInterval(() => {
+      if (document.visibilityState === "visible") refresh();
+    }, 10 * 60 * 1000);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") refresh();
+    });
+    window.addEventListener("online", refresh);
+  } else if (!state.data) $("dataStatus").textContent = t("errorCatalog");
 })();

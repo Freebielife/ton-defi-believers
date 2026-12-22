@@ -34,7 +34,10 @@ for (const [relative, data] of Object.entries(assets))
   html = html.split(relative).join(data);
 html = html.replace(
   "</body>",
-  `<script>${await read("data/snapshot.js")}\nwindow.__TON_ASSETS__=${JSON.stringify(assets)};\n${await read("app.js")}</script></body>`,
+  `<script>${await read("data/snapshot.js")}\nwindow.__YIELD_FEED_URLS__=${JSON.stringify([
+    "https://freebielife.github.io/ton-defi-believers/data/market-catalog.json",
+    "https://raw.githubusercontent.com/Freebielife/ton-defi-believers/main/public/data/market-catalog.json",
+  ])};\nwindow.__TON_ASSETS__=${JSON.stringify(assets)};\n${await read("app.js")}</script></body>`,
 );
 await fs.rm(target, { recursive: true, force: true });
 await fs.mkdir(path.join(target, "data"), { recursive: true });

@@ -4,6 +4,8 @@ from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from functools import partial
 import os,json
+from datetime import datetime, timezone, timedelta
+import copy
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
 OUTPUT=ROOT/'qa-output';OUTPUT.mkdir(exist_ok=True)
@@ -109,6 +111,49 @@ try:
     assert not single_errors,single_errors
     assert single.locator('img').evaluate_all('(images)=>images.every(i=>i.src.startsWith("data:"))')
     results.append({'mode':'single HTML, file://, reduced-motion','rendered':20,'javascriptErrors':single_errors})
+    # The TON bundle refreshes a stale local snapshot from the public feed.
+    live_context=browser.new_context(viewport={'width':390,'height':844})
+    live=live_context.new_page();live_errors=[];requests=[]
+    live.on('pageerror',lambda e:live_errors.append(str(e)))
+    instant=datetime.now(timezone.utc)
+    live.clock.install(time=instant)
+    fixture=json.loads((ROOT/'public/data/market-catalog.json').read_text())
+    phase=[1]
+    def live_feed(route):
+        requests.append(route.request.url)
+        if phase[0]==4:
+            route.abort();return
+        data=copy.deepcopy(fixture)
+        minutes=0 if phase[0]==1 else 10 if phase[0]==2 else 120
+        timestamp=(instant+timedelta(minutes=minutes)).isoformat()
+        data['generatedAt']=timestamp
+        data['opportunities'][0]['yield']['value']=17.77 if phase[0]==1 else 18.88
+        data['opportunities'][0]['source']['observedAt']=timestamp
+        route.fulfill(status=200,content_type='application/json',headers={'Access-Control-Allow-Origin':'*'},body=json.dumps(data))
+    live.route('https://freebielife.github.io/ton-defi-believers/data/market-catalog.json*',live_feed)
+    live.route('https://raw.githubusercontent.com/Freebielife/ton-defi-believers/main/public/data/market-catalog.json*',live_feed)
+    live.route(base+'/ton-site.html',lambda r:r.fulfill(status=200,content_type='text/html',body=(ROOT/'RESISTANCE_UPLOAD/index.html').read_text()))
+    live.goto(base+'/ton-site.html',wait_until='networkidle')
+    live.wait_for_function("document.querySelector('.yield-number').textContent.includes('17,77')")
+    assert len(requests)==2
+    phase[0]=2
+    live.clock.fast_forward(600000)
+    live.wait_for_function("document.querySelector('.yield-number').textContent.includes('18,88')")
+    assert len(requests)==4
+    phase[0]=3
+    live.locator('#refreshButton').click()
+    live.wait_for_function("!document.getElementById('refreshButton').disabled")
+    assert '18,88' in live.locator('.yield-number').first.inner_text()
+    assert 'сохран' in live.locator('#dataStatus').inner_text().lower()
+    phase[0]=4;live_context.set_offline(True)
+    live.locator('#refreshButton').click()
+    live.wait_for_function("!document.getElementById('refreshButton').disabled")
+    assert '18,88' in live.locator('.yield-number').first.inner_text()
+    assert not overflow(live)['page']
+    assert not live_errors,live_errors
+    assert live.locator('a[href]').evaluate_all("links=>links.every(a=>a.getAttribute('href').startsWith('#')||a.href.startsWith('https://'))")
+    results.append({'mode':'TON bundle live-feed mock','initialRefresh':True,'automatic10min':True,'futureAndOlderRejected':True,'offlineRetained':True,'overflow':False,'javascriptErrors':live_errors})
+    live_context.close()
     # Untrusted provider strings must remain inert text.
     page.evaluate('''() => {const item=window.__YIELD_SNAPSHOT__.opportunities[0];item.product='<img src=x onerror="window.__injected=1">';}''')
     page.locator('#searchInput').fill('GRAM')
