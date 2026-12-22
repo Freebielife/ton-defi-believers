@@ -158,7 +158,7 @@
       methodTvl:
         "TVL разных стратегий не суммируется в «общий TVL сети»: один актив может учитываться в нескольких протоколах. Фильтр $10 000 — фильтр ликвидности, а не гарантия безопасности.",
       methodOffline:
-        "Страница включает автономный снимок и локальные изображения. Обновление получает только данные этого сайта. Избранное хранится в этом браузере.",
+        "Страница включает автономный снимок и локальные изображения. При наличии сети проверяются обновления каталога. Избранное хранится в этом браузере.",
       methodSource: "Документация поставщиков",
       methodAttribution:
         "Исходный ton-yields-bot Руслана изучен как технический ориентир. Новый сборщик написан отдельно; парсинг Telegram-канала в обновлении не используется.",
@@ -289,7 +289,7 @@
       methodTvl:
         "Strategy TVLs are not summed into a network TVL: the same underlying asset can appear in several protocols. The $10,000 filter is a liquidity filter, not a safety guarantee.",
       methodOffline:
-        "An offline snapshot and local images are bundled with the page. Refresh only requests this site. Favorites stay in this browser.",
+        "An offline snapshot and local images are bundled with the page. Catalog updates are checked when online. Favorites stay in this browser.",
       methodSource: "Provider documentation",
       methodAttribution:
         "Ruslan’s ton-yields-bot was studied as a technical reference. The new collector is written separately and does not parse the Telegram channel.",

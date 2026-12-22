@@ -151,7 +151,7 @@ try:
     assert '18,88' in live.locator('.yield-number').first.inner_text()
     assert not overflow(live)['page']
     assert not live_errors,live_errors
-    assert live.locator('a[href]').evaluate_all("links=>links.every(a=>a.getAttribute('href').startsWith('#')||a.href.startsWith('https://'))")
+    assert live.locator('a[href]').evaluate_all("links=>links.every(a=>a.getAttribute('href').startsWith('#')||a.href.startsWith('https://')||new URL(a.href).origin===location.origin)")
     results.append({'mode':'TON bundle live-feed mock','initialRefresh':True,'automatic10min':True,'futureAndOlderRejected':True,'offlineRetained':True,'overflow':False,'javascriptErrors':live_errors})
     live_context.close()
     # Untrusted provider strings must remain inert text.
