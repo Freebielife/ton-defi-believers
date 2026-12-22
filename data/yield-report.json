@@ -1,14 +1,14 @@
 {
-  "startedAt": "2026-12-22T16:52:55.060Z",
-  "finishedAt": "2026-12-22T16:53:26.532Z",
+  "startedAt": "2026-12-22T22:03:27.115Z",
+  "finishedAt": "2026-12-22T22:03:58.564Z",
   "sources": {
     "coffee": {
       "status": "ok",
       "received": 2208,
-      "eligible": 340,
+      "eligible": 349,
       "pages": 23,
       "complete": true,
-      "fetchedAt": "2026-12-22T16:53:21.617Z"
+      "fetchedAt": "2026-12-22T22:03:53.666Z"
     },
     "history": {
       "status": "ok",
@@ -16,7 +16,7 @@
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-22T16:51:56.700Z",
+      "observedAt": "2026-12-22T22:01:56.843Z",
       "skipped": [
         "STON hGRAM-GRAM LP",
         "Affluent Basic Market",
@@ -27,5 +27,5 @@
       ]
     }
   },
-  "count": 347
+  "count": 356
 }
