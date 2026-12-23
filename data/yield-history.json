@@ -205,8 +205,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 12.43150011682697,
-      "tvlUsd": 112770499.0184518,
+      "value": 12.595829336536006,
+      "tvlUsd": 112488799.88984059,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -417,8 +417,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 12.745837451265452,
-      "tvlUsd": 16267412.563434811,
+      "value": 12.742436544405278,
+      "tvlUsd": 16262677.14343023,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -531,8 +531,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 13.248888628450995,
-      "tvlUsd": 9799903.107354218,
+      "value": 13.643492068498375,
+      "tvlUsd": 9528173.072310375,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -744,7 +744,7 @@
     {
       "date": "2026-12-23",
       "value": 15.874980253163052,
-      "tvlUsd": 7560628.498593167,
+      "tvlUsd": 7550385.828689481,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -766,8 +766,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 5.4730802,
-      "tvlUsd": 3788790.460629339,
+      "value": 5.5273657,
+      "tvlUsd": 3782562.659063865,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -789,8 +789,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 10.4168283,
-      "tvlUsd": 3686394.874464431,
+      "value": 10.338856,
+      "tvlUsd": 3680485.107875419,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1001,8 +1001,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 3.798979098070556,
-      "tvlUsd": 1892599.2879374262,
+      "value": 3.798099118164174,
+      "tvlUsd": 1895499.6635236875,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -1213,8 +1213,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 14.18145887544382,
-      "tvlUsd": 1523572.3468287508,
+      "value": 13.421181704108175,
+      "tvlUsd": 1522744.2753276357,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -1236,8 +1236,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 26.25590023507658,
-      "tvlUsd": 1337832.348031189,
+      "value": 29.42334503022728,
+      "tvlUsd": 1332447.978426686,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1260,7 +1260,7 @@
     {
       "date": "2026-12-23",
       "value": 14.079405709531922,
-      "tvlUsd": 1020728.6288766215,
+      "tvlUsd": 1017900.3778613565,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1282,8 +1282,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 11.8540162,
-      "tvlUsd": 622202.632675073,
+      "value": 12.6898178,
+      "tvlUsd": 630306.708866445,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1328,8 +1328,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 3.8189672,
-      "tvlUsd": 462481.700137776,
+      "value": 3.8624149000000005,
+      "tvlUsd": 461282.051252584,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1345,7 +1345,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 385918.06313,
+      "tvlUsd": 383419.966126,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1557,32 +1557,9 @@
     {
       "date": "2026-12-23",
       "value": 14.079405709531922,
-      "tvlUsd": 232113.67546097038,
+      "tvlUsd": 232018.07315243094,
       "metric": "apr",
       "provider": "Palette Finance"
-    }
-  ],
-  "ton:stonfi:0:8ef4d0d3e08976e7fe19a4720e80c0146d126fa6c23da4bcea843f17ede4d507": [
-    {
-      "date": "2026-12-21",
-      "value": 38.0921375,
-      "tvlUsd": 221793.405166243,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-22",
-      "value": 26.7836704,
-      "tvlUsd": 230534.186129687,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 21.5949564,
-      "tvlUsd": 227764.023553911,
-      "metric": "apr",
-      "provider": "Swap.coffee"
     }
   ],
   "ton:stonfi:0:027f63554928056e73d78c9d8e64403d0ae968c6ceb5c82b64601d5795dc3806": [
@@ -1603,7 +1580,30 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 223775.452414978,
+      "tvlUsd": 223023.107446425,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:8ef4d0d3e08976e7fe19a4720e80c0146d126fa6c23da4bcea843f17ede4d507": [
+    {
+      "date": "2026-12-21",
+      "value": 38.0921375,
+      "tvlUsd": 221793.405166243,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 26.7836704,
+      "tvlUsd": 230534.186129687,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 33.1752691,
+      "tvlUsd": 222963.963570661,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1625,40 +1625,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.0000151,
-      "tvlUsd": 203344.296219268,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:9cf96b400deedd4143bd113d8d767f0042515e2ad510c4b4adbe734cd30563b8": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 194924.62551,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 195323.081964,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:ac80a2b49a7eea637d0113c00264095f5c9ef0e4326ad2bf485f8f6c5a0fb3fa": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 194581.67266,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 194632.86466,
+      "value": 0.0000178,
+      "tvlUsd": 203345.691562893,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1680,8 +1648,40 @@
     },
     {
       "date": "2026-12-23",
-      "value": 1.8158480000000001,
-      "tvlUsd": 193415.039552386,
+      "value": 2.2949048,
+      "tvlUsd": 195661.007915905,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:ac80a2b49a7eea637d0113c00264095f5c9ef0e4326ad2bf485f8f6c5a0fb3fa": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 194581.67266,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 195570.640322,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:9cf96b400deedd4143bd113d8d767f0042515e2ad510c4b4adbe734cd30563b8": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 194924.62551,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 195251.35121,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1703,8 +1703,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 1.3445261,
-      "tvlUsd": 190319.662297588,
+      "value": 1.0976259,
+      "tvlUsd": 190507.295916158,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1726,8 +1726,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 20.6161514,
-      "tvlUsd": 183527.754602824,
+      "value": 20.4668596,
+      "tvlUsd": 184656.414275615,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1749,8 +1749,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.000413,
-      "tvlUsd": 173405.226637621,
+      "value": 0.1891373,
+      "tvlUsd": 173432.598044421,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1772,8 +1772,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 89.2761144,
-      "tvlUsd": 151155.821236352,
+      "value": 88.93706079999998,
+      "tvlUsd": 151278.185358963,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1796,7 +1796,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 145792.2879,
+      "tvlUsd": 145795.4473,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1819,23 +1819,7 @@
     {
       "date": "2026-12-23",
       "value": 0.0032033000000000005,
-      "tvlUsd": 136426.50144957,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust_v2:0:b7c0961aaa0f153431b3b0624f48082b85c4c4117d24106e4718858732e050f5": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 134704.4773494848,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 135151.13948260745,
+      "tvlUsd": 135967.828298269,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1857,8 +1841,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 22.8000722,
-      "tvlUsd": 132808.607116495,
+      "value": 36.5966478,
+      "tvlUsd": 134566.557687941,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust_v2:0:b7c0961aaa0f153431b3b0624f48082b85c4c4117d24106e4718858732e050f5": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 134704.4773494848,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 130271.4504354638,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1880,8 +1880,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 7.105489800000001,
-      "tvlUsd": 125330.937852845,
+      "value": 4.353195,
+      "tvlUsd": 125541.434304095,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1903,8 +1903,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 4.8462865,
-      "tvlUsd": 118631.179005219,
+      "value": 6.7679606,
+      "tvlUsd": 120858.578441328,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1926,8 +1926,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 2.0147127,
-      "tvlUsd": 105410.502827595,
+      "value": 1.9929117,
+      "tvlUsd": 105014.034632118,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -1950,39 +1950,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 105072.139618075,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:f9092aecf3ff92ece97fc2547905e2e0ba5b636a9404ad4cf864609131bfeda4": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 104622.49520260666,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 103969.21530410502,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:29010cd6ac740545e7aef76c46fef6961602f7d06110bdf4d971ae19c8b78d7e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 104471.9856518831,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 103808.65960935457,
+      "tvlUsd": 104718.881498278,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2005,7 +1973,39 @@
     {
       "date": "2026-12-23",
       "value": 0.0000103,
-      "tvlUsd": 103424.617542894,
+      "tvlUsd": 103076.898479908,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:f9092aecf3ff92ece97fc2547905e2e0ba5b636a9404ad4cf864609131bfeda4": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 104622.49520260666,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 102547.51228180305,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:29010cd6ac740545e7aef76c46fef6961602f7d06110bdf4d971ae19c8b78d7e": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 104471.9856518831,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 102399.31686723365,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2021,7 +2021,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 91537.66618205422,
+      "tvlUsd": 92324.98086764947,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2037,7 +2037,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 89391.67803103197,
+      "tvlUsd": 88178.71481437169,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2065,29 +2065,6 @@
       "provider": "Swap.coffee"
     }
   ],
-  "ton:stonfi:0:237aafda5bf7d23fb5eaa05d79659ef35188962eabfa51c70dfa3265962a26cb": [
-    {
-      "date": "2026-12-21",
-      "value": 0,
-      "tvlUsd": 84134.058836962,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-22",
-      "value": 0.135824,
-      "tvlUsd": 86287.076146497,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0.1314443,
-      "tvlUsd": 84445.157619629,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
   "ton:stonfi_v2:0:10b40bc5ec21e5ba99bbac598bced259ba15e6db73ff6dc0e2e2b0728b052e33": [
     {
       "date": "2026-12-21",
@@ -2105,8 +2082,31 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.4220758,
-      "tvlUsd": 82456.751607542,
+      "value": 0.7270297,
+      "tvlUsd": 84497.265551495,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:237aafda5bf7d23fb5eaa05d79659ef35188962eabfa51c70dfa3265962a26cb": [
+    {
+      "date": "2026-12-21",
+      "value": 0,
+      "tvlUsd": 84134.058836962,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 0.135824,
+      "tvlUsd": 86287.076146497,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 84161.248509992,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2128,8 +2128,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 74.23917245314723,
-      "tvlUsd": 77831.1716104852,
+      "value": 66.34028876739268,
+      "tvlUsd": 77691.89586253607,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2151,8 +2151,31 @@
     },
     {
       "date": "2026-12-23",
-      "value": 2.205212,
-      "tvlUsd": 72492.551647234,
+      "value": 2.9640992,
+      "tvlUsd": 73211.363456132,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:88b66a25dd3d8cc48e3bea36ef41ad35103aa6051219df13ff16d19d41ec2e59": [
+    {
+      "date": "2026-12-21",
+      "value": 49.7745909,
+      "tvlUsd": 71942.307596962,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 61.9406748,
+      "tvlUsd": 71124.92001285,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 71.4896368,
+      "tvlUsd": 72382.223436813,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2197,31 +2220,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 64.0169986,
-      "tvlUsd": 71268.148343877,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:88b66a25dd3d8cc48e3bea36ef41ad35103aa6051219df13ff16d19d41ec2e59": [
-    {
-      "date": "2026-12-21",
-      "value": 49.7745909,
-      "tvlUsd": 71942.307596962,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-22",
-      "value": 61.9406748,
-      "tvlUsd": 71124.92001285,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 42.3181146,
-      "tvlUsd": 69217.24994882,
+      "value": 63.83701370000001,
+      "tvlUsd": 71028.602351929,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2237,7 +2237,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 66361.88452873229,
+      "tvlUsd": 66143.855558,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2259,8 +2259,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 53.98502069999999,
-      "tvlUsd": 62694.443761074,
+      "value": 53.8023819,
+      "tvlUsd": 62677.207542571,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2276,7 +2276,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 59387.97029996117,
+      "tvlUsd": 58550.85606460093,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2298,8 +2298,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 2.2243548,
-      "tvlUsd": 57605.795827573,
+      "value": 4.5024823,
+      "tvlUsd": 58508.897571477,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust_v2:0:1309fe836d986792a1af59f560e168e02e84b4276191498eff0c1c78c877a7c5": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 51830.10998134668,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 50862.06338681329,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2321,24 +2337,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 15.208014,
-      "tvlUsd": 54036.863702851,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust_v2:0:1309fe836d986792a1af59f560e168e02e84b4276191498eff0c1c78c877a7c5": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 51830.10998134668,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 51332.23054103357,
+      "value": 18.537879,
+      "tvlUsd": 49686.49593019,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2360,8 +2360,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.015993999999999998,
-      "tvlUsd": 45061.900129031,
+      "value": 0.009786999999999999,
+      "tvlUsd": 44910.459159146,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2383,24 +2383,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.22410149999999998,
-      "tvlUsd": 44568.467096115,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:e1f47a08fd7ac061ebaf5192eb947d8119f60abc5e09cffcfaef39331bbffbb9": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 39478.39092451408,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 38983.63452037796,
+      "value": 0.1916844,
+      "tvlUsd": 44616.146457977,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2416,39 +2400,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 38857.09048277114,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust_v2:0:4e50a518cffde030b1e124b2da8e80ea53bfa3115e1ced345913b100ad8acab1": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 38897.393915462104,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 38512.56078787541,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:f6b7da7344132dee2ec2334fbe9260ccf37b1821f4285330e08f74430e9d46d6": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 38656.80083630182,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 38405.81230466418,
+      "tvlUsd": 39071.532824,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2470,24 +2422,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 7.4106333,
-      "tvlUsd": 38336.394939243,
+      "value": 10.776461900000001,
+      "tvlUsd": 38773.415419902,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust:0:1f061fc7eda56c9556f340daf1ea3b37edd419cf5d2e029f2e8a443015b77769": [
+  "ton:dedust:0:e1f47a08fd7ac061ebaf5192eb947d8119f60abc5e09cffcfaef39331bbffbb9": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 37793.33734561902,
+      "tvlUsd": 39478.39092451408,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 37879.652362062174,
+      "tvlUsd": 38715.863297962766,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2509,8 +2461,40 @@
     },
     {
       "date": "2026-12-23",
-      "value": 12.2584873,
-      "tvlUsd": 37878.828723582,
+      "value": 10.8048188,
+      "tvlUsd": 38041.018078636,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust_v2:0:4e50a518cffde030b1e124b2da8e80ea53bfa3115e1ced345913b100ad8acab1": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 38897.393915462104,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 37945.79828308924,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:f6b7da7344132dee2ec2334fbe9260ccf37b1821f4285330e08f74430e9d46d6": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 38656.80083630182,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 37841.15791382537,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2532,8 +2516,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 23.144106999999998,
-      "tvlUsd": 37699.329300072,
+      "value": 33.567660599999996,
+      "tvlUsd": 37314.997545622,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:1f061fc7eda56c9556f340daf1ea3b37edd419cf5d2e029f2e8a443015b77769": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 37793.33734561902,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 36584.68721025623,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2556,7 +2556,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 36019.144306699,
+      "tvlUsd": 35898.0460285,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2578,8 +2578,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 1.5938564,
-      "tvlUsd": 34053.597710949,
+      "value": 2.8207923999999998,
+      "tvlUsd": 34406.863304958,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2602,30 +2602,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 32332.683066042,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:913abade0395b6a49e17cfe677c895b947b8ab2e70320000ce6e47e643fdb42c": [
-    {
-      "date": "2026-12-21",
-      "value": 3.2505038,
-      "tvlUsd": 30739.853374694,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-22",
-      "value": 3.0469694,
-      "tvlUsd": 30762.473416969,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 2.6623303000000003,
-      "tvlUsd": 30105.805324255,
+      "tvlUsd": 32268.784944558,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2647,8 +2624,31 @@
     },
     {
       "date": "2026-12-23",
-      "value": 48.0276937,
-      "tvlUsd": 30090.078529753,
+      "value": 56.2686715,
+      "tvlUsd": 30535.596687328,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:913abade0395b6a49e17cfe677c895b947b8ab2e70320000ce6e47e643fdb42c": [
+    {
+      "date": "2026-12-21",
+      "value": 3.2505038,
+      "tvlUsd": 30739.853374694,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 3.0469694,
+      "tvlUsd": 30762.473416969,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0.4677736,
+      "tvlUsd": 30004.58800611,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2664,39 +2664,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 29531.976478494267,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:eeab4f3d53b7d626d2931d1c64e94c1198197de72ac133d2625917d4297ab077": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 28745.091920387946,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 28548.82465001667,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:6487b31ce35d564d8174a34f3932dc09a58a6f1a164e301a61848173129ce554": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 28098.882559301623,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 28042.868447586214,
+      "tvlUsd": 29128.148286743275,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2718,8 +2686,40 @@
     },
     {
       "date": "2026-12-23",
-      "value": 5.2386645000000005,
-      "tvlUsd": 27945.731154577,
+      "value": 10.0126899,
+      "tvlUsd": 29114.779575095,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:eeab4f3d53b7d626d2931d1c64e94c1198197de72ac133d2625917d4297ab077": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 28745.091920387946,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 28052.953776615974,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:6487b31ce35d564d8174a34f3932dc09a58a6f1a164e301a61848173129ce554": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 28098.882559301623,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 27809.95765301136,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2741,8 +2741,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 21.68787712588642,
-      "tvlUsd": 27284.835113010875,
+      "value": 21.29664063465026,
+      "tvlUsd": 27277.897817044766,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2765,7 +2765,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 26843.293990077,
+      "tvlUsd": 26766.234320585,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2788,7 +2788,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 25866.669074955,
+      "tvlUsd": 25779.703958264,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2810,8 +2810,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 4.772034700000001,
-      "tvlUsd": 24622.749630959,
+      "value": 7.2222978,
+      "tvlUsd": 24902.56835771,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:6306494c04ef2187c70549ec95341d0612299838ef4867a5832d78ee2f8e43b1": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 26194.232888399012,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 24579.97103144521,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2833,8 +2849,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 6.3270512,
-      "tvlUsd": 24568.465922526,
+      "value": 6.1874499,
+      "tvlUsd": 24482.219910218,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2856,24 +2872,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 24.0879912,
-      "tvlUsd": 24505.047148166,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:6306494c04ef2187c70549ec95341d0612299838ef4867a5832d78ee2f8e43b1": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 26194.232888399012,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 24158.412694348004,
+      "value": 9.876143299999999,
+      "tvlUsd": 24290.234028577,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2889,7 +2889,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 21854.51021931446,
+      "tvlUsd": 21557.964527388285,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2911,8 +2911,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.1279605,
-      "tvlUsd": 21555.799721087,
+      "value": 0.15055100000000002,
+      "tvlUsd": 21502.609653816,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2934,8 +2934,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 3.0023923,
-      "tvlUsd": 21432.17404223,
+      "value": 3.4965148,
+      "tvlUsd": 21382.101695133,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2957,8 +2957,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.9587771,
-      "tvlUsd": 21165.277514446,
+      "value": 1.0948172,
+      "tvlUsd": 21106.739518749,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -2981,7 +2981,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 20960.687055953,
+      "tvlUsd": 20890.216111648,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3003,8 +3003,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 1.8084989999999999,
-      "tvlUsd": 20563.79920759,
+      "value": 2.2684883,
+      "tvlUsd": 20551.281767591,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3020,23 +3020,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 19894.56962979715,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:9a01584953e8e25ff09c07d12b332aac69c69aa71cd0381e6e9aa5bb3f31204c": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 18997.803844832077,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 18877.16534637413,
+      "tvlUsd": 19624.61853699125,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3052,23 +3036,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 18801.50188530686,
+      "tvlUsd": 18763.829562173272,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:stonfi_v2:0:06f327cb08004aab5f4234daedfed68c4681693d1fb03fa65c3306c626e168d4": [
+  "ton:dedust:0:9a01584953e8e25ff09c07d12b332aac69c69aa71cd0381e6e9aa5bb3f31204c": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 18328.759164615934,
+      "tvlUsd": 18997.803844832077,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 18212.369185949105,
+      "tvlUsd": 18621.019498076967,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3090,8 +3074,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 30.7822966,
-      "tvlUsd": 18047.725757233,
+      "value": 35.0112766,
+      "tvlUsd": 18281.556388464,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:06f327cb08004aab5f4234daedfed68c4681693d1fb03fa65c3306c626e168d4": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 18328.759164615934,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 17965.24401280799,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3113,8 +3113,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 3.1576605,
-      "tvlUsd": 17678.897566465,
+      "value": 3.6046123999999997,
+      "tvlUsd": 17666.788413165,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3130,7 +3130,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 17639.510540357987,
+      "tvlUsd": 17400.158534482027,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3146,7 +3146,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 17430.588410861885,
+      "tvlUsd": 17194.071286977258,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3162,7 +3162,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 17019.477321220565,
+      "tvlUsd": 16779.48558701959,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3184,40 +3184,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 14.354669000000001,
-      "tvlUsd": 15821.116343614,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:6307fd932dda4e8618f6e45fe062633a7cc6fc85b237af1f8403883f00bafd3b": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 15793.101278246633,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 15796.594449477045,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:39aed9c9ae236dbcaa385b2a89e3137dafd3f5cc58af174895118c98452727b5": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 15783.850637331621,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 15681.521858049207,
+      "value": 8.3623017,
+      "tvlUsd": 15656.062653003,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3239,24 +3207,40 @@
     },
     {
       "date": "2026-12-23",
-      "value": 2.3264331,
-      "tvlUsd": 15623.756706269,
+      "value": 2.6232543,
+      "tvlUsd": 15582.971925122,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:stonfi_v2:0:9d3790ee9dc7d5027bb0b68b252f762a57d58e2dce4b20d900ae3b837f991164": [
+  "ton:dedust:0:6307fd932dda4e8618f6e45fe062633a7cc6fc85b237af1f8403883f00bafd3b": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 15682.22408032813,
+      "tvlUsd": 15793.101278246633,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 15612.087096712137,
+      "tvlUsd": 15552.112979196429,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:39aed9c9ae236dbcaa385b2a89e3137dafd3f5cc58af174895118c98452727b5": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 15783.850637331621,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 15502.378226152014,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3278,8 +3262,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 20.1959099,
-      "tvlUsd": 15501.355916493,
+      "value": 28.4562825,
+      "tvlUsd": 15448.531044349,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:9d3790ee9dc7d5027bb0b68b252f762a57d58e2dce4b20d900ae3b837f991164": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 15682.22408032813,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 15400.245370494242,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3295,7 +3295,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 15319.336208805993,
+      "tvlUsd": 15117.320851608745,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3311,7 +3311,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 15266.985532062437,
+      "tvlUsd": 15072.805083395377,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3327,7 +3327,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 14302.63847084266,
+      "tvlUsd": 14318.597291309552,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3349,8 +3349,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 79.9207634,
-      "tvlUsd": 13844.285288004,
+      "value": 0,
+      "tvlUsd": 13749.15661177693,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3366,7 +3366,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 13775.350544497524,
+      "tvlUsd": 13588.431651429244,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3382,7 +3382,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 13621.254789498154,
+      "tvlUsd": 13436.42683472273,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3398,7 +3398,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 13359.815721305798,
+      "tvlUsd": 13076.54434463812,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3414,23 +3414,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 13035.978712748636,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:0207bd306c08f12c87abb1cd58c0d32ca01e02a27c7661be746c2e0b5ee5aaac": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 12732.103450805072,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 12649.948818234298,
+      "tvlUsd": 12859.092418408783,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3452,8 +3436,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 31.966562500000002,
-      "tvlUsd": 12531.574529188,
+      "value": 35.8192485,
+      "tvlUsd": 12565.008729302,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3469,7 +3453,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 12282.492618370305,
+      "tvlUsd": 12491.299368166881,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:0207bd306c08f12c87abb1cd58c0d32ca01e02a27c7661be746c2e0b5ee5aaac": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 12732.103450805072,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 12480.480013378829,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3485,23 +3485,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 12032.410175912059,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:184ad676d1dabdcdd325f0a25c37e7ff7ef2215fbc56f83a6f90cb874cf58a24": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 11605.759693299084,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 11532.061626180433,
+      "tvlUsd": 11878.323581822091,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3524,7 +3508,23 @@
     {
       "date": "2026-12-23",
       "value": 20,
-      "tvlUsd": 11511.953618776723,
+      "tvlUsd": 11481.068089151508,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:184ad676d1dabdcdd325f0a25c37e7ff7ef2215fbc56f83a6f90cb874cf58a24": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 11605.759693299084,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 11375.582109597688,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3540,7 +3540,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 11471.912238460485,
+      "tvlUsd": 11334.5337253647,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3556,7 +3556,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 11345.357359850113,
+      "tvlUsd": 11190.217890917735,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3572,7 +3572,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 11035.424975720704,
+      "tvlUsd": 10885.684363724176,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3588,23 +3588,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 10992.172383192752,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:6dff0ea13658e5c178ae5b511667c4315efd7ee9583213793550b4f58882903e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 10523.295633810303,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 10456.47135272703,
+      "tvlUsd": 10839.029804123451,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3620,7 +3604,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 10372.787645393755,
+      "tvlUsd": 10330.754634258881,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:6dff0ea13658e5c178ae5b511667c4315efd7ee9583213793550b4f58882903e": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 10523.295633810303,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 10314.586611257955,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3636,7 +3636,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 10087.882572501489,
+      "tvlUsd": 9950.999243270497,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3652,7 +3652,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 9636.819539438628,
+      "tvlUsd": 9493.812839339846,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3668,7 +3668,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 9594.586368,
+      "tvlUsd": 9467.810666,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3684,7 +3684,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 9539.943584310204,
+      "tvlUsd": 9446.4596452881,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3700,23 +3700,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 9314.348977681164,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:f8d60ddc76da8ad8af5cc2883a6fcfcb9b135b4095475b4bb811d104f5cfe1a6": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 9220.999201856996,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 9162.444670655403,
+      "tvlUsd": 9187.961791022219,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3732,7 +3716,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 9138.916084,
+      "tvlUsd": 9077.499543783724,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:f8d60ddc76da8ad8af5cc2883a6fcfcb9b135b4095475b4bb811d104f5cfe1a6": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 9220.999201856996,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 9038.118686346977,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3748,7 +3748,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 9071.988882072324,
+      "tvlUsd": 8948.890299986364,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3764,39 +3764,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 8965.927093079516,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:7d6c791d4b2ee04ad878bc06af948737fbb95bbff097dae64867939dea382171": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 8949.83676528221,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 8893.004150437571,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:8e9e6dcf1b030fedb4cdad5cda45dfb717063ab4e4041e1b80bc7e482d94e2f7": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 8933.391891369964,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 8842.5794991221,
+      "tvlUsd": 8844.26767235147,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3812,39 +3780,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 8827.661611856876,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:604636cc1862f7760a11c3149d45df55603eec5f74c0729a16f1a214e3e1302e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 8802.193287574692,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 8772.261612733804,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:4cc9c21a3f717c7fea0e2ce06347c56cd5c67a1a29555b75b660459a4bc92b8e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 8793.293539200436,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 8737.454993980502,
+      "tvlUsd": 8809.719353929111,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3866,24 +3802,72 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0.8294968999999999,
-      "tvlUsd": 8688.977383211,
+      "value": 4.0381473,
+      "tvlUsd": 8802.717902285,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust:0:869da75b331a9c583ef1bac0f86c27e51d755b6155d239c69bf1b8e40a55ddd9": [
+  "ton:stonfi:0:7d6c791d4b2ee04ad878bc06af948737fbb95bbff097dae64867939dea382171": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 8601.414142792893,
+      "tvlUsd": 8949.83676528221,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 8546.794056425186,
+      "tvlUsd": 8772.334227267056,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:604636cc1862f7760a11c3149d45df55603eec5f74c0729a16f1a214e3e1302e": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 8802.193287574692,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 8653.230055238339,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:4cc9c21a3f717c7fea0e2ce06347c56cd5c67a1a29555b75b660459a4bc92b8e": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 8793.293539200436,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 8618.895730429775,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:8e9e6dcf1b030fedb4cdad5cda45dfb717063ab4e4041e1b80bc7e482d94e2f7": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 8933.391891369964,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 8587.576480933418,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3899,7 +3883,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 8486.408886465571,
+      "tvlUsd": 8439.679520515394,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:869da75b331a9c583ef1bac0f86c27e51d755b6155d239c69bf1b8e40a55ddd9": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 8601.414142792893,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 8430.821887212573,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3915,7 +3915,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 8341.634922920692,
+      "tvlUsd": 8228.446575289505,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3931,23 +3931,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 8304.895089718046,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:45f986280f2eae7b42782bebf92ff1d8cf05822e9c1748bb131664fb86bdaea8": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 8214.416720458921,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 8162.25411750976,
+      "tvlUsd": 8192.20526798147,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -3969,40 +3953,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 6.7807036,
-      "tvlUsd": 8131.012275226,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:55dfc6319c90c2633ce321b72145d88fe46600d0ae2b22362a4b4bb38a553890": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 8011.313951632408,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 7960.441077394207,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:d20002ad7fbe5bef98d5a7802f65a92d40fea3b7b40a8bb6fc65506c9f624a74": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 7985.75094108036,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 7935.040395247814,
+      "value": 10.6394684,
+      "tvlUsd": 8152.547695374,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4018,7 +3970,55 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7929.037670182988,
+      "tvlUsd": 8076.314638,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:45f986280f2eae7b42782bebf92ff1d8cf05822e9c1748bb131664fb86bdaea8": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 8214.416720458921,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 8063.530559292787,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:55dfc6319c90c2633ce321b72145d88fe46600d0ae2b22362a4b4bb38a553890": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 8011.313951632408,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 7852.425181195026,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:d20002ad7fbe5bef98d5a7802f65a92d40fea3b7b40a8bb6fc65506c9f624a74": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 7985.75094108036,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 7827.369163046448,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4034,7 +4034,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7786.164742859754,
+      "tvlUsd": 7744.273178488377,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4050,7 +4050,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7525.355448447559,
+      "tvlUsd": 7423.243265833736,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4066,7 +4066,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7479.459075680074,
+      "tvlUsd": 7377.969664818289,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4082,7 +4082,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7231.76388,
+      "tvlUsd": 7207.891728,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4098,7 +4098,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7228.340604745068,
+      "tvlUsd": 7130.258641589572,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4114,7 +4114,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7113.556086732076,
+      "tvlUsd": 7017.031644380066,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4130,7 +4130,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 7023.012766434207,
+      "tvlUsd": 6908.621202278192,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4146,7 +4146,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 6543.89244093724,
+      "tvlUsd": 6455.097812628746,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4162,7 +4162,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 6444.744411455125,
+      "tvlUsd": 6357.295131118781,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4184,8 +4184,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 20.004132536947587,
-      "tvlUsd": 6364.4198330003,
+      "value": 20.004146236638004,
+      "tvlUsd": 6343.390984671281,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4201,7 +4201,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 6207.982663745694,
+      "tvlUsd": 6123.746023527639,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4217,23 +4217,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5988.719840588679,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:bb9ecb4eb8df1fa0818277b94b8d63a113c37c0202b06032ff76343742f5f227": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 5942.689417437092,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 5904.952575116943,
+      "tvlUsd": 5911.6550516910975,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4261,6 +4245,22 @@
       "provider": "Swap.coffee"
     }
   ],
+  "ton:dedust:0:bb9ecb4eb8df1fa0818277b94b8d63a113c37c0202b06032ff76343742f5f227": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 5942.689417437092,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 5824.827775722823,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
   "ton:dedust:0:a1d92fb606164f65c41a1d3e2baa54691243ba1b83d55304c22ae2ad39e6c0f5": [
     {
       "date": "2026-12-22",
@@ -4272,7 +4272,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5829.679854255711,
+      "tvlUsd": 5688.352910360369,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4288,7 +4288,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5694.668940637578,
+      "tvlUsd": 5616.798505430072,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4304,7 +4304,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5667.424937525614,
+      "tvlUsd": 5590.523170674171,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4320,7 +4320,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5637.937058233741,
+      "tvlUsd": 5561.43541490281,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4336,7 +4336,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5614.175647883873,
+      "tvlUsd": 5537.9964251335305,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4352,7 +4352,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5574.474197345515,
+      "tvlUsd": 5498.833686925131,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4368,7 +4368,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5543.43900723213,
+      "tvlUsd": 5492.189977428503,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4384,23 +4384,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5522.141977696004,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:f9e2e54c89b64f01d1dda00fef7130c59852df127949e52120bb8bc3885a53cd": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 5307.779865727932,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 5274.074780741441,
+      "tvlUsd": 5444.709108024562,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4416,7 +4400,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5243.004040104839,
+      "tvlUsd": 5171.8612761974355,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:f9e2e54c89b64f01d1dda00fef7130c59852df127949e52120bb8bc3885a53cd": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 5307.779865727932,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 5143.796149421589,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4432,7 +4432,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5126.418493766451,
+      "tvlUsd": 5056.857688967742,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4448,7 +4448,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 5058.630545015539,
+      "tvlUsd": 4989.989560609273,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4464,7 +4464,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4944.085684927556,
+      "tvlUsd": 4876.9989693861835,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4480,7 +4480,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4905.594323616597,
+      "tvlUsd": 4839.029900602424,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4496,30 +4496,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4814.340208946455,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:156e1083e80b0469926cb49da1bef7cdd9a94eb1c155e96c1d285aede6e38e7c": [
-    {
-      "date": "2026-12-21",
-      "value": 10.4070412,
-      "tvlUsd": 4884.829496559,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-22",
-      "value": 9.3192953,
-      "tvlUsd": 5008.197438144,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 10.0984568,
-      "tvlUsd": 4675.974043377,
+      "tvlUsd": 4749.014020708738,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4541,8 +4518,31 @@
     },
     {
       "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 4659.490564663,
+      "value": 0.0104072,
+      "tvlUsd": 4639.424548738,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:156e1083e80b0469926cb49da1bef7cdd9a94eb1c155e96c1d285aede6e38e7c": [
+    {
+      "date": "2026-12-21",
+      "value": 10.4070412,
+      "tvlUsd": 4884.829496559,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 9.3192953,
+      "tvlUsd": 5008.197438144,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 14.9750305,
+      "tvlUsd": 4635.286381084,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4563,54 +4563,6 @@
       "provider": "Swap.coffee"
     }
   ],
-  "ton:stonfi:0:6a39afa8ef0c3e92423452e4a315c3fc4cf13f3d513b3563ff06d80b808ad82d": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 4285.75610827773,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 4258.541005633102,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:bidask:0:eee1a7207678709dc130361c36ed1a64b048b592aaf059dd279ce4e092716ab4": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 4195.090104829602,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 4196.877999515543,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:0da9a3c5c03e8d9b1eebe45eb1a551f533a9a20dabfcb4e23aa758faca7a427e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 4220.605358706767,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 4193.803971703477,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
   "ton:dedust:0:9726eef35014082ddcedd67233cff3610df559f85c8476771c1436033d1680a9": [
     {
       "date": "2026-12-22",
@@ -4622,23 +4574,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4185.330548148955,
+      "tvlUsd": 4245.817698903928,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:stonfi:0:3bff519f85ae8cf9a5d63e2e900bca554b1713a67b4b4839837893d87fa211d7": [
+  "ton:stonfi:0:6a39afa8ef0c3e92423452e4a315c3fc4cf13f3d513b3563ff06d80b808ad82d": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 4182.702317042784,
+      "tvlUsd": 4285.75610827773,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4156.141619230238,
+      "tvlUsd": 4200.756503649828,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4654,39 +4606,71 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4151.940689676701,
+      "tvlUsd": 4153.745306,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:stonfi:0:d0a94f1df8d3faa0834f4a33d53e1f4e1a90978de7f9e041053441275f785e0a": [
+  "ton:dedust:0:0da9a3c5c03e8d9b1eebe45eb1a551f533a9a20dabfcb4e23aa758faca7a427e": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 4153.928205088279,
+      "tvlUsd": 4220.605358706767,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4127.550226588397,
+      "tvlUsd": 4136.897891992185,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust:0:b8d0f63455737205ca6e8d54f4987dab25ee8d4e6055137c08bb2335a77b9ce7": [
+  "ton:bidask:0:eee1a7207678709dc130361c36ed1a64b048b592aaf059dd279ce4e092716ab4": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 4146.927237323118,
+      "tvlUsd": 4195.090104829602,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4120.5937158692095,
+      "tvlUsd": 4126.052755968999,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:20bd51e5711dccd7dadf0a3e6ea9066fcae2403a86c2339006030245459b1732": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 4806.681185215951,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 4119.839962637949,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:3bff519f85ae8cf9a5d63e2e900bca554b1713a67b4b4839837893d87fa211d7": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 4182.702317042784,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 4099.746583155324,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4702,7 +4686,39 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4108.68443549265,
+      "tvlUsd": 4086.8713865262393,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:d0a94f1df8d3faa0834f4a33d53e1f4e1a90978de7f9e041053441275f785e0a": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 4153.928205088279,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 4071.5431495310504,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:b8d0f63455737205ca6e8d54f4987dab25ee8d4e6055137c08bb2335a77b9ce7": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 4146.927237323118,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 4064.681032292381,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4718,7 +4734,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4103.95691988708,
+      "tvlUsd": 4048.269982397739,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4734,7 +4750,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4083.575789753013,
+      "tvlUsd": 4023.192881141003,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4750,7 +4766,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4032.007504,
+      "tvlUsd": 3998.563862,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4766,7 +4782,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 4019.833422570163,
+      "tvlUsd": 3965.287963909161,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4782,7 +4798,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3885.5072847191286,
+      "tvlUsd": 3832.784508748934,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4798,7 +4814,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3833.3552604329166,
+      "tvlUsd": 3781.3401396776917,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4814,7 +4830,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3825.4655828945397,
+      "tvlUsd": 3773.557517839087,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4830,7 +4846,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3804.610968775564,
+      "tvlUsd": 3752.9858817375407,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4846,7 +4862,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3750.4171479709644,
+      "tvlUsd": 3739.770776,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4869,7 +4885,7 @@
     {
       "date": "2026-12-23",
       "value": 20,
-      "tvlUsd": 3739.1483745956316,
+      "tvlUsd": 3729.116577932702,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4891,24 +4907,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 1.4108079,
-      "tvlUsd": 3720.887606136,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:20bd51e5711dccd7dadf0a3e6ea9066fcae2403a86c2339006030245459b1732": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 4806.681185215951,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3695.4540189991008,
+      "value": 1.520567,
+      "tvlUsd": 3713.550047777,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4924,23 +4924,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3652.4804627066997,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:e1136271480a298b27583792ca53564ab3c309c1b7c2ded0a6ba134096b9a0bd": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3609.6840623816684,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3586.7621042042883,
+      "tvlUsd": 3602.919647333086,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -4956,87 +4940,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3571.5600601433994,
+      "tvlUsd": 3542.4881217193606,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:stonfi:0:691f810cfcbf8e4866938394a61fedb169e18d7ae4c4b31aefaf18276db00927": [
+  "ton:stonfi_v2:0:e1136271480a298b27583792ca53564ab3c309c1b7c2ded0a6ba134096b9a0bd": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 3560.291564038508,
+      "tvlUsd": 3609.6840623816684,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3537.683254579889,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:381a29bbae87a22a03bb8aca1ad4aa8b1012a6462b52aa09e069291a3c866d76": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3490.2359110357293,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3468.0724639862487,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:8caeb318d643c474399a64f5aaef706c85df1172facbd1f53031b9edb0d5835b": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3468.313185737718,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3446.2889508142102,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:52355554fd830ab48a4db5c84823d4aa8e8c301ef6ef936f7817a9229128eff4": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3464.537884037259,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3442.5376227652373,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:2212fce3578671c9c4c8577a658a5c444d071dbeb9ce47b9850ef0047be9e342": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3394.2455044316907,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3372.6916088131898,
+      "tvlUsd": 3537.9765428367004,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5052,7 +4972,87 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3347.714694,
+      "tvlUsd": 3522.835466,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:691f810cfcbf8e4866938394a61fedb169e18d7ae4c4b31aefaf18276db00927": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3560.291564038508,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3489.6801322029855,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:381a29bbae87a22a03bb8aca1ad4aa8b1012a6462b52aa09e069291a3c866d76": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3490.2359110357293,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3421.013896296454,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:8caeb318d643c474399a64f5aaef706c85df1172facbd1f53031b9edb0d5835b": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3468.313185737718,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3399.5259654514207,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:52355554fd830ab48a4db5c84823d4aa8e8c301ef6ef936f7817a9229128eff4": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3464.537884037259,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3395.825539489054,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:2212fce3578671c9c4c8577a658a5c444d071dbeb9ce47b9850ef0047be9e342": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3394.2455044316907,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3326.927271989699,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5068,87 +5068,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3332.6974812711214,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:b8067cd0e2349a68d6b3ecd075867686dcac36598d1f7b44690354fe15bc9537": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3344.3487931758773,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3323.1117480929984,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:cd2aa33f6e50da30c7c49bfe8ed6769f8f5e19ee3fd93062b9a86acd1c0d91c6": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3272.933491831735,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3255.016911635349,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:b4b3f0c4fdc3570223f773efe429a6c37e36ba606f48459ab89e8067d6c0d42b": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3268.362150215153,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3247.60763009066,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:1aad4672aff5851b7b1d57dc18e9fb796be5209b5fdb6c78cd2ab482df653323": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3260.307307232735,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3239.6039363974255,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:f1451b6d9c5321e46fefa1c3dafbe865e59f00b5a6a76f9c5565fbd18fdd8a9c": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3239.4403381399293,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3218.869475242868,
+      "tvlUsd": 3287.475828136532,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5164,7 +5084,71 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3187.7574444643665,
+      "tvlUsd": 3285.4950641085643,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:b8067cd0e2349a68d6b3ecd075867686dcac36598d1f7b44690354fe15bc9537": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3344.3487931758773,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3278.020164580167,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:cd2aa33f6e50da30c7c49bfe8ed6769f8f5e19ee3fd93062b9a86acd1c0d91c6": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3272.933491831735,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3232.687351092179,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:b4b3f0c4fdc3570223f773efe429a6c37e36ba606f48459ab89e8067d6c0d42b": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3268.362150215153,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3203.540568321468,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:1aad4672aff5851b7b1d57dc18e9fb796be5209b5fdb6c78cd2ab482df653323": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3260.307307232735,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3195.645477422824,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5180,7 +5164,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3150.5254533443986,
+      "tvlUsd": 3107.7757078173922,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5196,7 +5180,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3136.498389105908,
+      "tvlUsd": 3095.193562215639,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:f1451b6d9c5321e46fefa1c3dafbe865e59f00b5a6a76f9c5565fbd18fdd8a9c": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3239.4403381399293,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3082.5146871479947,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5212,135 +5212,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 3112.9706045325743,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:7d0424c1e0011ccc775c4790d11d2dc021eeaffda4156cc8da201bd21db91b7d": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3072.6905689533205,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3053.1785885427394,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:e1d3e6eb4d8456d4d44f4b5f07b8d0031c94c8e80981a7faf208c06386608132": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3053.011320148653,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 3033.6243054996917,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:d31b5151da9f5bb80c2c8113eddb9d9aedbd4a0748ca358d39e146948050e8ad": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3006.6667081839432,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2987.5739877831334,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:4464d42d7baf29b2d57b3c6e55ae2b0b2c0d34c54b7a081cb18aef75a6e393a5": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 3000.52815372291,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2981.4744139326444,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:012c58f261320ef45f34309ecb7820ecdd7f3b7b52439c9cd8d2aed0b4b681e3": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2972.00007,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2968.906421492934,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:f22edd966dc751f76a126a90f0c2617ce89afa23aee6dca97b2a813dcd6fde27": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2922.671809814439,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2905.296356316047,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:123e245683bd5e93ae787764ebf22291306f4a3fcbb2dcfcf9e337186af92c83": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2861.6899957531814,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2889.8996220121517,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:465d9f5d759796ca9c7c124262787257ef972dd1ba649aed18e18a18af734cd1": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2872.437092502574,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2799.587661683833,
+      "tvlUsd": 3070.7304439157,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5362,8 +5234,136 @@
     },
     {
       "date": "2026-12-23",
-      "value": 31.760066135142985,
-      "tvlUsd": 2792.225304432136,
+      "value": 33.83104713561506,
+      "tvlUsd": 3043.934645814247,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:7d0424c1e0011ccc775c4790d11d2dc021eeaffda4156cc8da201bd21db91b7d": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3072.6905689533205,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 3011.749750832461,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:e1d3e6eb4d8456d4d44f4b5f07b8d0031c94c8e80981a7faf208c06386608132": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3053.011320148653,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2992.460801504831,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:d31b5151da9f5bb80c2c8113eddb9d9aedbd4a0748ca358d39e146948050e8ad": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3006.6667081839432,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2947.035344432306,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:012c58f261320ef45f34309ecb7820ecdd7f3b7b52439c9cd8d2aed0b4b681e3": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2972.00007,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2941.679494,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:4464d42d7baf29b2d57b3c6e55ae2b0b2c0d34c54b7a081cb18aef75a6e393a5": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 3000.52815372291,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2941.0185362137076,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:f22edd966dc751f76a126a90f0c2617ce89afa23aee6dca97b2a813dcd6fde27": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2922.671809814439,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2890.5512273281242,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:123e245683bd5e93ae787764ebf22291306f4a3fcbb2dcfcf9e337186af92c83": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2861.6899957531814,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2855.9116024521095,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:465d9f5d759796ca9c7c124262787257ef972dd1ba649aed18e18a18af734cd1": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2872.437092502574,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2805.8246385788716,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5395,23 +5395,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2724.628332714754,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:d664bc6d63967f52e277dfcdf7bea99629917ea240e49f4f76ac47f59aae33b8": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2679.9401520099873,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2662.922187273837,
+      "tvlUsd": 2660.7810630405834,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5427,7 +5411,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2648.064605030128,
+      "tvlUsd": 2644.497867192564,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:d664bc6d63967f52e277dfcdf7bea99629917ea240e49f4f76ac47f59aae33b8": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2679.9401520099873,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2626.788771578582,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5443,7 +5443,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2567.342797053666,
+      "tvlUsd": 2532.50630616351,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5459,7 +5459,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2526.0780686252806,
+      "tvlUsd": 2491.801502314588,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5475,23 +5475,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2522.0003277363066,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:89b30aa7f24289feef6bf5295666a67759bd2e942af7b97e838077012e4815c8": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2497.2029255602265,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2481.345365720944,
+      "tvlUsd": 2487.77909263557,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5507,39 +5491,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2478.572286,
+      "tvlUsd": 2461.240022,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust:0:b730bcb1e00b5c6980bcf180ce05e7e7833a38962dbcfdcaba19983eaded1eec": [
+  "ton:stonfi:0:89b30aa7f24289feef6bf5295666a67759bd2e942af7b97e838077012e4815c8": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 2445.489122001229,
+      "tvlUsd": 2497.2029255602265,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2429.959951467461,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:e710bda6b5da3812045666a61d9537b582a1e3085e7e2e5d9ddf4d08ef9d4904": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2440.500180874656,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2425.0026907588626,
+      "tvlUsd": 2447.675781227798,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5555,7 +5523,39 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2400.6633247081922,
+      "tvlUsd": 2423.569410584648,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:b730bcb1e00b5c6980bcf180ce05e7e7833a38962dbcfdcaba19983eaded1eec": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2445.489122001229,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2396.9876199931105,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:e710bda6b5da3812045666a61d9537b582a1e3085e7e2e5d9ddf4d08ef9d4904": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2440.500180874656,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2392.0976247730605,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5571,7 +5571,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2392.1950842539154,
+      "tvlUsd": 2359.7351874470983,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5587,23 +5587,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2368.5771957213083,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:06e8ac6bf2d9f18b72d45c2dea9c560b01f1fed4cd2a2f767c720f063a325d79": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2362.255344423777,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2347.2547190855453,
+      "tvlUsd": 2337.38839451437,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5619,7 +5603,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2324.8841529186084,
+      "tvlUsd": 2320.766421792299,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:06e8ac6bf2d9f18b72d45c2dea9c560b01f1fed4cd2a2f767c720f063a325d79": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2362.255344423777,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2315.4046218830445,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5635,7 +5635,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2324.687370342373,
+      "tvlUsd": 2293.1434913978346,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:e9212211c0fb7455dd02bd4d958a41b1441a020ae0289f2114d29b9dd9f59b31": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2327.1820486473443,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2281.026936449029,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5657,24 +5673,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 2.1123932,
-      "tvlUsd": 2317.453403144,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:e9212211c0fb7455dd02bd4d958a41b1441a020ae0289f2114d29b9dd9f59b31": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2327.1820486473443,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2312.4041432494278,
+      "value": 3.4017516,
+      "tvlUsd": 2278.804698709,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5690,23 +5690,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2297.2019132457467,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:8716240cfd34d22222a150299648de1a3d24eac49e154811320c5699e22cf2ab": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2218.2204742999397,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2213.1149144357114,
+      "tvlUsd": 2266.0309867861115,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5722,7 +5706,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2195.1198244067837,
+      "tvlUsd": 2179.420229867138,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:c3af54e00c8a47a36c6d8bebb0c7d06291d6f07549fbe3926fb7849030f42843": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2165.095162,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2165.095162,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5744,8 +5744,24 @@
     },
     {
       "date": "2026-12-23",
-      "value": 20,
-      "tvlUsd": 2186.349104488975,
+      "value": 24.28702705092416,
+      "tvlUsd": 2163.4050080056913,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:8716240cfd34d22222a150299648de1a3d24eac49e154811320c5699e22cf2ab": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2218.2204742999397,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2159.1203915793863,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5761,23 +5777,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2173.8777504322175,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:c3af54e00c8a47a36c6d8bebb0c7d06291d6f07549fbe3926fb7849030f42843": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2165.095162,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2165.095162,
+      "tvlUsd": 2143.5370798385884,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5793,39 +5793,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2109.2231786213715,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:e89006c0913dbe315c822bbd79183b4c605aa40cdbc3d3abed40a588fcd37bc2": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2101.227180442541,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2087.8841175265306,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:5b5fe9797f4d92d4991aef674cf68417abbd2393e705429fe0c08e651572cafe": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 2086.7151083993726,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 2073.464199007796,
+      "tvlUsd": 2080.602951462118,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5841,7 +5809,39 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2065.893380641076,
+      "tvlUsd": 2061.6250657946725,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:e89006c0913dbe315c822bbd79183b4c605aa40cdbc3d3abed40a588fcd37bc2": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2101.227180442541,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2059.553441886571,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:5b5fe9797f4d92d4991aef674cf68417abbd2393e705429fe0c08e651572cafe": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 2086.7151083993726,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 2045.329188458097,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5857,7 +5857,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 2019.3613252151722,
+      "tvlUsd": 1991.9604411218897,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5873,23 +5873,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1975.308500469502,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:c5edcefd8e4f5fec153ba6a93403b45f809a2ed3a2877f2d238f189264a73c3e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1934.9613070960784,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1941.889392179582,
+      "tvlUsd": 1948.5053728697033,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5905,7 +5889,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1937.4101969512842,
+      "tvlUsd": 1935.9601012592047,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:c5edcefd8e4f5fec153ba6a93403b45f809a2ed3a2877f2d238f189264a73c3e": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1934.9613070960784,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1931.8818083229648,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5921,23 +5921,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1933.0057936652292,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:e5c5fff5a2d846813662871a77099b29a20a9cb4af0511b5480c06bd3664daef": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1937.5075791742713,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1925.2041567886329,
+      "tvlUsd": 1906.7766750609987,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5953,23 +5937,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1921.4051548499663,
+      "tvlUsd": 1905.7041566872106,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust_v2:0:c3e3f557e907084a1b0f0bc680977ab503ec650ee1ddb74acc8efa14f2534e0b": [
+  "ton:dedust:0:e5c5fff5a2d846813662871a77099b29a20a9cb4af0511b5480c06bd3664daef": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 1924.3938381633525,
+      "tvlUsd": 1937.5075791742713,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1917.6307376727505,
+      "tvlUsd": 1899.0808992530108,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -5985,7 +5969,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1916.1447291764555,
+      "tvlUsd": 1890.1443997779888,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust_v2:0:c3e3f557e907084a1b0f0bc680977ab503ec650ee1ddb74acc8efa14f2534e0b": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1924.3938381633525,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1885.9678185403466,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6001,39 +6001,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1883.390832,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:2027aa1bbb682a1eafe58cb937260c293f52edbfc8098c4c9dceb995959d9bfb": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1880.8281285930098,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1868.8846280103014,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:5ea65c6c7a1f11d501e5170b821e25279bb321a7968043bfe7efe9f989796109": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1863.262777110554,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1868.593458544854,
+      "tvlUsd": 1870.621922,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6049,7 +6017,39 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1839.9011663930837,
+      "tvlUsd": 1858.1243854940183,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:5ea65c6c7a1f11d501e5170b821e25279bb321a7968043bfe7efe9f989796109": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1863.262777110554,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1854.4157141054422,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:2027aa1bbb682a1eafe58cb937260c293f52edbfc8098c4c9dceb995959d9bfb": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1880.8281285930098,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1843.525574909504,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6065,7 +6065,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1815.9933399407505,
+      "tvlUsd": 1791.3519731875335,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6081,7 +6081,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1787.7637613782938,
+      "tvlUsd": 1763.5054441568932,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6113,7 +6113,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1735.0192113488854,
+      "tvlUsd": 1711.4765893742253,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6129,7 +6129,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1715.9274726381343,
+      "tvlUsd": 1692.6439080758453,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6145,7 +6145,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1711.4479751443496,
+      "tvlUsd": 1688.2251932612626,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6161,7 +6161,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1698.7861558934699,
+      "tvlUsd": 1675.7351833034356,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6177,23 +6177,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1695.2603535253556,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:f745c2a237e07ccc7a14396da3cc794d4a639ee61c7e365e5aafe7245aa83336": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1692.436669379427,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1681.6894787990461,
+      "tvlUsd": 1672.257222844948,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6214,34 +6198,18 @@
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust:0:474ceee493fa33d11e56209a7525edef5738be31374d80bf095397c750821eb9": [
+  "ton:dedust:0:f745c2a237e07ccc7a14396da3cc794d4a639ee61c7e365e5aafe7245aa83336": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 1669.5584154622081,
+      "tvlUsd": 1692.436669379427,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1658.95650473746,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:6ba93494b94d95dc6f4e89c41a8c901f8ece69785173115504eca352a8ce52e2": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1667.4599693436785,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1655.238481444163,
+      "tvlUsd": 1658.8704924620886,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6262,6 +6230,38 @@
       "provider": "Swap.coffee"
     }
   ],
+  "ton:dedust:0:474ceee493fa33d11e56209a7525edef5738be31374d80bf095397c750821eb9": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1669.5584154622081,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1636.4459840423758,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:6ba93494b94d95dc6f4e89c41a8c901f8ece69785173115504eca352a8ce52e2": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1667.4599693436785,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1631.4021372488587,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
   "ton:dedust:0:2dac9327a5f12602b614ab363c62be82f0d91a260d131b1ee5979c6e0cd62796": [
     {
       "date": "2026-12-22",
@@ -6273,7 +6273,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1642.7134529698787,
+      "tvlUsd": 1620.4233356138343,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6289,23 +6289,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1634.02129771928,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:2fc574cd07af68bca2b57271859eff721834554482931abaa5b45359397a2585": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1607.249430164788,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1597.0431895126499,
+      "tvlUsd": 1618.8808325558832,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6328,7 +6312,23 @@
     {
       "date": "2026-12-23",
       "value": 20,
-      "tvlUsd": 1596.4909275185678,
+      "tvlUsd": 1592.2076868566323,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:2fc574cd07af68bca2b57271859eff721834554482931abaa5b45359397a2585": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1607.249430164788,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1575.372775812348,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6344,7 +6344,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1593.702385916724,
+      "tvlUsd": 1575.3520069149374,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6360,7 +6360,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1570.79724109633,
+      "tvlUsd": 1549.4829608831333,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6376,7 +6376,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1560.6103929488108,
+      "tvlUsd": 1539.4343389370772,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6399,7 +6399,7 @@
     {
       "date": "2026-12-23",
       "value": 20,
-      "tvlUsd": 1511.59849751949,
+      "tvlUsd": 1519.3574353361641,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6415,7 +6415,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1507.1222387517753,
+      "tvlUsd": 1486.6719700144329,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6431,23 +6431,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1489.1618977167238,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust_v2:0:47e56a2474b7ebbd54f50a8dbdc1d148b2933815fff0f5b02ad8f64ae6d7eef3": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1491.6761702104304,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1479.8908176122434,
+      "tvlUsd": 1468.9553343612922,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6463,23 +6447,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1472.3948735344352,
+      "tvlUsd": 1452.4158233439193,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust_v2:0:33e3924bb8b66f044b3e7f76bcd2415cff8bcc623901af5609235b959161e99d": [
+  "ton:dedust_v2:0:47e56a2474b7ebbd54f50a8dbdc1d148b2933815fff0f5b02ad8f64ae6d7eef3": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 1463.0474212829981,
+      "tvlUsd": 1491.6761702104304,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1457.9056792256151,
+      "tvlUsd": 1451.5189595255015,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6495,7 +6479,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1454.3354093073858,
+      "tvlUsd": 1434.601409509731,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust_v2:0:33e3924bb8b66f044b3e7f76bcd2415cff8bcc623901af5609235b959161e99d": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1463.0474212829981,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1433.8335006162886,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6511,7 +6511,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1438.9060810901963,
+      "tvlUsd": 1419.3814431481128,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6527,7 +6527,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1433.6997460111652,
+      "tvlUsd": 1414.2457532687645,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6543,23 +6543,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1420.7465569891883,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:0c40573ffe3ff16d9ed51ab90b4d225a3cbc4e15f8b942bb03221e0f4ce2534e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1418.2475286535778,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1409.2414743908896,
+      "tvlUsd": 1411.6885515804097,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6575,7 +6559,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1408.2721410959584,
+      "tvlUsd": 1403.58432,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:0c40573ffe3ff16d9ed51ab90b4d225a3cbc4e15f8b942bb03221e0f4ce2534e": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1418.2475286535778,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1390.1193579984124,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6591,71 +6591,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1386.0607431210688,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:0c3b5737592fccb00178ae51198e931edc1439d222f2a82108974a6f633c8505": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1390.905393599263,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1382.0729654117006,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:4bf594c12ae336a0a9c81dfd5db105c0ecd5d9e63b9417dbe748a8f071c86937": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1388.8486842588093,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1380.0293164401517,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:cc060719e266a2e83d1d5d06d7a997bdd978d758cd845a4a145d64897ba573a4": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1380.058285270313,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1371.2947376161062,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:1c4ba80d88d8a6fc2c618abcadee7b226ca90555fee111888c83dc9f0ea57f19": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1378.00680809448,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1369.2562875842598,
+      "tvlUsd": 1384.5993200797302,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6671,7 +6607,71 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1368.9609936124548,
+      "tvlUsd": 1375.9758643694686,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:0c3b5737592fccb00178ae51198e931edc1439d222f2a82108974a6f633c8505": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1390.905393599263,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1363.3195008083958,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:4bf594c12ae336a0a9c81dfd5db105c0ecd5d9e63b9417dbe748a8f071c86937": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1388.8486842588093,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1361.9993674205286,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:cc060719e266a2e83d1d5d06d7a997bdd978d758cd845a4a145d64897ba573a4": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1380.058285270313,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1352.687523694574,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:1c4ba80d88d8a6fc2c618abcadee7b226ca90555fee111888c83dc9f0ea57f19": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1378.00680809448,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1350.6767335630907,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6687,7 +6687,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1354.0339117808862,
+      "tvlUsd": 1335.6609114605355,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6703,7 +6703,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1328.3799507474803,
+      "tvlUsd": 1310.3550511875198,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:708a9fece0fd6fd8dffdfce76a980d46db1f660495bf08b8751aa76253bcd8e5": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1318.904276314986,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1292.7463851059424,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6725,40 +6741,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 44.49308025717407,
-      "tvlUsd": 1313.374505369062,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:708a9fece0fd6fd8dffdfce76a980d46db1f660495bf08b8751aa76253bcd8e5": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1318.904276314986,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1310.5290644850309,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi:0:abc4f1aa06c886cc2ec45251ac11097bcef6e9710f5389c401de4a70f0756e4f": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1296.5689164785447,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1288.3355370569664,
+      "value": 6.407492847760706,
+      "tvlUsd": 1285.478428116383,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6774,7 +6758,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1281.3446387784873,
+      "tvlUsd": 1282.3997742309052,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi:0:abc4f1aa06c886cc2ec45251ac11097bcef6e9710f5389c401de4a70f0756e4f": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1296.5689164785447,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1270.8540035228955,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6790,7 +6790,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1267.3651389760803,
+      "tvlUsd": 1250.1681545417814,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6806,7 +6806,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1265.6192934181247,
+      "tvlUsd": 1248.4459985094104,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6822,23 +6822,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1259.530647388381,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:e12707a839bcc1fbd803b2cfd6dcd7c8e26ae44689976e9455b87f26147f2069": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1262.5457306880276,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1254.5284028732588,
+      "tvlUsd": 1240.252143885021,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6854,7 +6838,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1252.8582523045554,
+      "tvlUsd": 1239.123780296209,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:e12707a839bcc1fbd803b2cfd6dcd7c8e26ae44689976e9455b87f26147f2069": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1262.5457306880276,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1237.5056011935255,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6870,7 +6870,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1249.8249405304375,
+      "tvlUsd": 1232.8659605278274,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6886,7 +6886,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1230.2968373893782,
+      "tvlUsd": 1213.9010633692944,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6902,7 +6902,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1226.6914504992585,
+      "tvlUsd": 1210.0463707734846,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6918,7 +6918,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1223.01490903808,
+      "tvlUsd": 1206.419716613397,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6934,7 +6934,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1207.2880558449492,
+      "tvlUsd": 1194.477607524344,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6973,7 +6973,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1172.1545781801642,
+      "tvlUsd": 1156.249513873407,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6989,7 +6989,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1168.301138230934,
+      "tvlUsd": 1152.448361575768,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7005,55 +7005,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1166.0895351184658,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:346da5856cb8f9184be76e47951847fbf9dee456b0b292bd5fcd3ebc9c83d43a": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1158.924619356364,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1151.5652989292753,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:ef04578a0e306acf70c0739c1b1ec32cd4815f4152986061fc0eed8c6c092a5e": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1157.0083137101958,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1149.6611620704903,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:da8db457c24d0a3fd33d9bc9cd589ace664e7b1d9304964ed38e5bf366027cd7": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1148.155943693048,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1140.8650057417976,
+      "tvlUsd": 1150.2667678924142,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7069,23 +7021,55 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1134.1351483866051,
+      "tvlUsd": 1142.877502,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
   ],
-  "ton:dedust:0:16232133db7fc85b8d174ca790ca5393ac6293820f7de3be931f5838847964f8": [
+  "ton:dedust:0:346da5856cb8f9184be76e47951847fbf9dee456b0b292bd5fcd3ebc9c83d43a": [
     {
       "date": "2026-12-22",
       "value": 0,
-      "tvlUsd": 1137.7237106828284,
+      "tvlUsd": 1158.924619356364,
       "metric": "apr",
       "provider": "Swap.coffee"
     },
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1130.4990187532865,
+      "tvlUsd": 1135.9396122887504,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:ef04578a0e306acf70c0739c1b1ec32cd4815f4152986061fc0eed8c6c092a5e": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1157.0083137101958,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1134.061312823558,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:da8db457c24d0a3fd33d9bc9cd589ace664e7b1d9304964ed38e5bf366027cd7": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1148.155943693048,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1125.3845122817763,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7101,7 +7085,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1128.3582378050096,
+      "tvlUsd": 1113.0474497336866,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:16232133db7fc85b8d174ca790ca5393ac6293820f7de3be931f5838847964f8": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1137.7237106828284,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1103.552941674445,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7117,7 +7117,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1113.1030652749293,
+      "tvlUsd": 1097.9992759259746,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7133,7 +7133,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1089.8122953482195,
+      "tvlUsd": 1078.158909228278,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7149,7 +7149,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1081.267435255974,
+      "tvlUsd": 1066.5956262551094,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7165,7 +7165,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1081.199894646127,
+      "tvlUsd": 1066.5290021094925,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7181,23 +7181,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1074.407074709971,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:1756e365b3a2ad450e2b5420648b11af24a50c9a85f95b9c153192bfc1dbec76": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1078.7937586326582,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1071.943279479898,
+      "tvlUsd": 1059.828354519817,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7213,7 +7197,23 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1064.8764313544023,
+      "tvlUsd": 1059.466922156725,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:dedust:0:1756e365b3a2ad450e2b5420648b11af24a50c9a85f95b9c153192bfc1dbec76": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1078.7937586326582,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1057.3979907349665,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7229,7 +7229,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1057.7616473730668,
+      "tvlUsd": 1043.4087903899804,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7245,7 +7245,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1056.648333772045,
+      "tvlUsd": 1042.310583435085,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7261,7 +7261,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1044.506872628657,
+      "tvlUsd": 1030.333870801713,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7277,7 +7277,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1035.8961617163204,
+      "tvlUsd": 1021.8399993517962,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7293,7 +7293,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1029.2512615082064,
+      "tvlUsd": 1015.2852643549004,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7309,23 +7309,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1022.4814503318086,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:7e4859db66f59f3a64609e443e12211ff3d93ddf85e79d109a6ec2d2323f8960": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1017.8126836186711,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1011.3494421373874,
+      "tvlUsd": 1008.6073133171818,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7341,39 +7325,7 @@
     {
       "date": "2026-12-23",
       "value": 0,
-      "tvlUsd": 1007.8341772498011,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:dedust:0:2c4c3e9b8886123ae2de0d4e4c09b9319b6187c0ea16a6bd3d3b5bc3af812944": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1012.463922703865,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1006.0346465425015,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:7eaa750e4e09a39258595d95df642f0655338bbc32f658cdbcfd84019fb3f4f1": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1010.3499841620775,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1004.2703309699705,
+      "tvlUsd": 1003.4738557071408,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -7585,7 +7537,7 @@
     {
       "date": "2026-12-23",
       "value": 54.01536701923191,
-      "tvlUsd": 937664.4612185734,
+      "tvlUsd": 937155.7766569604,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -7797,7 +7749,7 @@
     {
       "date": "2026-12-23",
       "value": 18.57012209056228,
-      "tvlUsd": 34460.381033278296,
+      "tvlUsd": 34441.68621808167,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -8220,8 +8172,8 @@
     },
     {
       "date": "2026-12-23",
-      "value": 12.300839999999999,
-      "tvlUsd": 5161296.457437028,
+      "value": 12.447532500000001,
+      "tvlUsd": 5158496.445349129,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -8433,7 +8385,7 @@
     {
       "date": "2026-12-23",
       "value": 42.270477837176344,
-      "tvlUsd": 2160237.755036413,
+      "tvlUsd": 2160259.335833167,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -8857,7 +8809,7 @@
     {
       "date": "2026-12-23",
       "value": 1.6116900229193876,
-      "tvlUsd": 45932.25052496978,
+      "tvlUsd": 45932.709388611394,
       "metric": "apr",
       "provider": "Palette Finance"
     }

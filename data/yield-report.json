@@ -1,14 +1,14 @@
 {
-  "startedAt": "2026-12-23T02:28:11.166Z",
-  "finishedAt": "2026-12-23T02:28:42.896Z",
+  "startedAt": "2026-12-23T10:14:18.901Z",
+  "finishedAt": "2026-12-23T10:14:50.410Z",
   "sources": {
     "coffee": {
       "status": "ok",
       "received": 2208,
-      "eligible": 347,
+      "eligible": 344,
       "pages": 23,
       "complete": true,
-      "fetchedAt": "2026-12-23T02:28:37.719Z"
+      "fetchedAt": "2026-12-23T10:14:45.510Z"
     },
     "history": {
       "status": "ok",
@@ -16,8 +16,9 @@
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-23T02:26:56.631Z",
+      "observedAt": "2026-12-23T10:11:57.209Z",
       "skipped": [
+        "DeDust hGRAM-GRAM LP",
         "STON hGRAM-GRAM LP",
         "Affluent Basic Market",
         "Affluent USDT Multiply Vault",
@@ -27,5 +28,5 @@
       ]
     }
   },
-  "count": 354
+  "count": 351
 }
