@@ -142,8 +142,15 @@
       unavailable: "Нет данных",
       close: "Закрыть",
       refreshFailed:
-        "Не удалось получить обновление. Сохранён автономный снимок.",
-      updated: "Данные сайта",
+        "Не удалось получить обновление. Сохранён последний загруженный снимок.",
+      updated: "Получен новый снимок",
+      unchanged: "Новых данных нет",
+      staleReceived: "Источник вернул устаревший снимок",
+      olderResponse: "Ответ старее загруженного снимка. Сохранены прежние данные.",
+      allStale: "Все данные устарели или источник недоступен.",
+      partialStale: "Часть данных устарела или источник недоступен.",
+      freshCount: "Свежих записей",
+      staleCount: "Требуют обновления",
       updating: "Проверяю…",
       sourcePartial:
         "Часть источников недоступна. Для затронутых продуктов сохранены прежние значения с прежними датами.",
@@ -273,8 +280,15 @@
       unavailable: "No data",
       close: "Close",
       refreshFailed:
-        "Could not retrieve an update. The offline snapshot is retained.",
-      updated: "Site data",
+        "Could not retrieve an update. The last loaded snapshot is retained.",
+      updated: "New snapshot received",
+      unchanged: "No new data",
+      staleReceived: "The source returned a stale snapshot",
+      olderResponse: "The response is older. The loaded snapshot is retained.",
+      allStale: "All data is stale or its source is unavailable.",
+      partialStale: "Some data is stale or its source is unavailable.",
+      freshCount: "Fresh records",
+      staleCount: "Need an update",
       updating: "Checking…",
       sourcePartial:
         "Some sources are unavailable. Affected products retain their previous values and timestamps.",
@@ -317,6 +331,8 @@
     favoritesOnly: false,
     limit: 20,
     dialogItem: null,
+    refreshResult: "offlineReady",
+    refreshing: false,
   };
   const t = (key) => translations[state.language][key] || key;
   const locale = () => (state.language === "ru" ? "ru-RU" : "en-US");
@@ -343,10 +359,27 @@
           minute: "2-digit",
         })
       : "—";
-  const stale = (item) =>
-    item.sourceError ||
-    Date.now() - Date.parse(item.source.observedAt || item.source.fetchedAt) >
-      (state.data?.settings.staleAfterHours || 2) * 3600000;
+  const stale = (item) => {
+    const observed = Date.parse(item.source.observedAt || item.source.fetchedAt);
+    const hours = state.data?.settings?.staleAfterHours;
+    const maxAge = (finite(hours) && hours > 0 ? hours : 2) * 3600000;
+    return Boolean(item.sourceError) || !Number.isFinite(observed) ||
+      observed > Date.now() + 60000 || Date.now() - observed > maxAge;
+  };
+  function freshness(data = state.data) {
+    const total = data?.opportunities.length || 0;
+    const old = data?.opportunities.filter(stale).length || 0;
+    return { total, stale: old, fresh: total - old };
+  }
+  function renderStatus() {
+    $("dataStatus").textContent = t(state.refreshing ? "updating" : state.refreshResult);
+    const summary = freshness();
+    $("dataStatus").dataset.freshness = !summary.total ? "empty" :
+      summary.stale === summary.total ? "stale" : summary.stale ? "partial" : "fresh";
+    $("freshnessNotice").hidden = !summary.stale;
+    $("freshnessNotice").textContent = summary.stale ?
+      `${t(summary.stale === summary.total ? "allStale" : "partialStale")} ${t("freshCount")}: ${summary.fresh}/${summary.total}. ${t("staleCount")}: ${summary.stale}.` : "";
+  }
   const linkIcon = (flag, logo) => {
     if (flag && !matchMedia("(prefers-reduced-motion: reduce)").matches)
       return `<img class="animated-flag" src="${assetUrl(`./assets/flags/${escape(flag)}.webp`)}" alt="" loading="lazy">`;
@@ -435,6 +468,7 @@
     return rows;
   }
   function render() {
+    renderStatus();
     $("favoriteCount").textContent = state.favorites.size;
     $("favoritesButton").setAttribute(
       "aria-pressed",
@@ -616,6 +650,8 @@
   async function refresh() {
     if ($("refreshButton").disabled) return;
     $("refreshButton").disabled = true;
+    state.refreshing = true;
+    renderStatus();
     try {
       // Only the standalone TON package opts into a public live feed.
       // Public/branch previews keep their own same-origin catalog.
@@ -635,15 +671,31 @@
         .map((r) => r.value)
         .sort((a, b) => Date.parse(b.generatedAt) - Date.parse(a.generatedAt));
       const data = candidates[0];
-      if (!data || (state.data && Date.parse(data.generatedAt) < Date.parse(state.data.generatedAt)))
-        throw new Error("No current catalog");
-      state.data = data;
-      $("dataStatus").textContent = t("updated");
-      render();
+      if (!data) throw new Error("No valid catalog");
+      const previousTime = state.data ? Date.parse(state.data.generatedAt) : -Infinity;
+      const nextTime = Date.parse(data.generatedAt);
+      if (nextTime < previousTime) {
+        state.refreshResult = "olderResponse";
+      } else {
+        // An identical build timestamp is a no-op, never a new observation.
+        if (nextTime > previousTime) state.data = data;
+        const summary = freshness();
+        state.refreshResult = summary.fresh === 0 ? "staleReceived" :
+          nextTime > previousTime ? "updated" : "unchanged";
+      }
     } catch {
-      $("dataStatus").textContent = t("refreshFailed");
+      state.refreshResult = "refreshFailed";
     } finally {
+      state.refreshing = false;
       $("refreshButton").disabled = false;
+      render();
+      if ($("detailsDialog").open && state.dialogItem) {
+        const item = state.data?.opportunities.find((x) => x.id === state.dialogItem.id);
+        if (item) {
+          state.dialogItem = item;
+          renderDetails(item);
+        } else $("detailsDialog").close();
+      }
     }
   }
   document.addEventListener("click", (event) => {
@@ -726,14 +778,25 @@
   if (validCatalog(window.__YIELD_SNAPSHOT__))
     state.data = window.__YIELD_SNAPSHOT__;
   translate();
+  // Expiration is based on observation time, including offline/file:// use.
+  let lastStaleCount = freshness().stale;
+  setInterval(() => {
+    if (document.visibilityState !== "visible") return;
+    const count = freshness().stale;
+    if (count !== lastStaleCount) {
+      lastStaleCount = count;
+      render();
+      if ($("detailsDialog").open && state.dialogItem) renderDetails(state.dialogItem);
+    }
+  }, 60000);
   if (["http:", "https:", "tonsite:"].includes(location.protocol)) {
     refresh();
     setInterval(() => {
       if (document.visibilityState === "visible") refresh();
     }, 10 * 60 * 1000);
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible") refresh();
+      if (document.visibilityState === "visible") { render(); refresh(); }
     });
     window.addEventListener("online", refresh);
-  } else if (!state.data) $("dataStatus").textContent = t("errorCatalog");
+  } else if (!state.data) { state.refreshResult = "errorCatalog"; renderStatus(); }
 })();
