@@ -1,24 +1,28 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-25T19:55:31.951Z",
-  "status": "degraded",
+  "generatedAt": "2026-12-26T00:08:24.000Z",
+  "status": "ok",
   "summary": {
-    "total": 342,
-    "fresh": 14,
-    "stale": 328
+    "total": 320,
+    "fresh": 320,
+    "stale": 0
   },
   "sources": {
     "coffee": {
-      "status": "error",
-      "message": "Incomplete Swap.coffee pagination (2077/2081)"
+      "status": "ok",
+      "received": 2081,
+      "eligible": 313,
+      "pages": 21,
+      "complete": true,
+      "fetchedAt": "2026-12-26T00:08:19.200Z"
     },
     "history": {
       "status": "ok",
-      "received": 978
+      "received": 979
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-25T19:51:57.394Z",
+      "observedAt": "2026-12-26T00:06:55.969Z",
       "skipped": [
         "DeDust hGRAM-GRAM LP",
         "STON hGRAM-GRAM LP",
