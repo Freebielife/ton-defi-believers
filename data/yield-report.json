@@ -1,14 +1,10 @@
 {
-  "startedAt": "2026-12-27T01:36:52.924Z",
-  "finishedAt": "2026-12-27T01:37:21.965Z",
+  "startedAt": "2026-12-27T08:56:03.234Z",
+  "finishedAt": "2026-12-27T08:56:22.107Z",
   "sources": {
     "coffee": {
-      "status": "ok",
-      "received": 2081,
-      "eligible": 329,
-      "pages": 21,
-      "complete": true,
-      "fetchedAt": "2026-12-27T01:37:17.152Z"
+      "status": "error",
+      "message": "HTTP 502"
     },
     "history": {
       "status": "ok",
@@ -16,7 +12,7 @@
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-27T01:35:53.117Z",
+      "observedAt": "2026-12-27T08:51:23.781Z",
       "skipped": [
         "STON hGRAM-GRAM LP",
         "KINGY (Coffin)",

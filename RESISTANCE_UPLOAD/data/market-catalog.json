@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-27T01:37:21.965Z",
-  "startedAt": "2026-12-27T01:36:52.924Z",
+  "generatedAt": "2026-12-27T08:56:22.107Z",
+  "startedAt": "2026-12-27T08:56:03.234Z",
   "settings": {
     "minimumTvlUsd": 1000,
     "lowTvlUsd": 10000,
@@ -12,12 +12,8 @@
   },
   "sources": {
     "coffee": {
-      "status": "ok",
-      "received": 2081,
-      "eligible": 329,
-      "pages": 21,
-      "complete": true,
-      "fetchedAt": "2026-12-27T01:37:17.152Z"
+      "status": "error",
+      "message": "HTTP 502"
     },
     "history": {
       "status": "ok",
@@ -25,7 +21,7 @@
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-27T01:35:53.117Z",
+      "observedAt": "2026-12-27T08:51:23.781Z",
       "skipped": [
         "STON hGRAM-GRAM LP",
         "KINGY (Coffin)",
@@ -35,7 +31,7 @@
     }
   },
   "coverage": {
-    "coffee": "ok",
+    "coffee": "error",
     "palette": "ok",
     "allTonDefi": false,
     "note": "Configured Palette products and supported trusted Swap.coffee products. TVL is not summed across strategies."
@@ -76,13 +72,13 @@
         "average30d": 12.658990005666666,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 113349704.49812493,
+      "tvlUsd": 113622989.55964093,
       "volume24hUsd": 0,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "symbol:tsTON"
@@ -298,7 +294,7 @@
         {
           "date": "2026-12-27",
           "value": 12.515969907659048,
-          "tvlUsd": 113349704.49812493,
+          "tvlUsd": 113622989.55964093,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -345,7 +341,7 @@
         "exactPool": false
       },
       "yield": {
-        "value": 13.406385688394185,
+        "value": 13.4076960459244,
         "metric": "apr",
         "window": "reported",
         "base": null,
@@ -354,13 +350,13 @@
         "average30d": 13.354658128,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 16298757.253407447,
+      "tvlUsd": 16347191.285117991,
       "volume24hUsd": 0,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "symbol:STAKED"
@@ -575,8 +571,8 @@
         },
         {
           "date": "2026-12-27",
-          "value": 13.406385688394185,
-          "tvlUsd": 16298757.253407447,
+          "value": 13.4076960459244,
+          "tvlUsd": 16347191.285117991,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -623,7 +619,7 @@
         "exactPool": false
       },
       "yield": {
-        "value": 12.660130536797931,
+        "value": 12.641775903229856,
         "metric": "apr",
         "window": "reported",
         "base": null,
@@ -632,13 +628,13 @@
         "average30d": null,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 10215086.095797256,
+      "tvlUsd": 10260408.720570516,
       "volume24hUsd": 0,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "symbol:stGram"
@@ -783,8 +779,8 @@
         },
         {
           "date": "2026-12-27",
-          "value": 12.660130536797931,
-          "tvlUsd": 10215086.095797256,
+          "value": 12.641775903229856,
+          "tvlUsd": 10260408.720570516,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -831,7 +827,7 @@
         "exactPool": false
       },
       "yield": {
-        "value": 16.194323439838243,
+        "value": 16.002395773832156,
         "metric": "apr",
         "window": "reported",
         "base": null,
@@ -840,13 +836,13 @@
         "average30d": 16.298010704666666,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 7297683.538627561,
+      "tvlUsd": 7327051.716673574,
       "volume24hUsd": 0,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "symbol:hGRAM"
@@ -1061,8 +1057,8 @@
         },
         {
           "date": "2026-12-27",
-          "value": 16.194323439838243,
-          "tvlUsd": 7297683.538627561,
+          "value": 16.002395773832156,
+          "tvlUsd": 7327051.716673574,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -1117,13 +1113,13 @@
         "average30d": 12.4281695,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 5162868.3784771925,
+      "tvlUsd": 4478784.258885922,
       "lowTvl": false,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "whales_nominators"
@@ -1337,7 +1333,7 @@
         {
           "date": "2026-12-27",
           "value": 12.363675,
-          "tvlUsd": 5162868.3784771925,
+          "tvlUsd": 4478784.258885922,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -1388,7 +1384,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -1490,7 +1486,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -1573,7 +1569,7 @@
         "exactPool": false
       },
       "yield": {
-        "value": 3.691701646306656,
+        "value": 3.6906124479963465,
         "metric": "apr",
         "window": "reported",
         "base": null,
@@ -1582,13 +1578,13 @@
         "average30d": 3.8587550486666666,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 1889792.757890832,
+      "tvlUsd": 1889561.182609409,
       "volume24hUsd": 0,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "storm_vault_usdt"
@@ -1803,8 +1799,8 @@
         },
         {
           "date": "2026-12-27",
-          "value": 3.691701646306656,
-          "tvlUsd": 1889792.757890832,
+          "value": 3.6906124479963465,
+          "tvlUsd": 1889561.182609409,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -1860,13 +1856,13 @@
         "average30d": 13.408909552666668,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 1524810.7871580396,
+      "tvlUsd": 1529482.4519988915,
       "volume24hUsd": 0,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "symbol:KTON"
@@ -2082,7 +2078,7 @@
         {
           "date": "2026-12-27",
           "value": 13.320594091503324,
-          "tvlUsd": 1524810.7871580396,
+          "tvlUsd": 1529482.4519988915,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -2148,7 +2144,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": true,
       "deposit": null,
@@ -2250,7 +2246,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -2341,13 +2337,13 @@
         "average30d": 13.6763757,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 743073.9718378935,
+      "tvlUsd": 745229.1844498349,
       "lowTvl": false,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "symbol:wsTON"
@@ -2561,7 +2557,7 @@
         {
           "date": "2026-12-27",
           "value": 13.202898446448206,
-          "tvlUsd": 743073.9718378935,
+          "tvlUsd": 745229.1844498349,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -2612,7 +2608,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -2714,7 +2710,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -2816,7 +2812,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -2918,7 +2914,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -2994,7 +2990,7 @@
         "exactPool": false
       },
       "yield": {
-        "value": 13.286323560900382,
+        "value": 13.09250499390977,
         "metric": "apr",
         "window": "reported",
         "base": null,
@@ -3003,13 +2999,13 @@
         "average30d": 13.834703369333333,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 232012.480404424,
+      "tvlUsd": 232723.31256568144,
       "volume24hUsd": 0,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "symbol:bmGRAM"
@@ -3224,8 +3220,8 @@
         },
         {
           "date": "2026-12-27",
-          "value": 13.286323560900382,
-          "tvlUsd": 232012.480404424,
+          "value": 13.09250499390977,
+          "tvlUsd": 232723.31256568144,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -3291,7 +3287,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -3393,7 +3389,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -3495,7 +3491,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -3597,7 +3593,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -3699,7 +3695,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -3794,7 +3790,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -3889,7 +3885,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -3991,7 +3987,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4093,7 +4089,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4195,7 +4191,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4297,7 +4293,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4399,7 +4395,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4501,7 +4497,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4603,7 +4599,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4705,7 +4701,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4807,7 +4803,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -4909,7 +4905,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5004,7 +5000,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5099,7 +5095,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5201,7 +5197,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5303,7 +5299,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5398,7 +5394,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5493,7 +5489,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5595,7 +5591,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5697,7 +5693,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -5799,7 +5795,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": true,
       "deposit": null,
@@ -5901,7 +5897,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6003,7 +5999,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6105,7 +6101,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6207,7 +6203,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6309,7 +6305,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6411,7 +6407,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6506,7 +6502,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6608,7 +6604,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6710,7 +6706,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6812,7 +6808,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -6914,7 +6910,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -7016,7 +7012,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -7118,7 +7114,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -7213,7 +7209,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -7308,7 +7304,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -7410,7 +7406,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -7505,7 +7501,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -7601,8 +7597,8 @@
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "giftcredit_pool_usdt"
@@ -7612,7 +7608,7 @@
         "halted": false,
         "supplyEnabled": true,
         "remainingSupplyNano": null,
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
         "url": "https://palette.finance/api/public/giftcredit/pool-status?sourceKey=giftcredit_pool_usdt"
       },
       "history": [
@@ -7853,7 +7849,7 @@
       "volume24hUsd": null,
       "alternatives": [],
       "yield": {
-        "value": 19.396314715824346,
+        "value": 19.882455646699746,
         "metric": "apr",
         "window": "reported",
         "base": null,
@@ -7862,13 +7858,13 @@
         "average30d": 18.453593080666668,
         "averageSource": "Palette Finance"
       },
-      "tvlUsd": 34466.671465837535,
+      "tvlUsd": 33790.137235565286,
       "lowTvl": false,
       "source": {
         "provider": "Palette Finance",
         "url": "https://palette.finance/api/public/apr/top-sources",
-        "fetchedAt": "2026-12-27T01:37:21.965Z",
-        "observedAt": "2026-12-27T01:35:53.117Z",
+        "fetchedAt": "2026-12-27T08:56:22.107Z",
+        "observedAt": "2026-12-27T08:51:23.781Z",
         "primarySource": null,
         "independentVerification": false,
         "key": "giftcredit_pool_gram"
@@ -7877,8 +7873,8 @@
       "deposit": {
         "halted": false,
         "supplyEnabled": true,
-        "remainingSupplyNano": "52283592322904",
-        "fetchedAt": "2026-12-27T01:37:20.840Z",
+        "remainingSupplyNano": "53363085622902",
+        "fetchedAt": "2026-12-27T08:56:20.936Z",
         "url": "https://palette.finance/api/public/giftcredit/pool-status?sourceKey=giftcredit_pool_gram"
       },
       "history": [
@@ -8087,8 +8083,8 @@
         },
         {
           "date": "2026-12-27",
-          "value": 19.396314715824346,
-          "tvlUsd": 34466.671465837535,
+          "value": 19.882455646699746,
+          "tvlUsd": 33790.137235565286,
           "metric": "apr",
           "provider": "Palette Finance"
         }
@@ -8139,7 +8135,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8241,7 +8237,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8343,7 +8339,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8445,7 +8441,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8547,7 +8543,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8642,7 +8638,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8744,7 +8740,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8839,7 +8835,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -8941,7 +8937,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9036,7 +9032,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9138,7 +9134,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9240,7 +9236,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9342,7 +9338,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9437,7 +9433,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9539,7 +9535,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9641,7 +9637,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9736,7 +9732,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9838,7 +9834,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -9940,7 +9936,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10042,7 +10038,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10144,7 +10140,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10246,7 +10242,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10341,7 +10337,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10443,7 +10439,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10538,7 +10534,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10605,7 +10601,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10672,7 +10668,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10774,7 +10770,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10869,7 +10865,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -10964,7 +10960,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11066,7 +11062,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11161,7 +11157,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11256,7 +11252,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11351,7 +11347,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11453,7 +11449,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11548,7 +11544,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11643,7 +11639,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11738,7 +11734,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11833,7 +11829,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -11935,7 +11931,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12030,7 +12026,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12097,7 +12093,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12192,7 +12188,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12287,7 +12283,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12382,7 +12378,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12484,7 +12480,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12551,7 +12547,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12618,7 +12614,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12720,7 +12716,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12815,7 +12811,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -12910,7 +12906,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -13005,7 +13001,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -13100,7 +13096,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -13195,7 +13191,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": false,
       "concentrated": false,
       "deposit": null,
@@ -13290,7 +13286,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13385,7 +13381,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13480,7 +13476,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13547,7 +13543,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13642,7 +13638,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13709,7 +13705,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13776,7 +13772,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13871,7 +13867,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -13966,7 +13962,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14061,7 +14057,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14156,7 +14152,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14251,7 +14247,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14318,7 +14314,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14413,7 +14409,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14508,7 +14504,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14610,7 +14606,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14705,7 +14701,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14800,7 +14796,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14902,7 +14898,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -14997,7 +14993,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15092,7 +15088,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15187,7 +15183,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15282,7 +15278,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15377,7 +15373,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15472,7 +15468,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15567,7 +15563,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15662,7 +15658,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15729,7 +15725,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15824,7 +15820,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -15919,7 +15915,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16014,7 +16010,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16116,7 +16112,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16211,7 +16207,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16306,7 +16302,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16401,7 +16397,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16496,7 +16492,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16598,7 +16594,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16693,7 +16689,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16788,7 +16784,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16883,7 +16879,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -16978,7 +16974,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17073,7 +17069,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17168,7 +17164,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17263,7 +17259,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17330,7 +17326,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17425,7 +17421,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17520,7 +17516,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17587,7 +17583,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17654,7 +17650,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17749,7 +17745,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17844,7 +17840,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -17939,7 +17935,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18041,7 +18037,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18136,7 +18132,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18238,7 +18234,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18333,7 +18329,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18428,7 +18424,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18523,7 +18519,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18618,7 +18614,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18713,7 +18709,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18808,7 +18804,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18903,7 +18899,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -18998,7 +18994,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19093,7 +19089,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19188,7 +19184,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19283,7 +19279,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19350,7 +19346,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": true,
       "deposit": null,
@@ -19445,7 +19441,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19540,7 +19536,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19635,7 +19631,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19730,7 +19726,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19825,7 +19821,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -19920,7 +19916,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20022,7 +20018,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20117,7 +20113,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20212,7 +20208,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20307,7 +20303,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20374,7 +20370,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20441,7 +20437,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20536,7 +20532,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20631,7 +20627,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20726,7 +20722,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20821,7 +20817,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -20916,7 +20912,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21011,7 +21007,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21106,7 +21102,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21201,7 +21197,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21296,7 +21292,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21391,7 +21387,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21486,7 +21482,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21581,7 +21577,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21676,7 +21672,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21771,7 +21767,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21866,7 +21862,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -21933,7 +21929,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22035,7 +22031,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22130,7 +22126,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22225,7 +22221,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22320,7 +22316,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22415,7 +22411,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22510,7 +22506,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22605,7 +22601,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22672,7 +22668,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22739,7 +22735,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22834,7 +22830,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -22929,7 +22925,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23024,7 +23020,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23119,7 +23115,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23214,7 +23210,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23309,7 +23305,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23404,7 +23400,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23499,7 +23495,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23594,7 +23590,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23689,7 +23685,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23784,7 +23780,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23879,7 +23875,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -23974,7 +23970,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24069,7 +24065,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24164,7 +24160,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24259,7 +24255,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24361,7 +24357,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24456,7 +24452,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24551,7 +24547,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24646,7 +24642,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24748,7 +24744,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24843,7 +24839,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -24938,7 +24934,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25033,7 +25029,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25128,7 +25124,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25223,7 +25219,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25318,7 +25314,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25385,7 +25381,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25452,7 +25448,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25547,7 +25543,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25642,7 +25638,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25737,7 +25733,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25832,7 +25828,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25927,7 +25923,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -25994,7 +25990,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26089,7 +26085,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26184,7 +26180,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26279,7 +26275,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26374,7 +26370,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26469,7 +26465,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26564,7 +26560,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26659,7 +26655,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26754,7 +26750,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -26849,7 +26845,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": true,
       "deposit": null,
@@ -26944,7 +26940,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27039,7 +27035,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27134,7 +27130,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27229,7 +27225,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27324,7 +27320,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27419,7 +27415,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27514,7 +27510,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27616,7 +27612,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27711,7 +27707,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27806,7 +27802,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -27901,7 +27897,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28003,7 +27999,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28070,7 +28066,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28165,7 +28161,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28260,7 +28256,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28355,7 +28351,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28450,7 +28446,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28545,7 +28541,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28640,7 +28636,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28735,7 +28731,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28830,7 +28826,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -28925,7 +28921,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29020,7 +29016,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29115,7 +29111,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29210,7 +29206,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29305,7 +29301,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29400,7 +29396,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29495,7 +29491,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29590,7 +29586,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29685,7 +29681,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": true,
       "deposit": null,
@@ -29787,7 +29783,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29882,7 +29878,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -29977,7 +29973,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30072,7 +30068,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30167,7 +30163,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30262,7 +30258,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30357,7 +30353,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30452,7 +30448,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30547,7 +30543,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30642,7 +30638,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30737,7 +30733,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30832,7 +30828,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -30927,7 +30923,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31018,7 +31014,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31120,7 +31116,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31215,7 +31211,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31310,7 +31306,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31405,7 +31401,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31500,7 +31496,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31595,7 +31591,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31690,7 +31686,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31785,7 +31781,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31852,7 +31848,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -31947,7 +31943,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32042,7 +32038,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32137,7 +32133,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32232,7 +32228,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32299,7 +32295,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32394,7 +32390,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32489,7 +32485,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32584,7 +32580,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32679,7 +32675,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32774,7 +32770,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32855,7 +32851,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -32922,7 +32918,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -33017,7 +33013,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -33098,7 +33094,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -33193,7 +33189,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
@@ -33288,7 +33284,7 @@
         "primarySource": null,
         "independentVerification": false
       },
-      "sourceError": false,
+      "sourceError": true,
       "lowTvl": true,
       "concentrated": false,
       "deposit": null,
