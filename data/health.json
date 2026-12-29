@@ -1,29 +1,30 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-28T20:06:22.724Z",
+  "generatedAt": "2026-12-29T03:01:10.848Z",
   "status": "ok",
   "summary": {
-    "total": 340,
-    "fresh": 340,
+    "total": 335,
+    "fresh": 335,
     "stale": 0
   },
   "sources": {
     "coffee": {
       "status": "ok",
       "received": 2163,
-      "eligible": 336,
+      "eligible": 331,
       "pages": 22,
       "complete": true,
-      "fetchedAt": "2026-12-28T20:06:17.849Z"
+      "fetchedAt": "2026-12-29T03:01:06.019Z"
     },
     "history": {
       "status": "ok",
-      "received": 972
+      "received": 964
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-28T20:04:59.580Z",
+      "observedAt": "2026-12-29T02:59:59.227Z",
       "skipped": [
+        "DeDust hGRAM-GRAM LP",
         "STON hGRAM-GRAM LP",
         "KINGY (Coffin)",
         "STORM (Storm Trade)",
