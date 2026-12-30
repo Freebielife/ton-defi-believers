@@ -206,7 +206,7 @@
     {
       "date": "2026-12-30",
       "value": 12.755657335788035,
-      "tvlUsd": 107991341.71759693,
+      "tvlUsd": 108202044.04664302,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -417,8 +417,8 @@
     },
     {
       "date": "2026-12-30",
-      "value": 12.813750985178075,
-      "tvlUsd": 15598690.966712277,
+      "value": 12.81381411361,
+      "tvlUsd": 15630194.712200554,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -580,8 +580,8 @@
     },
     {
       "date": "2026-12-30",
-      "value": 16.455923761981172,
-      "tvlUsd": 7918829.961517102,
+      "value": 16.460368698290353,
+      "tvlUsd": 7932872.178869045,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -793,7 +793,7 @@
     {
       "date": "2026-12-30",
       "value": 16.0785776567836,
-      "tvlUsd": 7135955.419363307,
+      "tvlUsd": 7128661.465874616,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -1148,8 +1148,8 @@
     },
     {
       "date": "2026-12-30",
-      "value": 3.6675723699474765,
-      "tvlUsd": 1931975.2010428219,
+      "value": 3.667639552409226,
+      "tvlUsd": 1931988.2043826994,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -1361,7 +1361,7 @@
     {
       "date": "2026-12-30",
       "value": 13.302179748714217,
-      "tvlUsd": 1444565.7834361165,
+      "tvlUsd": 1447490.0056697929,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -2100,7 +2100,7 @@
     {
       "date": "2026-12-30",
       "value": 14.238949965157953,
-      "tvlUsd": 222273.0641060513,
+      "tvlUsd": 222723.00957995016,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -12774,6 +12774,15 @@
       "provider": "Swap.coffee"
     }
   ],
+  "ton:dedust:0:cf891b9fa97e7ce7aade28322c02aa391baf8b2b070f665ebe8405805f3a0ee0": [
+    {
+      "date": "2026-12-30",
+      "value": 0,
+      "tvlUsd": 1102.7888105469078,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
   "ton:dedust:0:f2afd43c4956220499d8ba94e4d7764c601fe2458dd00c57e97c22120805b151": [
     {
       "date": "2026-12-28",
@@ -13392,7 +13401,7 @@
     {
       "date": "2026-12-30",
       "value": 17.828925623565905,
-      "tvlUsd": 32327.64159586087,
+      "tvlUsd": 32393.082165892974,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -13604,7 +13613,7 @@
     {
       "date": "2026-12-30",
       "value": 13.113043499679275,
-      "tvlUsd": 712816.6655896944,
+      "tvlUsd": 714259.614305463,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -13816,7 +13825,7 @@
     {
       "date": "2026-12-30",
       "value": 12.6995775,
-      "tvlUsd": 4945509.125332327,
+      "tvlUsd": 4955520.277407899,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -14031,15 +14040,6 @@
       "tvlUsd": 34683.394933,
       "metric": "apr",
       "provider": "Palette Finance"
-    }
-  ],
-  "ton:dedust:0:cf891b9fa97e7ce7aade28322c02aa391baf8b2b070f665ebe8405805f3a0ee0": [
-    {
-      "date": "2026-12-30",
-      "value": 0,
-      "tvlUsd": 1102.7888105469078,
-      "metric": "apr",
-      "provider": "Swap.coffee"
     }
   ]
 }
