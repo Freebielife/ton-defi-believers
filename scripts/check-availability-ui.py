@@ -50,7 +50,7 @@ try:
    assert page.locator('.market-row').count()==3
    for index,word in [(0,'ограничены'),(1,'Архив')]:
     article=page.locator('[data-id="fixture-'+str(index)+'"]')
-    assert 'Последний известный APR' in article.inner_text()
+    assert 'Последний известный APR' in article.inner_text(), (width,index,article.inner_text())
     article.locator('.details-button').click()
     assert word in page.locator('#dialogContent').inner_text()
     assert page.locator('.detail-actions a.primary').count()==0

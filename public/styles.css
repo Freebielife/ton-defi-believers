@@ -1365,3 +1365,6 @@ dialog::backdrop {
 }
 
 .archive-toggle { margin: 10px 0 18px; width: fit-content; max-width: 100%; }
+
+.historical-row .yield-cell .cell-label,
+.historical-row .tvl-cell .cell-label { display: block; color: var(--muted); font-size: 9px; margin-bottom: 2px; }
