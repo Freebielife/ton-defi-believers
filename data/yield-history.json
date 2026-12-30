@@ -206,7 +206,7 @@
     {
       "date": "2026-12-30",
       "value": 12.755657335788035,
-      "tvlUsd": 107860317.17919816,
+      "tvlUsd": 107991341.71759693,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -418,7 +418,7 @@
     {
       "date": "2026-12-30",
       "value": 12.813750985178075,
-      "tvlUsd": 15571936.715108985,
+      "tvlUsd": 15598690.966712277,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -580,8 +580,8 @@
     },
     {
       "date": "2026-12-30",
-      "value": 16.45602510780042,
-      "tvlUsd": 7905202.735477109,
+      "value": 16.455923761981172,
+      "tvlUsd": 7918829.961517102,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -793,7 +793,7 @@
     {
       "date": "2026-12-30",
       "value": 16.0785776567836,
-      "tvlUsd": 7119798.11745552,
+      "tvlUsd": 7135955.419363307,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -1149,7 +1149,7 @@
     {
       "date": "2026-12-30",
       "value": 3.6675723699474765,
-      "tvlUsd": 1932013.8050311732,
+      "tvlUsd": 1931975.2010428219,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -1361,7 +1361,7 @@
     {
       "date": "2026-12-30",
       "value": 13.302179748714217,
-      "tvlUsd": 1442088.1219124647,
+      "tvlUsd": 1444565.7834361165,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -2100,7 +2100,7 @@
     {
       "date": "2026-12-30",
       "value": 14.238949965157953,
-      "tvlUsd": 221891.8302259508,
+      "tvlUsd": 222273.0641060513,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -5157,8 +5157,8 @@
     },
     {
       "date": "2026-12-30",
-      "value": 20.603858874889706,
-      "tvlUsd": 25366.880971966966,
+      "value": 20.603671854742124,
+      "tvlUsd": 25374.73974124003,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -6576,6 +6576,78 @@
       "provider": "Swap.coffee"
     }
   ],
+  "ton:stonfi_v2:0:69f18f54e06ca6be508883872fcf0f62af7203bf96bd5ce031837754ed7ad614": [
+    {
+      "date": "2026-12-21",
+      "value": 1400.2783978,
+      "tvlUsd": 14984.932076396,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 29.3415448,
+      "tvlUsd": 15532.192760286,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 32.8668434,
+      "tvlUsd": 15002.192526131,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 84.21059530000001,
+      "tvlUsd": 13980.157263122,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-25",
+      "value": 84.83869630000001,
+      "tvlUsd": 14546.446138768,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-26",
+      "value": 12.7991983,
+      "tvlUsd": 15098.221567851,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-27",
+      "value": 0,
+      "tvlUsd": 15042.273924,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 0,
+      "tvlUsd": 14700.402522,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0,
+      "tvlUsd": 14042.238568,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-30",
+      "value": 0,
+      "tvlUsd": 12978.2134,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
   "ton:dedust:0:0d8ef7de458a05ba73bad3a813474d02caa6cf53c369d9a568d2f99b3cf13804": [
     {
       "date": "2026-12-28",
@@ -6837,7 +6909,7 @@
     {
       "date": "2026-12-30",
       "value": 20,
-      "tvlUsd": 11114.016380739758,
+      "tvlUsd": 11117.45955101086,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -8032,7 +8104,7 @@
     {
       "date": "2026-12-30",
       "value": 20,
-      "tvlUsd": 6026.063981838507,
+      "tvlUsd": 6027.033792625947,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -8467,6 +8539,71 @@
       "date": "2026-12-30",
       "value": 0,
       "tvlUsd": 5204.736180091106,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
+  "ton:stonfi_v2:0:d343033200daf5ab5a30f857e86062fe3b5d8bae9a87c67d7a936d46f4344445": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 5276.510560983446,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 5171.313995804348,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 0,
+      "tvlUsd": 5285.4118261268595,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-25",
+      "value": 0,
+      "tvlUsd": 5376.97477066371,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-26",
+      "value": 0,
+      "tvlUsd": 5235.676639970251,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-27",
+      "value": 0,
+      "tvlUsd": 5310.1070622295765,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 0,
+      "tvlUsd": 5112.769458595522,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0,
+      "tvlUsd": 4979.876944859668,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-30",
+      "value": 0,
+      "tvlUsd": 5081.614227127127,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -9271,7 +9408,7 @@
     {
       "date": "2026-12-30",
       "value": 20,
-      "tvlUsd": 3556.563913700602,
+      "tvlUsd": 3557.6657525602377,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -9397,8 +9534,8 @@
     },
     {
       "date": "2026-12-30",
-      "value": 25.707044081565094,
-      "tvlUsd": 3494.3660503853926,
+      "value": 25.70527656224763,
+      "tvlUsd": 3495.4486200783695,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -10663,7 +10800,7 @@
     {
       "date": "2026-12-30",
       "value": 20,
-      "tvlUsd": 2128.775353234426,
+      "tvlUsd": 2129.4348570320644,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -11558,8 +11695,8 @@
     },
     {
       "date": "2026-12-30",
-      "value": 20.21027144711922,
-      "tvlUsd": 1520.9057062860777,
+      "value": 20.210206324292166,
+      "tvlUsd": 1521.3768894419807,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -11654,7 +11791,7 @@
     {
       "date": "2026-12-30",
       "value": 20,
-      "tvlUsd": 1488.323944956125,
+      "tvlUsd": 1488.554180068159,
       "metric": "apr",
       "provider": "Swap.coffee"
     }
@@ -12454,6 +12591,71 @@
       "provider": "Swap.coffee"
     }
   ],
+  "ton:stonfi_v2:0:d458ed083670b2dfa71a56491e04e78092cba887bf7015d83e8463e8c5d497b4": [
+    {
+      "date": "2026-12-22",
+      "value": 0,
+      "tvlUsd": 1267.5799430996085,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0,
+      "tvlUsd": 1240.1209018341262,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 0,
+      "tvlUsd": 1291.1356228597278,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-25",
+      "value": 0,
+      "tvlUsd": 1285.7597043141348,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-26",
+      "value": 0,
+      "tvlUsd": 1250.057290630486,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-27",
+      "value": 0,
+      "tvlUsd": 1249.3648572642583,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 0,
+      "tvlUsd": 1271.1943383489083,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0,
+      "tvlUsd": 1151.9893157952124,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    },
+    {
+      "date": "2026-12-30",
+      "value": 0,
+      "tvlUsd": 1156.6086882082734,
+      "metric": "apr",
+      "provider": "Swap.coffee"
+    }
+  ],
   "ton:stonfi:0:aba2749fa0d02d9616a4c542668fbf3c489d9dc713a0b5eb1b2ff69ccc22816b": [
     {
       "date": "2026-12-28",
@@ -13190,7 +13392,7 @@
     {
       "date": "2026-12-30",
       "value": 17.828925623565905,
-      "tvlUsd": 32272.194516433345,
+      "tvlUsd": 32327.64159586087,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -13402,7 +13604,7 @@
     {
       "date": "2026-12-30",
       "value": 13.113043499679275,
-      "tvlUsd": 710975.6519715273,
+      "tvlUsd": 712816.6655896944,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -13614,7 +13816,7 @@
     {
       "date": "2026-12-30",
       "value": 12.6995775,
-      "tvlUsd": 4937026.785645754,
+      "tvlUsd": 4945509.125332327,
       "metric": "apr",
       "provider": "Palette Finance"
     }
@@ -13829,208 +14031,6 @@
       "tvlUsd": 34683.394933,
       "metric": "apr",
       "provider": "Palette Finance"
-    }
-  ],
-  "ton:stonfi_v2:0:69f18f54e06ca6be508883872fcf0f62af7203bf96bd5ce031837754ed7ad614": [
-    {
-      "date": "2026-12-21",
-      "value": 1400.2783978,
-      "tvlUsd": 14984.932076396,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-22",
-      "value": 29.3415448,
-      "tvlUsd": 15532.192760286,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 32.8668434,
-      "tvlUsd": 15002.192526131,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-24",
-      "value": 84.21059530000001,
-      "tvlUsd": 13980.157263122,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-25",
-      "value": 84.83869630000001,
-      "tvlUsd": 14546.446138768,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-26",
-      "value": 12.7991983,
-      "tvlUsd": 15098.221567851,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-27",
-      "value": 0,
-      "tvlUsd": 15042.273924,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-28",
-      "value": 0,
-      "tvlUsd": 14700.402522,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-29",
-      "value": 0,
-      "tvlUsd": 14042.238568,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-30",
-      "value": 0,
-      "tvlUsd": 13486.374008,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:d343033200daf5ab5a30f857e86062fe3b5d8bae9a87c67d7a936d46f4344445": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 5276.510560983446,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 5171.313995804348,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-24",
-      "value": 0,
-      "tvlUsd": 5285.4118261268595,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-25",
-      "value": 0,
-      "tvlUsd": 5376.97477066371,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-26",
-      "value": 0,
-      "tvlUsd": 5235.676639970251,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-27",
-      "value": 0,
-      "tvlUsd": 5310.1070622295765,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-28",
-      "value": 0,
-      "tvlUsd": 5112.769458595522,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-29",
-      "value": 0,
-      "tvlUsd": 4979.876944859668,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-30",
-      "value": 0,
-      "tvlUsd": 5002.320778616034,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    }
-  ],
-  "ton:stonfi_v2:0:d458ed083670b2dfa71a56491e04e78092cba887bf7015d83e8463e8c5d497b4": [
-    {
-      "date": "2026-12-22",
-      "value": 0,
-      "tvlUsd": 1267.5799430996085,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-23",
-      "value": 0,
-      "tvlUsd": 1240.1209018341262,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-24",
-      "value": 0,
-      "tvlUsd": 1291.1356228597278,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-25",
-      "value": 0,
-      "tvlUsd": 1285.7597043141348,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-26",
-      "value": 0,
-      "tvlUsd": 1250.057290630486,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-27",
-      "value": 0,
-      "tvlUsd": 1249.3648572642583,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-28",
-      "value": 0,
-      "tvlUsd": 1271.1943383489083,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-29",
-      "value": 0,
-      "tvlUsd": 1151.9893157952124,
-      "metric": "apr",
-      "provider": "Swap.coffee"
-    },
-    {
-      "date": "2026-12-30",
-      "value": 0,
-      "tvlUsd": 1155.115585166455,
-      "metric": "apr",
-      "provider": "Swap.coffee"
     }
   ],
   "ton:dedust:0:cf891b9fa97e7ce7aade28322c02aa391baf8b2b070f665ebe8405805f3a0ee0": [
