@@ -1,28 +1,28 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-29T18:55:06.636Z",
+  "generatedAt": "2026-12-30T00:45:51.793Z",
   "status": "ok",
   "summary": {
-    "total": 337,
-    "fresh": 337,
+    "total": 335,
+    "fresh": 335,
     "stale": 0
   },
   "sources": {
     "coffee": {
       "status": "ok",
-      "received": 2164,
-      "eligible": 333,
+      "received": 2165,
+      "eligible": 331,
       "pages": 22,
       "complete": true,
-      "fetchedAt": "2026-12-29T18:55:01.771Z"
+      "fetchedAt": "2026-12-30T00:45:46.993Z"
     },
     "history": {
       "status": "ok",
-      "received": 964
+      "received": 956
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-29T18:54:59.802Z",
+      "observedAt": "2026-12-30T00:44:59.774Z",
       "skipped": [
         "DeDust hGRAM-GRAM LP",
         "STON hGRAM-GRAM LP",
