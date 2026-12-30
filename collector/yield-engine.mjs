@@ -261,6 +261,8 @@ export function applyPalette(
     );
     item.source.key = mapping.key;
     item.sourceError = false;
+    delete item.archived;
+    delete item.retentionReason;
     item.deposit = statuses[mapping.key] || null;
     item.history = history
       .filter(

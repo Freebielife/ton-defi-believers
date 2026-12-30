@@ -333,3 +333,11 @@ test("a healthy HTTP response with empty or stale Palette data cannot hide Coffe
     } finally { await fs.rm(directory, {recursive: true, force: true}); }
   }
 });
+
+test("fresh exact Palette mapping can restore an archived product after Coffee failure", () => {
+  const old = {...row(), archived: true, sourceError: true, retentionReason: "missing-or-ineligible"};
+  const result = applyPalette([old], palette([{source:mapping.label,apr:1,tvlUsd:14000}]), now);
+  assert.equal(result.opportunities[0].archived, undefined);
+  assert.equal(result.opportunities[0].sourceError, false);
+  assert.equal(result.opportunities[0].yield.value, 1);
+});
