@@ -307,13 +307,17 @@ h1 em {
   font-size: 10px;
   color: var(--muted);
   padding: 12px 3px;
+  gap: 12px;
 }
 .data-status > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
   display: flex;
   align-items: center;
   gap: 7px;
 }
 .data-status button {
+  flex-shrink: 0;
   border: 0;
   background: none;
   color: var(--muted);
@@ -1359,3 +1363,8 @@ dialog::backdrop {
     margin: 0;
   }
 }
+
+.archive-toggle { margin: 10px 0 18px; width: fit-content; max-width: 100%; }
+
+.historical-row .yield-cell .cell-label,
+.historical-row .tvl-cell .cell-label { display: block; color: var(--muted); font-size: 9px; margin-bottom: 2px; }

@@ -16,6 +16,7 @@ import {
   catalogHealth,
   assertFreshCatalog,
 } from "./yield-engine.mjs";
+import { refreshSuspensions, applyAvailability } from "./suspensions.mjs";
 import { writeJsonAtomic } from "./lib/utils.mjs";
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -96,6 +97,8 @@ export async function build(root = process.cwd(), request = requestJson) {
     path.join(root, "data/yield-history.json"),
     {},
   );
+  const suspensionFile = path.join(root, "data/dedust-suspensions.json");
+  const previousSuspensions = await readOptional(suspensionFile, null);
   const startedAt = new Date().toISOString();
   const health = {},
     reports = {};
@@ -192,6 +195,15 @@ export async function build(root = process.cwd(), request = requestJson) {
     };
   }
   rows = retainMissing(rows, previous, health);
+  const suspensions = await refreshSuspensions(previousSuspensions, request, () => new Date().toISOString());
+  await writeJsonAtomic(suspensionFile, suspensions);
+  reports.suspensions = {
+    status: Object.values(suspensions.lists).every(list => list.status === 'ok') ? 'ok' : 'degraded',
+    lists: Object.fromEntries(Object.entries(suspensions.lists).map(([key, list]) =>
+      [key, { status: list.status, count: list.addresses.length, retainedRestrictions: list.restricted.length,
+        observedAt: list.fetchedAt || null, checkedAt: list.checkedAt, message: list.message || null }])),
+  };
+  rows = applyAvailability(rows, suspensions, previous);
   const history = updateHistory(rows, savedHistory, now);
   rows.sort((a, b) => b.tvlUsd - a.tvlUsd || a.id.localeCompare(b.id));
   const catalog = {

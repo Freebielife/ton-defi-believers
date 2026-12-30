@@ -142,8 +142,26 @@
       unavailable: "Нет данных",
       close: "Закрыть",
       refreshFailed:
-        "Не удалось получить обновление. Сохранён автономный снимок.",
-      updated: "Данные сайта",
+        "Не удалось получить обновление. Сохранён последний загруженный снимок.",
+      updated: "Получен новый снимок",
+      unchanged: "Новых данных нет",
+      staleReceived: "Источник вернул устаревший снимок",
+      olderResponse: "Ответ старее загруженного снимка. Сохранены прежние данные.",
+      allStale: "Все данные устарели или источник недоступен.",
+      partialStale: "Часть данных устарела или источник недоступен.",
+      freshCount: "Свежих записей",
+      staleCount: "Требуют обновления",
+      showUnavailable: "Архив и ограничения",
+      archived: "Архив: источник больше не подтверждает продукт",
+      restricted: "Операции ограничены; ставка не является доступным предложением",
+      unverified: "Доступность операций не проверена",
+      notListed: "Адрес не найден в списке ограничений. Это не подтверждение доступности операций.",
+      statusUnavailable: "Список ограничений недоступен или требует проверки. Доступность операций не подтверждена.",
+      restrictionStale: "Ограничение сохранено по последним известным данным; снятие не подтверждено.",
+      lastApr: "Последний известный APR",
+      lastTvl: "Последний известный TVL",
+      statusChecked: "Проверка ограничений",
+      unavailableCount: "В архиве или с ограничениями",
       updating: "Проверяю…",
       sourcePartial:
         "Часть источников недоступна. Для затронутых продуктов сохранены прежние значения с прежними датами.",
@@ -273,8 +291,26 @@
       unavailable: "No data",
       close: "Close",
       refreshFailed:
-        "Could not retrieve an update. The offline snapshot is retained.",
-      updated: "Site data",
+        "Could not retrieve an update. The last loaded snapshot is retained.",
+      updated: "New snapshot received",
+      unchanged: "No new data",
+      staleReceived: "The source returned a stale snapshot",
+      olderResponse: "The response is older. The loaded snapshot is retained.",
+      allStale: "All data is stale or its source is unavailable.",
+      partialStale: "Some data is stale or its source is unavailable.",
+      freshCount: "Fresh records",
+      staleCount: "Need an update",
+      showUnavailable: "Archive and restrictions",
+      archived: "Archived: the source no longer confirms this product",
+      restricted: "Operations restricted; this rate is not an available offer",
+      unverified: "Operational availability has not been verified",
+      notListed: "The address is not on the restriction list. This does not confirm operational availability.",
+      statusUnavailable: "The restriction list is unavailable or requires review. Operations are unverified.",
+      restrictionStale: "The last known restriction is retained; recovery has not been confirmed.",
+      lastApr: "Last known APR",
+      lastTvl: "Last known TVL",
+      statusChecked: "Restriction check",
+      unavailableCount: "Archived or restricted",
       updating: "Checking…",
       sourcePartial:
         "Some sources are unavailable. Affected products retain their previous values and timestamps.",
@@ -317,6 +353,8 @@
     favoritesOnly: false,
     limit: 20,
     dialogItem: null,
+    refreshResult: "offlineReady",
+    refreshing: false,
   };
   const t = (key) => translations[state.language][key] || key;
   const locale = () => (state.language === "ru" ? "ru-RU" : "en-US");
@@ -343,10 +381,28 @@
           minute: "2-digit",
         })
       : "—";
-  const stale = (item) =>
-    item.sourceError ||
-    Date.now() - Date.parse(item.source.observedAt || item.source.fetchedAt) >
-      (state.data?.settings.staleAfterHours || 2) * 3600000;
+  const stale = (item) => {
+    const observed = Date.parse(item.source.observedAt || item.source.fetchedAt);
+    const hours = state.data?.settings?.staleAfterHours;
+    const maxAge = (finite(hours) && hours > 0 ? hours : 2) * 3600000;
+    return Boolean(item.sourceError) || !Number.isFinite(observed) ||
+      observed > Date.now() + 60000 || Date.now() - observed > maxAge;
+  };
+  const unavailable = (item) => item.archived || item.availability?.status === "restricted";
+  function freshness(data = state.data) {
+    const total = data?.opportunities.length || 0;
+    const old = data?.opportunities.filter(stale).length || 0;
+    return { total, stale: old, fresh: total - old };
+  }
+  function renderStatus() {
+    $("dataStatus").textContent = t(state.refreshing ? "updating" : state.refreshResult);
+    const summary = freshness();
+    $("dataStatus").dataset.freshness = !summary.total ? "empty" :
+      summary.stale === summary.total ? "stale" : summary.stale ? "partial" : "fresh";
+    $("freshnessNotice").hidden = !summary.stale;
+    $("freshnessNotice").textContent = summary.stale ?
+      `${t(summary.stale === summary.total ? "allStale" : "partialStale")} ${t("freshCount")}: ${summary.fresh}/${summary.total}. ${t("staleCount")}: ${summary.stale}.` : "";
+  }
   const linkIcon = (flag, logo) => {
     if (flag && !matchMedia("(prefers-reduced-motion: reduce)").matches)
       return `<img class="animated-flag" src="${assetUrl(`./assets/flags/${escape(flag)}.webp`)}" alt="" loading="lazy">`;
@@ -409,6 +465,7 @@
         (state.strategy === "all" || item.type === state.strategy) &&
         (state.asset === "all" || item.category === state.asset) &&
         (!state.favoritesOnly || state.favorites.has(item.id)) &&
+        ($("unavailableToggle").checked || !unavailable(item)) &&
         (!$("liquidityToggle").checked || item.tvlUsd >= 10000) &&
         (!search ||
           [
@@ -435,6 +492,7 @@
     return rows;
   }
   function render() {
+    renderStatus();
     $("favoriteCount").textContent = state.favorites.size;
     $("favoritesButton").setAttribute(
       "aria-pressed",
@@ -457,8 +515,10 @@
       month: "long",
       year: "numeric",
     });
+    const unavailableCount = state.data.opportunities.filter(unavailable).length;
     $("resultCount").textContent =
-      `${t("found")} ${rows.length} ${t("of")} ${all.length}`;
+      `${t("found")} ${rows.length} ${t("of")} ${all.length}` +
+      (unavailableCount ? ` · ${t("unavailableCount")}: ${unavailableCount}` : "");
     const partial =
       state.data.coverage?.coffee !== "ok" ||
       state.data.coverage?.palette !== "ok";
@@ -469,7 +529,7 @@
     $("moreButton").hidden = rows.length >= all.length;
     $("marketRows").innerHTML = rows
       .map((item) => {
-        const warning = item.sourceError
+        const warning = item.availability?.status === "restricted" ? t("restricted") : item.archived ? t("archived") : item.sourceError
           ? t("sourceError")
           : stale(item)
             ? t("stale")
@@ -479,7 +539,7 @@
                 ? t("tooHigh")
                 : "";
         const favorite = state.favorites.has(item.id);
-        return `<article class="market-row" data-id="${escape(item.id)}"><div class="product-cell"><span class="protocol-art">${linkIcon(item.flag, item.logo)}</span><div class="product-info"><strong class="protocol-name">${escape(item.protocol)}</strong><span class="product-name">${escape(item.product)}</span><span class="product-type">${escape(t(item.type))}${item.concentrated ? " · CL" : ""}</span></div></div><div class="yield-cell"><span class="cell-label">${t("current")}</span><strong class="yield-number">${percent(item.yield.value)}</strong><span class="metric">${escape(item.yield.metric.toUpperCase())}</span><small class="cell-note ${warning ? "warning-note" : ""}">${escape(warning || t("reported"))}</small></div><div class="average-cell"><span class="cell-label">${t("average7d")}</span><span class="secondary-number">${percent(item.yield.average7d)}</span><small class="cell-note">${escape(finite(item.yield.average7d) ? item.yield.averageSource : t("noAverage"))}</small></div><div class="tvl-cell"><span class="cell-label">TVL</span><span class="secondary-number">${money(item.tvlUsd)}</span><small class="cell-note">${escape(dateTime(item.source.observedAt || item.source.fetchedAt))}</small></div><div class="row-actions"><button type="button" class="details-button" data-details="${escape(item.id)}">${t("details")}</button><button type="button" class="favorite-button" data-favorite="${escape(item.id)}" aria-pressed="${favorite}" aria-label="${escape(t(favorite ? "favoriteRemove" : "favoriteAdd") + " " + item.protocol + " " + item.product)}">${favorite ? "★" : "☆"}</button></div></article>`;
+        return `<article class="market-row${unavailable(item) || stale(item) ? " historical-row" : ""}" data-id="${escape(item.id)}"><div class="product-cell"><span class="protocol-art">${linkIcon(item.flag, item.logo)}</span><div class="product-info"><strong class="protocol-name">${escape(item.protocol)}</strong><span class="product-name">${escape(item.product)}</span><span class="product-type">${escape(t(item.type))}${item.concentrated ? " · CL" : ""}</span></div></div><div class="yield-cell"><span class="cell-label">${t(unavailable(item) || stale(item) ? "lastApr" : "current")}</span><strong class="yield-number">${percent(item.yield.value)}</strong><span class="metric">${escape(item.yield.metric.toUpperCase())}</span><small class="cell-note ${warning ? "warning-note" : ""}">${escape(warning || t("reported"))}</small></div><div class="average-cell"><span class="cell-label">${t("average7d")}</span><span class="secondary-number">${percent(item.yield.average7d)}</span><small class="cell-note">${escape(finite(item.yield.average7d) ? item.yield.averageSource : t("noAverage"))}</small></div><div class="tvl-cell"><span class="cell-label">${stale(item) ? t("lastTvl") : "TVL"}</span><span class="secondary-number">${money(item.tvlUsd)}</span><small class="cell-note">${escape(dateTime(item.source.observedAt || item.source.fetchedAt))}</small></div><div class="row-actions"><button type="button" class="details-button" data-details="${escape(item.id)}">${t("details")}</button><button type="button" class="favorite-button" data-favorite="${escape(item.id)}" aria-pressed="${favorite}" aria-label="${escape(t(favorite ? "favoriteRemove" : "favoriteAdd") + " " + item.protocol + " " + item.product)}">${favorite ? "★" : "☆"}</button></div></article>`;
       })
       .join("");
   }
@@ -557,6 +617,13 @@
           : item.type === "vault"
             ? "vaultRisk"
             : "stakingRisk";
+    const availability = item.availability;
+    const restricted = availability?.status === "restricted";
+    const statusOld = availability?.stale || !Number.isFinite(Date.parse(availability?.observedAt)) ||
+      Date.now() - Date.parse(availability?.observedAt) > 2 * 3600000;
+    const operationNote = restricted ? t("restricted") + (statusOld ? " " + t("restrictionStale") : "") :
+      item.archived ? t("archived") : item.provider.startsWith("dedust") ?
+        t(availability?.reason === "not-listed" && !statusOld ? "notListed" : "statusUnavailable") : "";
     const deposit = item.deposit;
     const depositText = deposit
       ? t(
@@ -577,7 +644,7 @@
           item.tokens[0].symbol
         : null;
     $("dialogContent").innerHTML =
-      `<h2 id="dialogTitle" class="dialog-title">${escape(item.protocol)}</h2><p class="dialog-subtitle">${escape(item.product)} · ${t(item.type)}</p><div class="detail-metrics"><div class="detail-metric"><span>${item.yield.metric.toUpperCase()}</span><strong>${percent(item.yield.value)}</strong></div><div class="detail-metric"><span>${t("average7d")}</span><strong>${percent(item.yield.average7d)}</strong></div><div class="detail-metric"><span>TVL</span><strong>${money(item.tvlUsd)}</strong></div></div>${stale(item) ? `<p class="detail-alert">${t(item.sourceError ? "sourceError" : "stale")}</p>` : ""}<section class="detail-section"><h3>${t("history")}</h3>${chart(item)}</section><section class="detail-section"><h3>${t("conditions")}</h3><ul><li>${t(condition)}</li>${item.concentrated ? `<li>${t("clRisk")}</li>` : ""}<li>${t("fees")}</li></ul>${depositText ? `<p class="detail-alert">${depositText}${capacity ? ` ${t("capacity")}: ${escape(capacity)}.` : ""}</p>` : ""}</section><section class="detail-section"><h3>${t("sources")}</h3><dl class="detail-list">${detailLine(t("source"), external(item.source.url, item.source.provider + " ↗"))}${detailLine(t("received"), escape(dateTime(item.source.fetchedAt)))}${item.source.observedAt ? detailLine(t("asOf"), escape(dateTime(item.source.observedAt))) : ""}${detailLine(t("metric"), escape(item.yield.metric.toUpperCase()))}${detailLine(t("window"), t("unknownWindow"))}${finite(item.yield.average7d) ? detailLine(t("averageSource"), escape(item.yield.averageSource)) : ""}${detailLine(t("address"), escape(item.address || item.source.key || t("addressMissing")))}</dl><p>${t("notVerified")}</p><p>${t("timeNote")}</p></section>${item.alternatives?.length ? `<section class="detail-section"><h3>${t("alternative")}</h3>${item.alternatives.map((x) => `<p>${escape(x.source.provider)}: ${percent(x.value)} ${escape(x.metric.toUpperCase())} · TVL ${money(x.tvlUsd)} · ${escape(dateTime(x.source.fetchedAt))}</p>`).join("")}<p>${t("notIndependent")}</p></section>` : ""}<div class="detail-actions">${external(item.links.app, t(item.links.exactPool ? "openPool" : "openService"), "button primary")}<button type="button" class="button" data-favorite="${escape(item.id)}">${t(state.favorites.has(item.id) ? "favoriteRemove" : "favoriteAdd")}</button></div>`;
+      `<h2 id="dialogTitle" class="dialog-title">${escape(item.protocol)}</h2><p class="dialog-subtitle">${escape(item.product)} · ${t(item.type)}</p><div class="detail-metrics"><div class="detail-metric"><span>${item.yield.metric.toUpperCase()}</span><strong>${percent(item.yield.value)}</strong></div><div class="detail-metric"><span>${t("average7d")}</span><strong>${percent(item.yield.average7d)}</strong></div><div class="detail-metric"><span>TVL</span><strong>${money(item.tvlUsd)}</strong></div></div>${operationNote ? `<p class="detail-alert">${escape(operationNote)}</p>` : ""}${stale(item) ? `<p class="detail-alert">${t(item.sourceError ? "sourceError" : "stale")}</p>` : ""}<section class="detail-section"><h3>${t("history")}</h3>${chart(item)}</section><section class="detail-section"><h3>${t("conditions")}</h3><ul><li>${t(condition)}</li>${item.concentrated ? `<li>${t("clRisk")}</li>` : ""}<li>${t("fees")}</li></ul>${depositText ? `<p class="detail-alert">${depositText}${capacity ? ` ${t("capacity")}: ${escape(capacity)}.` : ""}</p>` : ""}</section><section class="detail-section"><h3>${t("sources")}</h3><dl class="detail-list">${detailLine(t("source"), external(item.source.url, item.source.provider + " ↗"))}${detailLine(t("received"), escape(dateTime(item.source.fetchedAt)))}${item.source.observedAt ? detailLine(t("asOf"), escape(dateTime(item.source.observedAt))) : ""}${availability?.url ? detailLine(t("statusChecked"), external(availability.url, dateTime(availability.observedAt))) : ""}${detailLine(t("metric"), escape(item.yield.metric.toUpperCase()))}${detailLine(t("window"), t("unknownWindow"))}${finite(item.yield.average7d) ? detailLine(t("averageSource"), escape(item.yield.averageSource)) : ""}${detailLine(t("address"), escape(item.address || item.source.key || t("addressMissing")))}</dl><p>${t("notVerified")}</p><p>${t("timeNote")}</p></section>${item.alternatives?.length ? `<section class="detail-section"><h3>${t("alternative")}</h3>${item.alternatives.map((x) => `<p>${escape(x.source.provider)}: ${percent(x.value)} ${escape(x.metric.toUpperCase())} · TVL ${money(x.tvlUsd)} · ${escape(dateTime(x.source.fetchedAt))}</p>`).join("")}<p>${t("notIndependent")}</p></section>` : ""}<div class="detail-actions">${unavailable(item) ? "" : external(item.links.app, t(item.links.exactPool ? "openPool" : "openService"), "button primary")}<button type="button" class="button" data-favorite="${escape(item.id)}">${t(state.favorites.has(item.id) ? "favoriteRemove" : "favoriteAdd")}</button></div>`;
   }
   function openDetails(id) {
     const item = state.data?.opportunities.find((x) => x.id === id);
@@ -616,6 +683,8 @@
   async function refresh() {
     if ($("refreshButton").disabled) return;
     $("refreshButton").disabled = true;
+    state.refreshing = true;
+    renderStatus();
     try {
       // Only the standalone TON package opts into a public live feed.
       // Public/branch previews keep their own same-origin catalog.
@@ -635,15 +704,31 @@
         .map((r) => r.value)
         .sort((a, b) => Date.parse(b.generatedAt) - Date.parse(a.generatedAt));
       const data = candidates[0];
-      if (!data || (state.data && Date.parse(data.generatedAt) < Date.parse(state.data.generatedAt)))
-        throw new Error("No current catalog");
-      state.data = data;
-      $("dataStatus").textContent = t("updated");
-      render();
+      if (!data) throw new Error("No valid catalog");
+      const previousTime = state.data ? Date.parse(state.data.generatedAt) : -Infinity;
+      const nextTime = Date.parse(data.generatedAt);
+      if (nextTime < previousTime) {
+        state.refreshResult = "olderResponse";
+      } else {
+        // An identical build timestamp is a no-op, never a new observation.
+        if (nextTime > previousTime) state.data = data;
+        const summary = freshness();
+        state.refreshResult = summary.fresh === 0 ? "staleReceived" :
+          nextTime > previousTime ? "updated" : "unchanged";
+      }
     } catch {
-      $("dataStatus").textContent = t("refreshFailed");
+      state.refreshResult = "refreshFailed";
     } finally {
+      state.refreshing = false;
       $("refreshButton").disabled = false;
+      render();
+      if ($("detailsDialog").open && state.dialogItem) {
+        const item = state.data?.opportunities.find((x) => x.id === state.dialogItem.id);
+        if (item) {
+          state.dialogItem = item;
+          renderDetails(item);
+        } else $("detailsDialog").close();
+      }
     }
   }
   document.addEventListener("click", (event) => {
@@ -672,6 +757,7 @@
     state.sort = e.target.value;
     render();
   });
+  $("unavailableToggle").addEventListener("change", () => { state.limit = 20; render(); });
   $("liquidityToggle").addEventListener("change", () => {
     state.limit = 20;
     render();
@@ -699,6 +785,7 @@
     state.limit = 20;
     $("searchInput").value = "";
     $("liquidityToggle").checked = true;
+    $("unavailableToggle").checked = false;
     translate();
   });
   $("languageButton").addEventListener("click", () => {
@@ -726,14 +813,25 @@
   if (validCatalog(window.__YIELD_SNAPSHOT__))
     state.data = window.__YIELD_SNAPSHOT__;
   translate();
+  // Expiration is based on observation time, including offline/file:// use.
+  let lastStaleCount = freshness().stale;
+  setInterval(() => {
+    if (document.visibilityState !== "visible") return;
+    const count = freshness().stale;
+    if (count !== lastStaleCount) {
+      lastStaleCount = count;
+      render();
+      if ($("detailsDialog").open && state.dialogItem) renderDetails(state.dialogItem);
+    }
+  }, 60000);
   if (["http:", "https:", "tonsite:"].includes(location.protocol)) {
     refresh();
     setInterval(() => {
       if (document.visibilityState === "visible") refresh();
     }, 10 * 60 * 1000);
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible") refresh();
+      if (document.visibilityState === "visible") { render(); refresh(); }
     });
     window.addEventListener("online", refresh);
-  } else if (!state.data) $("dataStatus").textContent = t("errorCatalog");
+  } else if (!state.data) { state.refreshResult = "errorCatalog"; renderStatus(); }
 })();

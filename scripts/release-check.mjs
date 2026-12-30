@@ -33,6 +33,7 @@ assert.deepEqual(
 );
 const html = String(await read("public/index.html"));
 const js = String(await read("public/app.js"));
+assert(standalone.includes(js.replace(/[\t ]+$/gm, "")), "Standalone script differs from current frontend");
 assert(
   !/<(?:script|link)[^>]+(?:src|href)=["']https?:/i.test(html),
   "Runtime CDN dependency",
