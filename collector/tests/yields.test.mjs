@@ -149,7 +149,7 @@ test("Palette-only source keeps stable product key without inventing address", (
   assert.equal(r.opportunities[0].source.key, "evaa_main_pool_usdt");
   assert.equal(r.opportunities[0].links.exactPool, false);
 });
-test("retain failed source values and original timestamps, remove products on complete response", () => {
+test("retain failed values and archive disappeared products on complete responses", () => {
   const previous = { schemaVersion: "3.0", opportunities: [row()] };
   const retained = retainMissing([], previous, {
     coffee: "error",
@@ -157,9 +157,13 @@ test("retain failed source values and original timestamps, remove products on co
   });
   assert.equal(retained[0].source.fetchedAt, now);
   assert.equal(retained[0].sourceError, true);
+  const archived = retainMissing([], previous, { coffee: "ok", palette: "ok" })[0];
+  assert.equal(archived.archived, true);
+  assert.equal(archived.source.fetchedAt, now);
+  assert.equal(archived.tvlUsd, previous.opportunities[0].tvlUsd);
   assert.equal(
     retainMissing([], previous, { coffee: "ok", palette: "ok" }).length,
-    0,
+    1,
   );
   assert.equal(
     retainMissing(

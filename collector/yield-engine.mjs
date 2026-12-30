@@ -293,9 +293,12 @@ export function retainMissing(current, previous, health) {
       old.source.provider === "Palette Finance"
         ? health.palette !== "ok"
         : health.coffee !== "ok";
-    // A successful complete response can remove a product. A failed response cannot.
-    if (failed && old.tvlUsd >= settings.minimumTvlUsd)
-      rows.set(old.id, { ...old, sourceError: true });
+    // A successful HTTP response does not prove that a vanished/zeroed product has no assets.
+    // Keep a dated archive, hidden from the default list, until fresh eligible data returns.
+    if (old.tvlUsd >= settings.minimumTvlUsd)
+      rows.set(old.id, { ...old, sourceError: true,
+        archived: failed ? Boolean(old.archived) : true,
+        retentionReason: failed ? "source-failed" : "missing-or-ineligible" });
   }
   return [...rows.values()];
 }

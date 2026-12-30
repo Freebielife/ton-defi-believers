@@ -45,6 +45,9 @@ jobs:
       - name: Test collector adapters
         run: npm run test:adapters
 
+      - name: Report previous snapshot age
+        run: node scripts/report-health.mjs
+
       - name: Build collector data
         env:
           SWAP_COFFEE_API_KEY: ${{ secrets.SWAP_COFFEE_API_KEY }}
@@ -52,6 +55,10 @@ jobs:
 
       - name: Require fresh catalog observations
         run: node scripts/check-freshness.mjs
+
+      - name: Report resulting data health
+        if: always()
+        run: node scripts/report-health.mjs
 
       - name: Commit changed public data
         run: |
@@ -67,7 +74,7 @@ jobs:
 
           for attempt in 1 2 3; do
             git fetch origin main
-            if git rebase origin/main && git push origin HEAD:main; then
+            if git rebase origin/main && npm run release:check && node scripts/check-freshness.mjs && git push origin HEAD:main; then
               exit 0
             fi
 

@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import { catalogHealth } from '../collector/yield-engine.mjs';
+const data = JSON.parse(await fs.readFile('data/market-catalog.json', 'utf8'));
+const now = new Date().toISOString();
+const summary = catalogHealth(data, now);
+const restricted = data.opportunities.filter(row => row.availability?.status === 'restricted').length;
+const archived = data.opportunities.filter(row => row.archived).length;
+const report = `### DeFi snapshot health (${now})\n\nSnapshot: ${data.generatedAt}\n\nFresh: ${summary.fresh}/${summary.total}; stale/error: ${summary.stale}; archived: ${archived}; restricted: ${restricted}.\n\nFreshness does not independently verify the provider's values or operational availability.\n`;
+console.log(report);
+if (summary.stale) console.log(`::warning::Dated observations: ${summary.stale}/${summary.total}. Inspect snapshot/source timestamps.`);
+if (process.env.GITHUB_STEP_SUMMARY) await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, report);
