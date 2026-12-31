@@ -2,6 +2,15 @@ name: Update DeFi data
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Force recovery or idempotent external timer
+        required: true
+        default: force
+        type: choice
+        options:
+          - force
+          - scheduled
   push:
     branches: ["main"]
     paths:
@@ -45,6 +54,8 @@ jobs:
 
       - name: Decide whether this UTC hour needs collection
         id: hourly
+        env:
+          COLLECTION_MODE: ${{ inputs.mode || 'force' }}
         run: node scripts/hourly-gate.mjs
 
       - name: Fetch history only for an actual collection

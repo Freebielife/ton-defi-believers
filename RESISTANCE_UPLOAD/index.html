@@ -1788,6 +1788,7 @@ window.__TON_ASSETS__={"./assets/brand/favicon.png":"data:image/png;base64,iVBOR
       updated: "Получен новый снимок",
       unchanged: "Новых данных нет",
       staleReceived: "Источник вернул устаревший снимок",
+      liveFeedUnavailable: "Сетевое обновление недоступно. Сохранён последний снимок.",
       olderResponse: "Ответ старее загруженного снимка. Сохранены прежние данные.",
       allStale: "Все данные устарели или источник недоступен.",
       partialStale: "Часть данных устарела или источник недоступен.",
@@ -1937,6 +1938,7 @@ window.__TON_ASSETS__={"./assets/brand/favicon.png":"data:image/png;base64,iVBOR
       updated: "New snapshot received",
       unchanged: "No new data",
       staleReceived: "The source returned a stale snapshot",
+      liveFeedUnavailable: "Live updates are unavailable. The last loaded snapshot is retained.",
       olderResponse: "The response is older. The loaded snapshot is retained.",
       allStale: "All data is stale or its source is unavailable.",
       partialStale: "Some data is stale or its source is unavailable.",
@@ -2330,8 +2332,9 @@ window.__TON_ASSETS__={"./assets/brand/favicon.png":"data:image/png;base64,iVBOR
     try {
       // Only the standalone TON package opts into a public live feed.
       // Public/branch previews keep their own same-origin catalog.
-      const sources = [...(window.__YIELD_FEED_URLS__ || []), "./data/market-catalog.json"];
-      const results = await Promise.allSettled(sources.map(async (url) => {
+      const liveFeeds = window.__YIELD_FEED_URLS__ || [];
+      const sources = [...liveFeeds, "./data/market-catalog.json"];
+      const results = await Promise.allSettled(sources.map(async (url, index) => {
         const separator = url.includes("?") ? "&" : "?";
         const response = await fetch(`${url}${separator}t=${Date.now()}`, {
           cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer",
@@ -2340,26 +2343,28 @@ window.__TON_ASSETS__={"./assets/brand/favicon.png":"data:image/png;base64,iVBOR
         if (!response.ok) throw new Error("HTTP");
         const data = await response.json();
         if (!validCatalog(data)) throw new Error("Invalid catalog");
-        return data;
+        return { data, live: index < liveFeeds.length };
       }));
+      const liveUnavailable = liveFeeds.length > 0 &&
+        !results.some((result) => result.status === "fulfilled" && result.value.live);
       const candidates = results.filter((r) => r.status === "fulfilled")
-        .map((r) => r.value)
+        .map((r) => r.value.data)
         .sort((a, b) => Date.parse(b.generatedAt) - Date.parse(a.generatedAt));
       const data = candidates[0];
       if (!data) throw new Error("No valid catalog");
       const previousTime = state.data ? Date.parse(state.data.generatedAt) : -Infinity;
       const nextTime = Date.parse(data.generatedAt);
       if (nextTime < previousTime) {
-        state.refreshResult = "olderResponse";
+        state.refreshResult = liveUnavailable ? "liveFeedUnavailable" : "olderResponse";
       } else {
         // An identical build timestamp is a no-op, never a new observation.
         if (nextTime > previousTime) state.data = data;
         const summary = freshness();
-        state.refreshResult = summary.fresh === 0 ? "staleReceived" :
+        state.refreshResult = liveUnavailable ? "liveFeedUnavailable" : summary.fresh === 0 ? "staleReceived" :
           nextTime > previousTime ? "updated" : "unchanged";
       }
     } catch {
-      state.refreshResult = "refreshFailed";
+      state.refreshResult = window.__YIELD_FEED_URLS__?.length ? "liveFeedUnavailable" : "refreshFailed";
     } finally {
       state.refreshing = false;
       $("refreshButton").disabled = false;
