@@ -16,14 +16,14 @@ on:
       - ".github/workflows/deploy-pages.yml"
       - ".github/workflows/update-data.yml"
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17,47 * * * *"
 
 permissions:
   contents: write
 
 concurrency:
   group: ton-defi-data-update
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   collect:
@@ -35,25 +35,37 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
         with:
-          fetch-depth: 0
+          ref: main
+          fetch-depth: 1
 
       - name: Use Node.js
         uses: actions/setup-node@v6
         with:
           node-version: 24
 
+      - name: Decide whether this UTC hour needs collection
+        id: hourly
+        run: node scripts/hourly-gate.mjs
+
+      - name: Fetch history only for an actual collection
+        if: steps.hourly.outputs.collect == 'true'
+        run: git fetch --unshallow origin main
+
       - name: Test collector adapters
+        if: steps.hourly.outputs.collect == 'true'
         run: npm run test:adapters
 
       - name: Report previous snapshot age
         run: node scripts/report-health.mjs
 
       - name: Build collector data
+        if: steps.hourly.outputs.collect == 'true'
         env:
           SWAP_COFFEE_API_KEY: ${{ secrets.SWAP_COFFEE_API_KEY }}
         run: npm run build
 
       - name: Require fresh catalog observations
+        if: steps.hourly.outputs.collect == 'true'
         run: node scripts/check-freshness.mjs
 
       - name: Report resulting data health
@@ -61,6 +73,7 @@ jobs:
         run: node scripts/report-health.mjs
 
       - name: Commit changed public data
+        if: steps.hourly.outputs.collect == 'true'
         run: |
           git add data public RESISTANCE_UPLOAD
           if git diff --cached --quiet; then
