@@ -28,7 +28,7 @@ jobs:
       - run: pip install playwright==1.62.0
       - run: python -m playwright install --with-deps chromium
       - name: Mobile, desktop and offline acceptance
-        run: python scripts/check-ui.py && python scripts/check-freshness-ui.py && python scripts/check-availability-ui.py
+        run: python scripts/check-ui.py && python scripts/check-freshness-ui.py && python scripts/check-availability-ui.py && python scripts/check-refresh-diagnostics.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

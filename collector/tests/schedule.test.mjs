@@ -114,3 +114,29 @@ test('partial primary/safety-source failures retry; dated archives alone do not 
  historical.opportunities.push(archive);
  assert.equal(hourlyDecision(historical,'schedule',time).collect,false);
 });
+
+test('external scheduled dispatch respects the UTC gate and retries stale/partial data',()=>{
+ const fresh=hourlyDecision(catalog(),'workflow_dispatch',time,'scheduled');
+ assert.equal(fresh.collect,false);assert.equal(fresh.trigger,'external-timer');
+ const stale=hourlyDecision(catalog('2026-12-31T01:00:00Z'),'workflow_dispatch',time,'scheduled');
+ assert.equal(stale.collect,true);assert.equal(stale.trigger,'external-timer');
+ const partial=catalog();partial.coverage.coffee='error';
+ assert.equal(hourlyDecision(partial,'workflow_dispatch',time,'scheduled').collect,true);
+});
+test('force/manual/push semantics remain explicit and invalid dispatch modes fail closed',()=>{
+ assert.equal(hourlyDecision(catalog(),'workflow_dispatch',time,'force').collect,true);
+ assert.equal(hourlyDecision(catalog(),'push',time,'scheduled').collect,true);
+ assert.equal(hourlyDecision(catalog(),'schedule',time,'force').trigger,'github-schedule');
+ assert.throws(()=>hourlyDecision(catalog(),'workflow_dispatch',time,'unknown'),/Invalid dispatch mode/);
+});
+test('external timer entrypoint writes a genuine workflow_dispatch no-op result',async()=>{
+ const prior=process.cwd();const dir=await fs.mkdtemp(path.join(os.tmpdir(),'defi-external-'));
+ try{
+  process.chdir(dir);await fs.mkdir('data');await fs.writeFile('data/market-catalog.json',JSON.stringify(catalog()));
+  const env={GITHUB_EVENT_NAME:'workflow_dispatch',COLLECTION_MODE:'scheduled',GITHUB_OUTPUT:path.join(dir,'output'),GITHUB_STEP_SUMMARY:path.join(dir,'summary')};
+  const result=await runHourlyGate(env,time);
+  assert.equal(result.collect,false);assert.equal(result.trigger,'external-timer');
+  assert.equal(await fs.readFile(env.GITHUB_OUTPUT,'utf8'),'collect=false\n');
+  assert.match(await fs.readFile(env.GITHUB_STEP_SUMMARY,'utf8'),/external-timer/);
+ }finally{process.chdir(prior);await fs.rm(dir,{recursive:true,force:true});}
+});
