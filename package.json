@@ -24,7 +24,7 @@
     "insights": "node collector/build-insights.mjs",
     "search:index": "node collector/build-search-index.mjs",
     "sync:resistance": "node scripts/prepare-resistance.mjs",
-    "test": "node --test collector/tests/yields.test.mjs collector/tests/suspensions.test.mjs",
+    "test": "node --test collector/tests/yields.test.mjs collector/tests/suspensions.test.mjs collector/tests/schedule.test.mjs",
     "preview": "python -m http.server 4173 --directory public",
     "package": "python scripts/package-site.py"
   }
