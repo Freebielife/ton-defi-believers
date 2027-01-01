@@ -1,14 +1,14 @@
 {
-  "startedAt": "2027-01-01T02:49:24.095Z",
-  "finishedAt": "2027-01-01T02:49:54.566Z",
+  "startedAt": "2027-01-01T11:17:47.008Z",
+  "finishedAt": "2027-01-01T11:18:17.235Z",
   "sources": {
     "coffee": {
       "status": "ok",
       "received": 2166,
-      "eligible": 334,
+      "eligible": 315,
       "pages": 22,
       "complete": true,
-      "fetchedAt": "2027-01-01T02:49:49.538Z"
+      "fetchedAt": "2027-01-01T11:18:12.443Z"
     },
     "history": {
       "status": "ok",
@@ -16,9 +16,10 @@
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2027-01-01T02:44:59.874Z",
+      "observedAt": "2027-01-01T11:15:00.285Z",
       "skipped": [
         "STON hGRAM-GRAM LP",
+        "DeDust hGRAM-GRAM LP",
         "KINGY (Coffin)",
         "STORM (Storm Trade)",
         "XROCK (swap.coffee)"
@@ -31,28 +32,28 @@
           "status": "ok",
           "count": 2911,
           "retainedRestrictions": 2911,
-          "observedAt": "2027-01-01T02:49:56.078Z",
-          "checkedAt": "2027-01-01T02:49:56.078Z",
+          "observedAt": "2027-01-01T11:18:18.905Z",
+          "checkedAt": "2027-01-01T11:18:18.905Z",
           "message": null
         },
         "uranus_factories": {
           "status": "ok",
           "count": 1,
           "retainedRestrictions": 1,
-          "observedAt": "2027-01-01T02:49:56.610Z",
-          "checkedAt": "2027-01-01T02:49:56.610Z",
+          "observedAt": "2027-01-01T11:18:19.509Z",
+          "checkedAt": "2027-01-01T11:18:19.509Z",
           "message": null
         },
         "uranus_memes": {
           "status": "ok",
           "count": 2059,
           "retainedRestrictions": 2059,
-          "observedAt": "2027-01-01T02:49:58.164Z",
-          "checkedAt": "2027-01-01T02:49:58.164Z",
+          "observedAt": "2027-01-01T11:18:20.997Z",
+          "checkedAt": "2027-01-01T11:18:20.997Z",
           "message": null
         }
       }
     }
   },
-  "count": 340
+  "count": 341
 }
