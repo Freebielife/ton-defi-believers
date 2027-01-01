@@ -1,31 +1,30 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-31T22:51:44.564Z",
+  "generatedAt": "2027-01-01T02:49:54.566Z",
   "status": "degraded",
   "summary": {
     "total": 340,
-    "fresh": 125,
-    "stale": 215
+    "fresh": 338,
+    "stale": 2
   },
   "sources": {
     "coffee": {
       "status": "ok",
       "received": 2166,
-      "eligible": 121,
+      "eligible": 334,
       "pages": 22,
       "complete": true,
-      "fetchedAt": "2026-12-31T22:51:39.734Z"
+      "fetchedAt": "2027-01-01T02:49:49.538Z"
     },
     "history": {
       "status": "ok",
-      "received": 948
+      "received": 940
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2026-12-31T22:50:00.039Z",
+      "observedAt": "2027-01-01T02:44:59.874Z",
       "skipped": [
         "STON hGRAM-GRAM LP",
-        "DeDust hGRAM-GRAM LP",
         "KINGY (Coffin)",
         "STORM (Storm Trade)",
         "XROCK (swap.coffee)"
@@ -38,24 +37,24 @@
           "status": "ok",
           "count": 2911,
           "retainedRestrictions": 2911,
-          "observedAt": "2026-12-31T22:51:46.278Z",
-          "checkedAt": "2026-12-31T22:51:46.278Z",
+          "observedAt": "2027-01-01T02:49:56.078Z",
+          "checkedAt": "2027-01-01T02:49:56.078Z",
           "message": null
         },
         "uranus_factories": {
           "status": "ok",
           "count": 1,
           "retainedRestrictions": 1,
-          "observedAt": "2026-12-31T22:51:46.808Z",
-          "checkedAt": "2026-12-31T22:51:46.808Z",
+          "observedAt": "2027-01-01T02:49:56.610Z",
+          "checkedAt": "2027-01-01T02:49:56.610Z",
           "message": null
         },
         "uranus_memes": {
           "status": "ok",
           "count": 2059,
           "retainedRestrictions": 2059,
-          "observedAt": "2026-12-31T22:51:48.375Z",
-          "checkedAt": "2026-12-31T22:51:48.375Z",
+          "observedAt": "2027-01-01T02:49:58.164Z",
+          "checkedAt": "2027-01-01T02:49:58.164Z",
           "message": null
         }
       }
