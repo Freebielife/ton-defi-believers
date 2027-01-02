@@ -1,20 +1,20 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2027-01-02T07:19:04.543Z",
+  "generatedAt": "2027-01-02T14:42:58.383Z",
   "status": "degraded",
   "summary": {
-    "total": 341,
-    "fresh": 315,
-    "stale": 26
+    "total": 344,
+    "fresh": 335,
+    "stale": 9
   },
   "sources": {
     "coffee": {
       "status": "ok",
-      "received": 2167,
-      "eligible": 311,
+      "received": 2170,
+      "eligible": 331,
       "pages": 22,
       "complete": true,
-      "fetchedAt": "2027-01-02T07:18:59.861Z"
+      "fetchedAt": "2027-01-02T14:42:53.466Z"
     },
     "history": {
       "status": "ok",
@@ -22,9 +22,11 @@
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2027-01-02T07:15:00.455Z",
+      "observedAt": "2027-01-02T14:40:00.489Z",
       "skipped": [
         "DeDust hGRAM-GRAM LP",
+        "DeDust KINGY-hGRAM LP",
+        "DeDust KINGY-tsTON LP",
         "STON hGRAM-GRAM LP",
         "KINGY (Coffin)",
         "STORM (Storm Trade)",
@@ -38,24 +40,24 @@
           "status": "ok",
           "count": 2911,
           "retainedRestrictions": 2911,
-          "observedAt": "2027-01-02T07:19:06.264Z",
-          "checkedAt": "2027-01-02T07:19:06.264Z",
+          "observedAt": "2027-01-02T14:42:59.763Z",
+          "checkedAt": "2027-01-02T14:42:59.763Z",
           "message": null
         },
         "uranus_factories": {
           "status": "ok",
           "count": 1,
           "retainedRestrictions": 1,
-          "observedAt": "2027-01-02T07:19:06.853Z",
-          "checkedAt": "2027-01-02T07:19:06.853Z",
+          "observedAt": "2027-01-02T14:43:00.550Z",
+          "checkedAt": "2027-01-02T14:43:00.550Z",
           "message": null
         },
         "uranus_memes": {
           "status": "ok",
           "count": 2059,
           "retainedRestrictions": 2059,
-          "observedAt": "2027-01-02T07:19:08.573Z",
-          "checkedAt": "2027-01-02T07:19:08.573Z",
+          "observedAt": "2027-01-02T14:43:02.011Z",
+          "checkedAt": "2027-01-02T14:43:02.011Z",
           "message": null
         }
       }
