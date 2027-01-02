@@ -1,14 +1,14 @@
 {
-  "startedAt": "2027-01-02T00:48:31.973Z",
-  "finishedAt": "2027-01-02T00:49:02.257Z",
+  "startedAt": "2027-01-02T07:18:34.227Z",
+  "finishedAt": "2027-01-02T07:19:04.543Z",
   "sources": {
     "coffee": {
       "status": "ok",
-      "received": 2166,
-      "eligible": 333,
+      "received": 2167,
+      "eligible": 311,
       "pages": 22,
       "complete": true,
-      "fetchedAt": "2027-01-02T00:48:57.435Z"
+      "fetchedAt": "2027-01-02T07:18:59.861Z"
     },
     "history": {
       "status": "ok",
@@ -16,7 +16,7 @@
     },
     "palette": {
       "status": "ok",
-      "observedAt": "2027-01-02T00:45:00.276Z",
+      "observedAt": "2027-01-02T07:15:00.455Z",
       "skipped": [
         "DeDust hGRAM-GRAM LP",
         "STON hGRAM-GRAM LP",
@@ -32,24 +32,24 @@
           "status": "ok",
           "count": 2911,
           "retainedRestrictions": 2911,
-          "observedAt": "2027-01-02T00:49:04.228Z",
-          "checkedAt": "2027-01-02T00:49:04.228Z",
+          "observedAt": "2027-01-02T07:19:06.264Z",
+          "checkedAt": "2027-01-02T07:19:06.264Z",
           "message": null
         },
         "uranus_factories": {
           "status": "ok",
           "count": 1,
           "retainedRestrictions": 1,
-          "observedAt": "2027-01-02T00:49:04.533Z",
-          "checkedAt": "2027-01-02T00:49:04.533Z",
+          "observedAt": "2027-01-02T07:19:06.853Z",
+          "checkedAt": "2027-01-02T07:19:06.853Z",
           "message": null
         },
         "uranus_memes": {
           "status": "ok",
           "count": 2059,
           "retainedRestrictions": 2059,
-          "observedAt": "2027-01-02T00:49:06.003Z",
-          "checkedAt": "2027-01-02T00:49:06.003Z",
+          "observedAt": "2027-01-02T07:19:08.573Z",
+          "checkedAt": "2027-01-02T07:19:08.573Z",
           "message": null
         }
       }
